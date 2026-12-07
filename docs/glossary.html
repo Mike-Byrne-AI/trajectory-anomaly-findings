@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glossary · Can a small model&#x27;s surprise flag an agent going wrong?</title>
+<meta name="description" content="A small research record on whether surprisal from a tiny byte model can flag an AI coding agent&#x27;s session going wrong. The answer was no: on real logs a simple classifier over counts of character patterns in a tool call&#x27;s own line predicted which calls were recorded as failed better than the language models tried against it, none of them fine tuned on the label. With a study of how a small transformer carries a long range link.">
+<link rel="canonical" href="https://mike-byrne-ai.github.io/trajectory-anomaly-findings/glossary.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="trajectory-anomaly-findings">
+<meta property="og:title" content="Glossary · Can a small model&#x27;s surprise flag an agent going wrong?">
+<meta property="og:description" content="Plain words for the terms these pages use.">
+<meta property="og:url" content="https://mike-byrne-ai.github.io/trajectory-anomaly-findings/glossary.html">
+<meta property="og:image" content="https://mike-byrne-ai.github.io/trajectory-anomaly-findings/card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A parchment coloured card with the title, Can a small model&#x27;s surprise flag an agent going wrong?, and the line: The answer was no: on real logs a simple classifier over counts of character patterns in a tool call&#x27;s own line predicted which calls were recorded as failed better than the language models tried against it, none of them fine tuned on the label.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Glossary · Can a small model&#x27;s surprise flag an agent going wrong?">
+<meta name="twitter:description" content="Plain words for the terms these pages use.">
+<meta name="twitter:image" content="https://mike-byrne-ai.github.io/trajectory-anomaly-findings/card.png">
+<meta name="twitter:image:alt" content="A parchment coloured card with the title, Can a small model&#x27;s surprise flag an agent going wrong?, and the line: The answer was no: on real logs a simple classifier over counts of character patterns in a tool call&#x27;s own line predicted which calls were recorded as failed better than the language models tried against it, none of them fine tuned on the label.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#e0cfac">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1a1511">
+<link rel="preload" href="fonts/STIXTwoText[wght].woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="site.js"></script>
+</head>
+<body data-commit="39d12a1ddff2" data-page="glossary.html">
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="rail" aria-label="Pages">
+ <ul><li><a href="index.html">Overview</a></li><li><a href="findings.html">Findings</a></li><li><a href="limits.html">Limits</a></li><li><a href="modules.html">Modules</a></li><li><a href="glossary.html" aria-current="page">Glossary</a></li></ul>
+</nav>
+
+<header class="masthead masthead-page wide" id="top">
+ <div class="topbar"><button class="theme-toggle" id="theme-toggle" type="button" hidden>Theme: auto</button></div>
+ <h1 class="site-title"><a href="index.html">Can a small model&#x27;s surprise flag an agent going wrong?</a></h1>
+ <p class="lede col" style="margin-inline:0">Plain words for the terms these pages use.</p>
+</header>
+
+<main id="main" tabindex="-1">
+<section id="glossary"><div class="wide">
+<h2>Glossary</h2>
+<p class="intro">Plain words for the terms these pages use. Every entry is this page&#x27;s own wording, written for a reader outside the project; the record&#x27;s exact definitions live in its own files.</p>
+<div class="filters" id="glossary-filter" hidden><label>Find a term <input id="g-q" type="search" placeholder="floor, relay, seed…"></label><span class="count" id="g-count" aria-live="polite">31 of 31 terms</span></div>
+<div class="gloss" id="glossary-list">
+<div class="entry" id="g-anomaly"><div class="term">Anomaly</div><div class="def">A session that has been deliberately broken in a known way, such as shuffling its blocks or swapping a file path, so that a detector can be scored on telling broken sessions from intact ones. The project&#x27;s question is about sessions that go wrong on their own; the real labels it could use mark single tool calls that came back as an error and single steps that people judged incorrect or unuseful, not whole sessions.</div></div>
+<div class="entry" id="g-attention-head"><div class="term">Attention head</div><div class="def">One of the small parts of a transformer layer that decides which earlier positions a position looks at. Several of the mechanism findings name a single head and test what happens without it.</div></div>
+<div class="entry" id="g-auroc"><div class="term">AUROC</div><div class="def">A score for a detector between zero and one. One half is chance and one is perfect. It asks how often the detector ranks a true case above a false one.</div></div>
+<div class="entry" id="g-b"><div class="term">B</div><div class="def">After a number, B means bytes: the length of a gap or of a window. On its own in a removal result, B is the strength of the link: how much more surprised the model would be at the decided byte if the link were gone, from its bound value up to chance.</div></div>
+<div class="entry" id="g-backoff-n-gram"><div class="term">Backoff n-gram</div><div class="def">An n-gram that falls back to a shorter context when it has not seen the longer one, instead of giving up. The record uses it as the local baseline on unfamiliar data.</div></div>
+<div class="entry" id="g-bind-bound"><div class="term">Bind, bound</div><div class="def">The record says a model binds a link, or that the link is bound, when the model predicts the late byte almost perfectly from the early one.</div></div>
+<div class="entry" id="g-binding"><div class="term">Binding</div><div class="def">A link the model must carry between two places in a document: a byte in one place decides a byte in another.</div></div>
+<div class="entry" id="g-byte-model"><div class="term">Byte model</div><div class="def">A language model that reads and predicts single bytes instead of words or word pieces. The record&#x27;s model is very small and sees a short window of bytes at a time.</div></div>
+<div class="entry" id="g-chunked-scoring"><div class="term">Chunked scoring</div><div class="def">Scoring a long text by cutting it into windows and scoring each alone. Bytes at the start of a window get little or no context.</div></div>
+<div class="entry" id="g-control"><div class="term">Control</div><div class="def">A matched removal or change that should do nothing if the claim is right. A result only counts if its control stays quiet.</div></div>
+<div class="entry" id="g-curriculum"><div class="term">Curriculum</div><div class="def">The mix of examples a model is trained on. In the mechanism results, the mix of short and long gaps.</div></div>
+<div class="entry" id="g-floor"><div class="term">Floor</div><div class="def">The simplest method that could produce the same signal on the same data. A model&#x27;s result counts by how far it clears its floor.</div></div>
+<div class="entry" id="g-frozen-rule"><div class="term">Frozen rule</div><div class="def">A decision rule and its thresholds committed to a file before the first number is read, so that the verdict is not fitted to the result.</div></div>
+<div class="entry" id="g-grouped-folds"><div class="term">Grouped folds</div><div class="def">A way of splitting data for testing in which all rows from one session, task or document stay on the same side of the split.</div></div>
+<div class="entry" id="g-knock-out"><div class="term">Knock out</div><div class="def">Removing one part of the model at one position to see whether the behaviour survives. If it does not, that part was necessary.</div></div>
+<div class="entry" id="g-loose-and-rigid"><div class="term">Loose and rigid</div><div class="def">Two corpora that are the same byte for byte except in one respect: in the rigid one an early byte decides a late byte, in the loose one it does not.</div></div>
+<div class="entry" id="g-marker"><div class="term">Marker</div><div class="def">The short header that opens each block of a session, such as the start of a tool call. The markers carry the session&#x27;s structure; everything else is content.</div></div>
+<div class="entry" id="g-n-gram"><div class="term">N-gram</div><div class="def">A model that predicts the next byte from a fixed number of bytes just before it and nothing else. It cannot see far, which is why it serves as the local baseline.</div></div>
+<div class="entry" id="g-nats"><div class="term">Nats</div><div class="def">The unit of surprisal here. A sure thing costs zero nats. More nats means more surprise.</div></div>
+<div class="entry" id="g-owner-and-author"><div class="term">Owner and author</div><div class="def">In quoted record text, the owner is the person who kept the record and the author is the AI coding agent that wrote the entry.</div></div>
+<div class="entry" id="g-probe"><div class="term">Probe</div><div class="def">A very small classifier trained to read one fact from the model&#x27;s internal state at one position. It shows what the state holds, apart from what the model does with it.</div></div>
+<div class="entry" id="g-readout"><div class="term">Readout</div><div class="def">The place and the method by which a signal is read from a model. Several corrections in the record came from changing the readout, not the model.</div></div>
+<div class="entry" id="g-record-labels"><div class="term">Record labels</div><div class="def">Names such as TP, G, D, E or P followed by a number, and gate names, are how the record labels its task packs, designs, decisions, a review&#x27;s emergent findings and predictions. Quoted text keeps them as written; the plain words beside a quote say what it found, so a label can be read past.</div></div>
+<div class="entry" id="g-relay"><div class="term">Relay</div><div class="def">A link carried in two steps: one part of the model copies information to a waiting place, and a later part reads it from there.</div></div>
+<div class="entry" id="g-scaffold"><div class="term">Scaffold</div><div class="def">The record&#x27;s word for the short gap documents mixed into a corpus beside the long gap ones. With them the model learns the long gap far sooner.</div></div>
+<div class="entry" id="g-seed"><div class="term">Seed</div><div class="def">The random start of a training run. The same experiment over several seeds shows whether a result is a property of the method or of one run.</div></div>
+<div class="entry" id="g-surprisal"><div class="term">Surprisal</div><div class="def">How unlikely the model found the next byte, given the bytes before it.</div></div>
+<div class="entry" id="g-tag-and-payload"><div class="term">Tag and payload</div><div class="def">The early byte that decides, and the late byte it decides. The tag sits near the start of a document and the payload near its end.</div></div>
+<div class="entry" id="g-take"><div class="term">Take</div><div class="def">The record says a check takes when a positive control shows the effect it should, and a test only decides once its control has taken. In the formation findings the word also marks a saved step at which the model&#x27;s answer beats chance by a set margin and hiding the deciding byte puts it back near chance.</div></div>
+<div class="entry" id="g-trace-trajectory"><div class="term">Trace, trajectory</div><div class="def">The text of one agent session in order: the user&#x27;s turns, the agent&#x27;s turns, each tool call and each tool result.</div></div>
+<div class="entry" id="g-verifier"><div class="term">Verifier</div><div class="def">In outside work on agents named under Where this sits, a model trained to judge whether an agent&#x27;s steps are right.</div></div>
+</div>
+</div></section>
+</main>
+<footer class="wide" id="foot">
+<p class="cite-line">Built from the private record at commit 39d12a1ddff2.</p>
+<p style="margin-top:10px">The plain words, the section intros and the reading guide are these pages&#x27; own wording, not the record&#x27;s; they add no measurement and carry no chip. The look is the one chosen for the specdec findings site. Built with the help of Claude.</p>
+</footer>
+<p class="sr-only" id="copy-status" aria-live="polite"></p>
+</body>
+</html>

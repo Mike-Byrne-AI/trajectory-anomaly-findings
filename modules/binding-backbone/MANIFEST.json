@@ -1,0 +1,409 @@
+{
+  "id": "binding-backbone",
+  "record": "trajectory-anomaly (a private repository)",
+  "record_commit": "d830e7b881f65f61e55f2aab5ebeda60253d2d91",
+  "copied": "code from modules/source, a fork of the record's files maintained as tools (each code row says whether it still matches the record); artifacts copied from the record; text with LF line endings, binary byte for byte",
+  "forked_from_commit": "d7b0eb0be0d09e70be974f4456e3bc1a70f439fa",
+  "files": [
+    {
+      "path": "binding_backbone/__init__.py",
+      "from": "modules/source/binding-backbone/binding_backbone/__init__.py",
+      "role": "ship",
+      "bytes": 1807,
+      "sha256": "f463d6f5c992984c69ff1ae641eb5e57ec74b740fbe0427645e5696e35388240",
+      "record": "new"
+    },
+    {
+      "path": "binding_backbone/contrast.py",
+      "from": "modules/source/binding-backbone/binding_backbone/contrast.py",
+      "role": "ship",
+      "bytes": 12692,
+      "sha256": "787052ee8db19efced0bc9c1501b23e37db3c3a9653af851bbadd580e5952fc3",
+      "record": "new"
+    },
+    {
+      "path": "binding_backbone/figure.py",
+      "from": "modules/source/binding-backbone/binding_backbone/figure.py",
+      "role": "ship",
+      "bytes": 7613,
+      "sha256": "5d6225f34ef3bd40c0868365354b2029c69eec404e1df173a78dc5a00e0a99b6",
+      "record": "new"
+    },
+    {
+      "path": "binding_backbone/files.py",
+      "from": "modules/source/binding-backbone/binding_backbone/files.py",
+      "role": "ship",
+      "bytes": 17252,
+      "sha256": "9056a3d2a18673610a67c47e133910ee2e6dbf21c75f20d0d07f716dc772a52f",
+      "record": "new"
+    },
+    {
+      "path": "binding_backbone/generate.py",
+      "from": "modules/source/binding-backbone/binding_backbone/generate.py",
+      "role": "ship",
+      "bytes": 5993,
+      "sha256": "fa0fe36d691d46d0715ee62c98b2656e40961429ad482abbcc2d55204f74c974",
+      "record": "new"
+    },
+    {
+      "path": "binding_backbone/heads.py",
+      "from": "modules/source/binding-backbone/binding_backbone/heads.py",
+      "role": "ship",
+      "bytes": 39250,
+      "sha256": "867df1d82660701fddfc5e36cb0395ea0ccdc9bca7bb4ad1a03e313281844793",
+      "record": "new"
+    },
+    {
+      "path": "binding_backbone/model.py",
+      "from": "modules/source/binding-backbone/binding_backbone/model.py",
+      "role": "ship",
+      "bytes": 16321,
+      "sha256": "28638d566327c31855a6bbd53818324e44fe200aeaaf29c0ab6a570eb4cc46c9",
+      "record": "changed",
+      "renamed_from": "src/model.py"
+    },
+    {
+      "path": "binding_backbone/registry.py",
+      "from": "modules/source/binding-backbone/binding_backbone/registry.py",
+      "role": "ship",
+      "bytes": 5310,
+      "sha256": "e65fe2378aa258aa416f35d2e2c68514fbae38e0297b637e960ae15d06dfbcc3",
+      "record": "new"
+    },
+    {
+      "path": "binding_backbone/tokenizer.py",
+      "from": "modules/source/binding-backbone/binding_backbone/tokenizer.py",
+      "role": "ship",
+      "bytes": 1222,
+      "sha256": "232b9cdba92143bdaa9efd833caaa719119b1234a3339fdec97f0e60d2d47f85",
+      "record": "changed",
+      "renamed_from": "src/tokenizer.py"
+    },
+    {
+      "path": "binding_backbone/train.py",
+      "from": "modules/source/binding-backbone/binding_backbone/train.py",
+      "role": "ship",
+      "bytes": 10340,
+      "sha256": "3c201c7599ca3801a6e547a38306cc192e15b8442a2f53340081b8a577bc0370",
+      "record": "new"
+    },
+    {
+      "path": "binding_backbone/figure.svg",
+      "from": "modules/source/binding-backbone/binding_backbone/figure.svg",
+      "role": "support",
+      "bytes": 16641,
+      "sha256": "2c5c2861707e7ca2add65a23177d01358a59ca6f865dce465c0d902095382f4a",
+      "why": "the README's figure, drawn by `binding_backbone/figure.py` from the two models it shows",
+      "record": "new"
+    },
+    {
+      "path": "binding_backbone/models.json",
+      "from": "modules/source/binding-backbone/binding_backbone/models.json",
+      "role": "support",
+      "bytes": 31812,
+      "sha256": "7e27b742dd6730a616c2b6919ce94ff47092393038f1f4dc55b42076d1c0429b",
+      "why": "the list of models: each one's files, sha256, training settings, result files and the heads its answer needs",
+      "record": "new"
+    },
+    {
+      "path": "binding_backbone/record/README.md",
+      "from": "modules/source/binding-backbone/binding_backbone/record/README.md",
+      "role": "support",
+      "bytes": 7168,
+      "sha256": "5d7349b74996771a8e53107ed951ed2938a4772197971e8e17e9e17582a82efd",
+      "why": "the legend: what every key in the record's result files means",
+      "record": "new"
+    },
+    {
+      "path": "tests/__init__.py",
+      "from": "modules/source/binding-backbone/tests/__init__.py",
+      "role": "package",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "record": "as in the record"
+    },
+    {
+      "path": "quickstart.py",
+      "from": "modules/quickstart/binding-backbone.py",
+      "role": "example",
+      "bytes": 41414,
+      "sha256": "2645b796354519f5e7079e8cfae0015c2703e6d57f01bd21f365725db1f0de95"
+    },
+    {
+      "path": "binding_backbone/backbone/checkpoint.pt",
+      "from": "outputs/binding_rigid_sepmix_k4_d192_l4_seed1337_st6000/checkpoint.pt",
+      "role": "weights",
+      "bytes": 8871778,
+      "sha256": "6c21f850c1f7cf0070961c1b1648444f47cdbfaaa5533a39b27198ef6e602015",
+      "why": "the model `mix/1337`, the default: trained on the five-distance corpus with seed 1337",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/models/mix_1338/checkpoint.pt",
+      "from": "outputs/binding_rigid_sepmix_k4_d192_l4_seed1338_st6000/checkpoint.pt",
+      "role": "weights",
+      "bytes": 8871778,
+      "sha256": "33305c8849870effc034d4765fa1a7712849a356ac925edcb8e393dbcc617407",
+      "why": "the model `mix/1338`: trained on the five-distance corpus with seed 1338",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/models/mix_1339/checkpoint.pt",
+      "from": "outputs/binding_rigid_sepmix_k4_d192_l4_seed1339_st6000/checkpoint.pt",
+      "role": "weights",
+      "bytes": 8871778,
+      "sha256": "0eabbc4f98ad0871a8d53da848193420341d713c2e9fe07f3569e4f2886176e9",
+      "why": "the model `mix/1339`: trained on the five-distance corpus with seed 1339",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/models/one-gap-55_1337/checkpoint.pt",
+      "from": "outputs/binding_rigid_d192_l4_seed_1337/checkpoint.pt",
+      "role": "weights",
+      "bytes": 8808802,
+      "sha256": "716ce7871fd4188b34e8229bd1d8a5aa9f13a6a6c8e6adf0c6c2d0365ae4bfa3",
+      "why": "the model `one-gap-55/1337`: trained on the one-distance corpus with seed 1337",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/models/one-gap-55_1338/checkpoint.pt",
+      "from": "outputs/binding_rigid_d192_l4_seed_1338/checkpoint.pt",
+      "role": "weights",
+      "bytes": 8808802,
+      "sha256": "fc5acb90140c050990f3395a148aafa716e2b5c79f91e8ad5a65a11bc0cba137",
+      "why": "the model `one-gap-55/1338`: trained on the one-distance corpus with seed 1338",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/models/one-gap-55_1339/checkpoint.pt",
+      "from": "outputs/binding_rigid_d192_l4_seed_1339/checkpoint.pt",
+      "role": "weights",
+      "bytes": 8808802,
+      "sha256": "eb5dab234c9553cef41b0ee8a539cec871fcd1ecb53f7b5af422308d748ccd84",
+      "why": "the model `one-gap-55/1339`: trained on the one-distance corpus with seed 1339",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/data/binding_rigid_sepmix_k4.jsonl",
+      "from": "data/binding_rigid_sepmix_k4.jsonl",
+      "role": "data",
+      "bytes": 1726723,
+      "sha256": "35528d69cfa0b169d759cec3b499a11ce70ab8df32b4a10d205e186a997ce451",
+      "why": "the synthetic corpus of the three mix models; the quick start reads the documents their training runs held out"
+    },
+    {
+      "path": "binding_backbone/data/binding_rigid_v1.jsonl",
+      "from": "data/binding_rigid_v1.jsonl",
+      "role": "data",
+      "bytes": 540000,
+      "sha256": "70c632dc4b6f8b9b4b5030adc37bf3f42cc3844086b0877632b0c2da676bb5f3",
+      "why": "the synthetic corpus of the three one-gap models, 55 bytes between every tag and its answer"
+    },
+    {
+      "path": "binding_backbone/backbone/run_manifest.json",
+      "from": "outputs/binding_rigid_sepmix_k4_d192_l4_seed1337_st6000/run_manifest.json",
+      "role": "provenance",
+      "bytes": 1095,
+      "sha256": "31a672a415d8220abe6656819af069cda38db96f3a713e3a17a540a8380f62eb",
+      "why": "written by the training run of `mix/1337`: its settings, its seeds and the digest of its corpus",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/models/mix_1338/run_manifest.json",
+      "from": "outputs/binding_rigid_sepmix_k4_d192_l4_seed1338_st6000/run_manifest.json",
+      "role": "provenance",
+      "bytes": 1095,
+      "sha256": "c208442c417fb49f7e7fc50e0e04284918e3266f4fd4d63bc1408bb65eda5571",
+      "why": "written by the training run of `mix/1338`: its settings, its seeds and the digest of its corpus",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/models/mix_1339/run_manifest.json",
+      "from": "outputs/binding_rigid_sepmix_k4_d192_l4_seed1339_st6000/run_manifest.json",
+      "role": "provenance",
+      "bytes": 1095,
+      "sha256": "3a2754d95f5c77729a6fc53f0451c3f7bde0d9128123012bfbd16f1a337be196",
+      "why": "written by the training run of `mix/1339`: its settings, its seeds and the digest of its corpus",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/models/one-gap-55_1337/run_manifest.json",
+      "from": "outputs/binding_rigid_d192_l4_seed_1337/run_manifest.json",
+      "role": "provenance",
+      "bytes": 1088,
+      "sha256": "6e829a62c7c6a6cef9f0634e7ae850f41b76e5f80c56221b9a1d9ea12f1a9555",
+      "why": "written by the training run of `one-gap-55/1337`: its settings, its seeds and the digest of its corpus",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/record/a55_s1337.json",
+      "from": "outputs/tp79a/cells/a/a55_s1337.json",
+      "role": "result",
+      "bytes": 20216,
+      "sha256": "a2265050820a1b3399908c456224e8c0df82c7105c021d882441a37622730d7a",
+      "why": "what the record measured on `one-gap-55/1337` with 55 bytes between the tag and the answer",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/record/a55_s1338.json",
+      "from": "outputs/tp79a/cells/anchors/a55_s1338.json",
+      "role": "result",
+      "bytes": 18940,
+      "sha256": "4165f1af1b332267a44bf3cf41ed4c3441d4db452d163623972e2ddff213eb3e",
+      "why": "what the record measured on `one-gap-55/1338` with 55 bytes between the tag and the answer",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/record/a55_s1339.json",
+      "from": "outputs/tp79a/cells/anchors/a55_s1339.json",
+      "role": "result",
+      "bytes": 20242,
+      "sha256": "6f5bbf36904b23e20268e15dc62d887f6fce7d3adb4bddba39d5985054ba235b",
+      "why": "what the record measured on `one-gap-55/1339` with 55 bytes between the tag and the answer",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/record/c235_s1337.json",
+      "from": "outputs/tp79/cells/anchors/c235_s1337.json",
+      "role": "result",
+      "bytes": 15675,
+      "sha256": "0ccd33818a5116f494eac48c1cc8988a27456219cda730b63cc8d84ba4cfda95",
+      "why": "what the record measured on `mix/1337` with 235 bytes between the tag and the answer",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/record/c235_s1338.json",
+      "from": "outputs/tp79/cells/c/c235_s1338.json",
+      "role": "result",
+      "bytes": 15239,
+      "sha256": "7756f47957d5af887a95189496667cc0361a473ba8deddf250fb877a0f1e0775",
+      "why": "what the record measured on `mix/1338` with 235 bytes between the tag and the answer",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/record/c235_s1339.json",
+      "from": "outputs/tp79/cells/c/c235_s1339.json",
+      "role": "result",
+      "bytes": 16952,
+      "sha256": "c403aa9313532fb60f21f51da0fa257acb65b6de1030bbbd3feaa99152775ebd",
+      "why": "what the record measured on `mix/1339` with 235 bytes between the tag and the answer",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/record/c55_s1337.json",
+      "from": "outputs/tp79/cells/c/c55_s1337.json",
+      "role": "result",
+      "bytes": 18798,
+      "sha256": "30c122a454da98ee2ebbf97130caf03bf891df7fce61d15ce881997749b44e98",
+      "why": "what the record measured on `mix/1337` with 55 bytes between the tag and the answer",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/record/c55_s1338.json",
+      "from": "outputs/tp79/cells/c/c55_s1338.json",
+      "role": "result",
+      "bytes": 17985,
+      "sha256": "8c03c354522b49e71a37e1f496737f3c0a3e2e5bc492b67b8f028caf67a9255e",
+      "why": "what the record measured on `mix/1338` with 55 bytes between the tag and the answer",
+      "tracked": false
+    },
+    {
+      "path": "binding_backbone/record/c55_s1339.json",
+      "from": "outputs/tp79/cells/c/c55_s1339.json",
+      "role": "result",
+      "bytes": 18213,
+      "sha256": "d2a3189cecac2ce91f170b279877f7689ac4a764271c4f9280e53551d70baab8",
+      "why": "what the record measured on `mix/1339` with 55 bytes between the tag and the answer",
+      "tracked": false
+    },
+    {
+      "path": "tests/test_backbone_claim.py",
+      "from": "modules/source/binding-backbone/tests/test_backbone_claim.py",
+      "role": "test",
+      "bytes": 15936,
+      "sha256": "4c4eaeb41a1fae1fd13fec4b62f14467b5797e0f63a3fcb20abbe5358b9aa8ec",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_contrast.py",
+      "from": "modules/source/binding-backbone/tests/test_contrast.py",
+      "role": "test",
+      "bytes": 7704,
+      "sha256": "455907719302dc12967714c309d15c571abac98a24553a36b07f1d7d63dd09a1",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_files.py",
+      "from": "modules/source/binding-backbone/tests/test_files.py",
+      "role": "test",
+      "bytes": 11536,
+      "sha256": "100418a09fb5757a6ad763e52456fade8cb31838e5dd7376850b16fc6c99a19d",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_generate.py",
+      "from": "modules/source/binding-backbone/tests/test_generate.py",
+      "role": "test",
+      "bytes": 4350,
+      "sha256": "b29a8f08a5c470a8c7e67c9d9f0ddfe92f7e2722792050563eaeb39e067104c9",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_heads.py",
+      "from": "modules/source/binding-backbone/tests/test_heads.py",
+      "role": "test",
+      "bytes": 31879,
+      "sha256": "4be5c72c53cdec5c70dcad1e37a12d2e0cd32f796977b17a97a3e772e78860f5",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_model.py",
+      "from": "modules/source/binding-backbone/tests/test_model.py",
+      "role": "test",
+      "bytes": 8630,
+      "sha256": "46d6b1245a840b53c24333c03a3fc66fd732c37750f86c564606347df1c3804d",
+      "record": "changed"
+    },
+    {
+      "path": "tests/test_registry.py",
+      "from": "modules/source/binding-backbone/tests/test_registry.py",
+      "role": "test",
+      "bytes": 6887,
+      "sha256": "863fcf45c1a14f19559da6b8e54ae9eb6e0319bba17c8b1dce6e99bae6f0361a",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_tokenizer.py",
+      "from": "modules/source/binding-backbone/tests/test_tokenizer.py",
+      "role": "test",
+      "bytes": 1725,
+      "sha256": "add6be9a688d09c4dd1b64cdb4c7d0177ff973ea03791b7018c6e3a973666e4d",
+      "record": "changed"
+    },
+    {
+      "path": "tests/test_train.py",
+      "from": "modules/source/binding-backbone/tests/test_train.py",
+      "role": "test",
+      "bytes": 8854,
+      "sha256": "023372a12289b2a57bf342af0c07844cd225765e26eb52d62532f97b1ce432a8",
+      "record": "new"
+    },
+    {
+      "path": "LICENSE",
+      "from": "release/public/LICENSE",
+      "role": "licence",
+      "bytes": 908,
+      "sha256": "80d8594e2cbbf757fbdbe4eda239366aee74984ca05d3dbde17aaa2d7b08d4f5"
+    }
+  ],
+  "generated": [
+    "MANIFEST.json",
+    "README.md",
+    "pytest.ini",
+    "pyproject.toml",
+    "CHANGES.md",
+    "NOTES.md"
+  ],
+  "package": "binding_backbone",
+  "pyproject_sha256": "2f60abea46e2979919e1fc033fe90194db56006d866b3507c1db90e169027947"
+}

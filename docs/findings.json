@@ -1,0 +1,647 @@
+{
+ "record_commit": "39d12a1ddff2",
+ "findings_in_record": 126,
+ "findings": [
+  {
+   "id": "F61",
+   "group": "mechanism",
+   "headline": "Predictive-necessity is the lever: a matched loose-vs-rigid retrain isolates leg (b)",
+   "labels": [],
+   "plain_words": "Two corpora, identical except for whether the early byte decides the late one. A probe reads the link from the model almost perfectly where the link helps prediction, and much less well where it does not. F89 later found a model with no use for a link that still carried it.",
+   "file": "findings/json_validator/F61_predictive_necessity_is_the_lever_loose_vs_rigid_retrain.md",
+   "sha256": "db5dd5e4c0da453b0c61b0c53e5031112bf056944cbc3955ce15d1a5c6da7cbc",
+   "corrected_by": [],
+   "corrects": [],
+   "page": "findings.html#F61"
+  },
+  {
+   "id": "F67",
+   "group": "mechanism",
+   "headline": "The F62 binding head is CAUSALLY NECESSARY: activation-patching upgrades attention-mass correlation to necessity",
+   "labels": [],
+   "plain_words": "Knocking out one first layer attention head at the reading position destroys the link in models trained on one short gap, and barely moves the matched model whose early byte decides nothing.",
+   "file": "findings/json_validator/F67_activation_patch_f62_head_causal_necessity.md",
+   "sha256": "57b33c9b089a54c85c6c1253748c201f9ef2dbfab9acd636b8fbd6591e440721",
+   "corrected_by": [],
+   "corrects": [],
+   "page": "findings.html#F67"
+  },
+  {
+   "id": "F82",
+   "group": "mechanism",
+   "headline": "Within-window binding learnability frontier: a graded learnability decay (clean ≤135 B → init-sensitive ~167 B → HARD WALL by 235 B), and the leg-(b) gap DECAYS with binding strength BEFORE the cliff (qualifies F81)",
+   "labels": [],
+   "plain_words": "On corpora with one gap length, the link got harder to learn with distance and was not learned at the longest gap within the steps given. F100, F117 and F118 changed what this means.",
+   "file": "findings/json_validator/F82_binding_learnability_frontier.md",
+   "sha256": "a56b78ead89426e2ff9018d5904b28adc6457e4d8c80a19e025db9a91bc97b98",
+   "corrected_by": [
+    "F100",
+    "F117",
+    "F118"
+   ],
+   "corrects": [],
+   "page": "findings.html#F82"
+  },
+  {
+   "id": "F100",
+   "group": "mechanism",
+   "headline": "SCAFFOLD-RESCUES: on ONE matched rigid/loose corpus mixing separations {23, 55, 119, 167, 235} B, the F82 backbone (d192-l4, split-seed 42) learns the 235 B rigid binding at 3/3 seeds from the 6000-step tier (payload surprisal 0.010 / 0.018 / 0.015 nats; frozen ref-site decode 1.000 vs causal floor 0.490; anchors 1.000; split guards pass) — with FEWER complete 235 B binding windows than F82's failing single-separation cells — so F82's \"HARD WALL by 235 B\" was corpus-induced (no scaffold), not architectural; leg (a) reverts to F56's statement for the binding construction; D-20's reach caveat is PROPOSED for re-scope (user-only)",
+   "labels": [
+    "SCAFFOLD-RESCUES"
+   ],
+   "plain_words": "With short and long gaps mixed in one corpus, the same recipe learned the longest gap in every run, within a few thousand steps. F118 later showed the mix speeds learning up rather than making it possible.",
+   "file": "findings/json_validator/F100_scaffold_rescues_235B_binding_wall.md",
+   "sha256": "4ca388606c7ba4b3c8506d480c77eb8181e7f0bba8ff6e14a9f9d2b6be351af1",
+   "corrected_by": [
+    "F118",
+    "F117"
+   ],
+   "corrects": [
+    "F82"
+   ],
+   "page": "findings.html#F100"
+  },
+  {
+   "id": "F102",
+   "group": "mechanism",
+   "headline": "On the SCAFFOLDED (sep-mix) backbones the F62/F67 direct Layer-0 tag head is DISPENSABLE: knocking it out at the 55 B anchor is a no-op (3/3 seeds — payload surprisal 0.009→0.009 / 0.014→0.025 / 0.012→0.014 nats, decode stays 1.000, where F67's identical knock-out on single-separation backbones went 0.014→4.3 and 1.000→0.21), and at 235 B NO head reads the tag byte directly (top tag mass ≤ 1.3 %, 3/3) — the full-window binding F100 measured is carried by a two-hop RELAY: Layer 0 stamps the tag into the fixed-position delimiter/key bytes right after it (bytes 7/9/11/12/27; present in rigid AND loose), and rigid-only Layer-2/3 heads at the query read those slots at EVERY distance. Frozen pre-registered rule → INCONCLUSIVE (its premise — the direct head carries the anchor — is false here); post-hoc knock-out of the relay-reading head(s) DESTROYS the binding at BOTH distances — LM payload surprisal 0.010→1.97 / 0.018→1.90 / 0.015→3.35 nats at 235 B and 0.009→2.60 / 0.014→0.93 / 0.012→3.09 at 55 B (3/3 seeds; frozen decode 1.000→0.34–0.51 at 235 B), control heads and the loose arm inert in every cell",
+   "labels": [
+    "INCONCLUSIVE"
+   ],
+   "plain_words": "On the mixed corpus the old direct head is not needed. Read after the planned test came out inconclusive, a two step relay carries the link: the first layer copies the deciding byte into the bytes just after it, and a later head reads them from the end.",
+   "file": "findings/json_validator/F102_scaffolded_binding_is_a_relay_not_the_f62_head.md",
+   "sha256": "a630b2bfc0c3e453e0614e5b8c6e7ff722e7ecbc0f32d3d6f9ca1cb8cd353fc3",
+   "corrected_by": [
+    "F123"
+   ],
+   "corrects": [],
+   "page": "findings.html#F102"
+  },
+  {
+   "id": "F108",
+   "group": "mechanism",
+   "headline": "G-30 relay generality (TP-79, CPU eval-only, frozen rules): the in-window binding MECHANISM follows the training CURRICULUM, not the separation — on the scaffolded sep-mix backbones the fixed-slot RELAY carries the binding at 235 B AND at 55 B (RELAY-ONLY 3/3 + 3/3, the direct Layer-0 head dispensable), on the single-separation v1 backbones the direct head carries it at 55 B (DIRECT-ONLY on every valid cell), the sl512 coreference backbone reads type → value through DIRECT heads at 21–125 B (DIRECT-ONLY 3/3) and is not bound enough to ask at ≥ 205 B (VOID); slot perturbation reads MIXED (re-routing across a ~50-slot mailbox, CONTENT in one seed); anchor A2 FAILS by the frozen rule, so sub-test (a) is HALTED and reported only",
+   "labels": [
+    "DIRECT-ONLY",
+    "HALTED",
+    "RELAY-ONLY",
+    "VOID"
+   ],
+   "plain_words": "On the mixed binding corpus the relay carries the link at a short and at a long gap. On one short gap the direct head does, in a test that could only be reported until F110 fixed its control. A model trained on a mixed coreference corpus used direct heads. F123 later trained two more seeds of each recipe, and one of the mixed ones did not use the relay at the short gap.",
+   "file": "findings/json_validator/F108_g30_relay_generality_mechanism_follows_curriculum_relay_on_scaffolded_direct_head_on_single_sep.md",
+   "sha256": "6dbc8b3d639f6341cabce16fa244f5ab16029fcf776a0b89496d9645957f924b",
+   "corrected_by": [
+    "F123",
+    "F122",
+    "F119",
+    "F110"
+   ],
+   "corrects": [],
+   "page": "findings.html#F108"
+  },
+  {
+   "id": "F110",
+   "group": "mechanism",
+   "headline": "TP-79a (F108 open item 4, active-plan item 3(a)): with a pre-registered ONE-HEAD control the A2 anchor TAKES on both original v1 seeds, so F108's sub-test (a) becomes DECIDING — (a-55) DIRECT-ONLY 3/3 (the Layer-0 tag head is the only NECESSARY member in every seed: +4.30 / +2.09 / +3.89 nats; the 16–19-head reader sets ≤ 0.08) and (a-far) INCONCLUSIVE (119 B: no named route is necessary — knocking out EVERY named head moves 0.38 of B = 1.33; 135 B: RELAY-ONLY, R +2.14; 151 B: the direct head NECESSARY by the decode readout while the readers read PARTIAL). On single-separation backbones the direct head's necessity ends between 55 and 119 B and the frozen naming rule identifies no single successor route. TP-79's four-head control, re-measured, reads PARTIAL (+0.40) where its one-head replacements read ≤ 0.063 — the F108 control-cardinality lesson confirmed by measurement.",
+   "labels": [
+    "DIRECT-ONLY",
+    "INCONCLUSIVE",
+    "ONE-HEAD",
+    "RELAY-ONLY"
+   ],
+   "plain_words": "Rebuilt with a one head control, the blocked test passed its anchor and read the first layer head as the only necessary one among the heads it tested at the short gap, in all three runs. In that first layer it knocked out only two of the six heads alone, the named one and a control, so the other four were not tested alone; F122 later tested every head and found a second needed head in one of the three runs. At the middle gaps it was inconclusive; F114 and F121 looked further.",
+   "file": "findings/json_validator/F110_tp79a_one_head_control_a2_takes_a55_direct_only_afar_inconclusive.md",
+   "sha256": "b4a9423105d485f550a60ce8547970d483695ed6cb94c308f7b61846c6205efe",
+   "corrected_by": [
+    "F122",
+    "F121"
+   ],
+   "corrects": [
+    "F108"
+   ],
+   "page": "findings.html#F110"
+  },
+  {
+   "id": "F114",
+   "group": "mechanism",
+   "headline": "TP-88 (mechanism closers): under a training-time key rename the scaffolded relay RE-FORMS on the same delimiter slots (RELAY-ONLY 3/3 at 235 B and 55 B; the direct head not even named); on single-separation backbones the 119 B carrier is LAYER 0 AS A WHOLE (necessary where no single head was), 135 B is layers 0 + 1 in series, 151 B is below the LM bar",
+   "labels": [
+    "RELAY-ONLY"
+   ],
+   "plain_words": "Retrained from scratch with every key renamed, the mixed corpus models rebuilt the relay in all three runs, through positions that overlap the original ones partly, and at the longest gap in one run not at all. In one model trained on one middle gap, knocking out the whole first layer breaks the link; F121 found that knocking out one head in it alone costs most of the link.",
+   "file": "findings/json_validator/F114_tp88_training_time_key_rename_relay_reforms_119b_carrier_is_whole_layer_0.md",
+   "sha256": "c2fdfdc16d8c60518adeb9dbf523c5dbd98a573523cc2cb6b07cb8dd83937bcb",
+   "corrected_by": [
+    "F121"
+   ],
+   "corrects": [],
+   "page": "findings.html#F114"
+  },
+  {
+   "id": "F121",
+   "group": "mechanism",
+   "headline": "Every head knocked out ALONE at the 119 B single-separation cell (the single-head half of F114 open item 1): ONE-HEAD — layer-0 head L0H0 is NECESSARY by the LM readout (+1.078 nats, 0.81 of B 1.330), every other head NOT-NECESSARY (≤ 0.031). The record's \"layer 0 is necessary where no single head was\" at 119 B (F110's dated note, F114, the synthesis note of 2026-11-14) is WRONG: the stored cells had knocked out only two of layer 0's six heads alone (L0H1, L0H2), and never L0H0.",
+   "labels": [
+    "NOT-NECESSARY",
+    "ONE-HEAD"
+   ],
+   "plain_words": "Every head knocked out alone at the middle gap, in the model where the whole first layer had been needed. One first layer head, never tested alone before, costs most of the link by itself; the head an earlier rule had named for its attention to the deciding byte costs almost nothing. The earlier claim that no single head was needed there is withdrawn; how the link splits across the layer was not measured.",
+   "file": "findings/json_validator/F121_single_heads_119b_one_layer0_head_necessary.md",
+   "sha256": "eaf907694d3ffb5d73ede4fb99e65a3240bbfbb83a8717bf7f08f1ebb04ad5e7",
+   "corrected_by": [],
+   "corrects": [
+    "F110",
+    "F114"
+   ],
+   "page": "findings.html#F121"
+  },
+  {
+   "id": "F122",
+   "group": "mechanism",
+   "headline": "Every head knocked out ALONE in the 21 models of the backbone release (63 reads, pre-registered, CPU): no route class of the record changes (19 of 19 classed cells consistent), and the one-gap 55 B model of seed 1338 has TWO first-layer heads that are each NECESSARY alone (L0H1 +2.04, L0H2 +2.09 nats; B 1.34) and carry the tag jointly: swapped together the answer follows the donor in every document under all twelve tag pairs, swapped alone each moves it for some pairs and never for others. Also new: the renamed-key mix model of seed 1339 has NO head necessary alone at any gap; a capital A or C written at byte 12 of the shipped model overrides the tag; the \"MLP of layer 0 alone\" path patch is pair-specific; with each document moved later in the 256-byte window (every shift, 18 units) the frozen class is FOLLOWS-DOCUMENT in 8 units and DOES-NOT in 10: in the mix models from 55 B on the answer stays right (lowest 0.981) and the reader keeps looking at the same byte of the document, but in those of seeds 1338 and 1339 its knock-out alone falls under half of B at up to 155 of 193 shifts with no other head reaching half of B, and at 23 B all three mix models get moved documents wrong at some shifts (lowest 0.750 to 0.824); the MLPs of layers 0 to 2 at byte 12 are NECESSARY together at every gap by mean ablation, the MLP of layer 0 alone too, while by zero ablation the same knock-out leaves 0.894 to 1.000 of the documents right from 55 B on.",
+   "labels": [
+    "DOES-NOT",
+    "FOLLOWS-DOCUMENT"
+   ],
+   "plain_words": "Every head knocked out alone, in each of the models read for the backbone module. No circuit class changed. Of the three models trained on the one short gap, two need only the head the findings name; the third needs two first layer heads, each alone, and both attend to the deciding byte. A second read moved each document later in the window the model reads. In two of the three mixed models the documents were then still answered right at many places where no single head was needed, so one carrying head per model describes a document at the start of the window. The model the module loads by default kept its head needed at every place, at the four longer of its five gaps. At two of the middle gaps of the one gap models, most first layer heads are still untested alone.",
+   "file": "findings/json_validator/F122_every_head_alone_in_the_release_models_seed_1338_has_two_necessary_heads.md",
+   "sha256": "93716f691918de0940474673877882cff0be8f50348fb51e04cc9be5d148f60c",
+   "corrected_by": [],
+   "corrects": [
+    "F110",
+    "F108"
+   ],
+   "page": "findings.html#F122"
+  },
+  {
+   "id": "F117",
+   "group": "mechanism",
+   "headline": "TP-90 (F116 Part B's control, pre-registered): F82's single-separation 235 B corpus trained 12.5× longer — to 202,497 complete bindings, twice the scaffolded mix's total — never binds in any of three seeds; it is MEMORISED. Held-out payload surprisal goes from chance (1.39) to 5.4 – 6.4 nats, training payloads become 99 % predictable with the tag cut off, and the whole-stream held-out loss climbs 1.49 → 7.0 nats/byte. Frozen class: SCAFFOLD-NEEDED (bounded) — but the class name over-reads the run: \"more steps on a fixed 598 KB corpus\" is an EPOCHS manipulation (41 → 1,028 passes), not an exposure one. What is established is that F82's wall is not a step-budget artefact: repeating that corpus feeds memorisation, not the rule. Whether a scaffold is NEEDED stays open → TP-91.",
+   "labels": [
+    "SCAFFOLD-NEEDED"
+   ],
+   "plain_words": "Training the one gap corpus far longer on the same documents did not teach the link. The model memorised the documents instead.",
+   "file": "findings/json_validator/F117_tp90_repeating_f82s_235b_corpus_memorises_it_never_binds.md",
+   "sha256": "7d6469ce3a54561914265f3b09a66ab57523fba9ee5a61847c2308ed6d4faa72",
+   "corrected_by": [],
+   "corrects": [
+    "F100",
+    "F82"
+   ],
+   "page": "findings.html#F117"
+  },
+  {
+   "id": "F118",
+   "group": "mechanism",
+   "headline": "TP-91 (the corrected exposure control, pre-registered): the same single-separation 235 B recipe on a corpus of NEW documents ten times larger BINDS at 2/3 seeds with no scaffold — late (first valid take at the 150,000-step checkpoint, 202k complete bindings; one seed already bound at 120,000), abruptly, and with no memorisation. Held-out payload surprisal 0.0051 / 0.0026 nats (top-1 1.000) against chance 1.386; hiding the tag puts both back at 1.389. Frozen class: EXPOSURE-SUFFICES. F82's \"wall\" was reads taken an order of magnitude too early on a corpus too small to train longer without being memorised (F117). A short-separation scaffold is an ACCELERATOR — at least 18× fewer steps and 43× fewer 235 B bindings — not a requirement.",
+   "labels": [
+    "EXPOSURE-SUFFICES"
+   ],
+   "plain_words": "The same recipe on ten times as many new documents learned the longest gap with no mix, in two of three runs, after a very long flat stretch. The mix is a speed up, not a requirement.",
+   "file": "findings/json_validator/F118_tp91_single_separation_235b_binds_late_on_new_documents_no_scaffold.md",
+   "sha256": "84167b8e0e50112ca9ffc4b5b1256e2dd7d8890d4ba5e1dd9b32ca3318438e45",
+   "corrected_by": [],
+   "corrects": [
+    "F100",
+    "F82"
+   ],
+   "page": "findings.html#F118"
+  },
+  {
+   "id": "F119",
+   "group": "mechanism",
+   "headline": "TP-92 (pre-registered, CPU, nothing trained): the two unscaffolded 235 B models use DIFFERENT circuits. Seed 1338 is RELAY-ONLY — no head attends to the tag from the query (largest mass 0.002) and one layer-2 reader is necessary (+1.88 nats alone, +3.16 with its set; B 1.38). Seed 1339 is DIRECT-ONLY — one layer-0 head puts 0.88 of its attention on the tag 235 bytes back and knocking it out costs +3.69 nats, while its six \"readers\" together cost +0.001. Frozen class: SEED-SPLIT. The relay does not need a scaffold, a direct head can span 235 B, and under single-separation training which one forms is decided by the run.",
+   "labels": [
+    "DIRECT-ONLY",
+    "RELAY-ONLY",
+    "SEED-SPLIT"
+   ],
+   "plain_words": "The two models that learned the longest gap without a mix built different circuits: one a relay through positions near the deciding byte, the other a single first layer head that reads it directly. Widely spaced checkpoints showed no early sign of either; F120 looked closer.",
+   "file": "findings/json_validator/F119_tp92_unscaffolded_235b_models_seed_split_relay_and_direct_head.md",
+   "sha256": "99f3fdcb31ca3b1ec588929bbdd9139df574a57fa260adeb9bfbaa3734ab209f",
+   "corrected_by": [
+    "F123",
+    "F120"
+   ],
+   "corrects": [
+    "F108"
+   ],
+   "page": "findings.html#F119"
+  },
+  {
+   "id": "F120",
+   "group": "mechanism",
+   "headline": "TP-93 (pre-registered; two exact replays, a checkpoint every 1,000 steps): both circuits form the same way. The carrier's ATTENTION rises first, the readout follows within 1,000 – 3,000 steps, and the link goes from chance to a bound read inside 3,000 steps — after 114,000 (relay) and 131,000 (direct head) steps at chance. Frozen classes: seed 1338 INTERMEDIATE / ATTENTION-LEADS, seed 1339 ABRUPT / ATTENTION-LEADS. The relay's reader made one failed attempt first (attention to 0.36 at step 109,000, back to 0.01 at 110,000). Both replays equal TP-91's checkpoints tensor for tensor, through 150,000 steps.",
+   "labels": [
+    "ATTENTION-LEADS"
+   ],
+   "plain_words": "Both runs were repeated exactly, saving the model every thousand steps across the stretch where the link forms. In both, the carrying head's attention rose before the answer improved, and in one an earlier rise fell back first. One run per circuit.",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "sha256": "4512ef2604d28b73a145a499dee62fbf0f8a4d00bf66401e4ecdfefe605e0eb3",
+   "corrected_by": [],
+   "corrects": [
+    "F119"
+   ],
+   "page": "findings.html#F120"
+  },
+  {
+   "id": "F123",
+   "group": "mechanism",
+   "headline": "Fresh seeds of the two recipes, read under a rule frozen before any run (pre-registered; 9 training runs, each once): OVERALL SPLIT. The one-gap 55 B recipe CONFIRMS (both new models DIRECT-ONLY at 55 B, one first-layer head necessary alone in each). The mix recipe is SPLIT, 1 of 2: seed 1341 is RELAY-ONLY at 235 B, seed 1340 reads BOTH (a first-layer head with 0.23 of its attention on the tag 235 B back and the reader set are each PARTIAL, all named heads together NECESSARY) and is DIRECT-ONLY at 55 B. So \"the mix gives a relay\" is 4 of 5 seeds, not a rule, and a mix model can hold a head that reads the tag across 235 B. The seed 1337 retrain with the package's trainer equals the shipped model bit for bit (43 of 43 tensors).",
+   "labels": [
+    "DIRECT-ONLY",
+    "RELAY-ONLY"
+   ],
+   "plain_words": "Two new seeds of each recipe, trained after the rule that would class them and a guess at the outcome were committed. Both new one gap models use a first layer head that reads the deciding byte directly, as the first three did. Of the two new mixed models, one built the relay. The other uses a direct first layer head at the short gap; at the longest gap, by the record's knock out, that head and a set of later heads each cost part of the link, and all of them together break it. So the mix has given a relay in four of five seeds, and the recipe does not fix the circuit. F124 later knocked heads out another way, replacing a head's output by its output on another document, and found two heads at the longest gap of that model that are each needed alone.",
+   "file": "findings/json_validator/F123_fresh_seeds_one_gap_direct_2_of_2_mix_relay_1_of_2_retrain_bit_identical.md",
+   "sha256": "774264c027de0c8708d720f33d748c6d3904a57cddcc2b65c52e17c6b1eacd75",
+   "corrected_by": [],
+   "corrects": [
+    "F108",
+    "F119",
+    "F102"
+   ],
+   "page": "findings.html#F123"
+  },
+  {
+   "id": "F126",
+   "group": "mechanism",
+   "headline": "The recipe separation (pre-registered, nine training runs): at a matched number of training documents and a matched 6,000-step budget, the binding route still follows the gap mix. ROUTE-FOLLOWS-GAPS: the two new one-gap arms (as many documents as the mix, or trained as long) read DIRECT-ONLY 3 of 3 each, the mix arm with as few documents as the one-gap recipe reads RELAY-ONLY 3 of 3 (at 55 B and at 235 B), and both matched pairs separate. What the design does NOT match is the SAVED step: best-validation selection saved the mix side later in both pairs, and the og-long arm is the shipped one-gap model plus at most 1,000 steps (seed 1339's saved weights ARE the shipped model's).",
+   "labels": [
+    "DIRECT-ONLY",
+    "RELAY-ONLY",
+    "ROUTE-FOLLOWS-GAPS"
+   ],
+   "plain_words": "Nine more runs, to separate the gaps from what else the two recipes differ in: one gap on as many documents as the mix, one gap on its own documents, and the mix on as few documents as the one gap recipe, three seeds each and all trained as long as the mix. Every one gap run built the direct head and every mixed run the relay, so the circuit went with the gaps when documents and training steps were matched. Not matched: the step whose state was kept, which came later on the mixed side of both comparisons. The one gap runs on the recipe's own documents kept the released one gap model's state, or one at most a thousand steps past it. And what comes with the mix is not separated from it: how many complete links a training window holds at each gap, how often training passes over its text, and how long that text is.",
+   "file": "findings/json_validator/F126_recipe_separation_route_follows_gaps_at_matched_budget.md",
+   "sha256": "add907c9ca32123c784a364e8fce1dff3af7db4766346f63873d98bc63fc76be",
+   "corrected_by": [],
+   "corrects": [],
+   "page": "findings.html#F126"
+  },
+  {
+   "id": "F103",
+   "group": "labels",
+   "headline": "Real prospective is_error on Claude Code tool calls IS prefix-predictable at zero parameters: TP-77 (G-29 Gates 0+1) — Gate 0 PASS under two re-derived readings, Gate 1 PASS (R0 parsed-event rules 0.792 / word TF-IDF 0.724 / char TF-IDF 0.730 grouped out-of-fold AUROC; every session-cluster bootstrap CI clears 0.5 by > 0.2; all three survive Holm) → \"TP-78 may be authored\"; but tool identity alone reads 0.670 and the within-session mean is 0.65, so much of the pooled margin is BETWEEN-session; T2 Codex turn_aborted HALTS at Gate 0a (297 < 864)",
+   "labels": [],
+   "plain_words": "The label (does a tool call about to run come back as an error), the folds and the simple baselines, fixed before any model. The baselines already predict the label well above chance.",
+   "file": "findings/realism_transfer/F103_real_is_error_prefix_predictable_floors_register_gate1_pass.md",
+   "sha256": "395a5a8efba94c89fa18606a0fffe8e5584d68a4374055316eae3d2d9b6236e8",
+   "corrected_by": [],
+   "corrects": [],
+   "page": "findings.html#F103"
+  },
+  {
+   "id": "F104",
+   "group": "labels",
+   "headline": "On real prospective is_error the strongest zero-parameter detector is the labeled call's OWN LINE (char TF-IDF over one event: 0.811 on TP-78's row set L, 0.804 on the full set) — F103's 0.730 was the same content DILUTED over a six-event bag; the rule floor is short-range (the last 6 events ≈ the whole prefix); zero-parameter sequence surprisal carries ≤ 0.60; on L the TP-78 WORKS bar becomes 0.855 denial-free; erratum: F103's R0 0.7922 → 0.7928 (one two-folder session)",
+   "labels": [],
+   "plain_words": "Reading the character baseline at the call's own line, instead of over the last few events, makes it the strongest single detector the project ran on this label. Only combinations that include it score higher.",
+   "file": "findings/realism_transfer/F104_focal_line_floor_dominates_rules_short_range_surprisal_weak.md",
+   "sha256": "f48ea268e9e30eb61e35545564c442382ec68144303bb6e12ca8957617a9e7aa",
+   "corrected_by": [],
+   "corrects": [],
+   "page": "findings.html#F104"
+  },
+  {
+   "id": "F105",
+   "group": "labels",
+   "headline": "No pretrained LM (0.6–1.5 B) clears the focal-line content floor on real is_error; the null survives a read-site × layer re-read → TP-78 closes on Branch Z by the ceiling check",
+   "labels": [],
+   "plain_words": "Three frozen language models do not clear that baseline, and neither does one of them read at many layers and positions. The planned ladder of small models was cut on this result.",
+   "file": "findings/realism_transfer/F105_pretrained_ceiling_below_focal_line_floor_branch_z.md",
+   "sha256": "a86a4bbe9cec06b58b9703e848fd32a77090db74b17cea36cb4a11eb8c796921",
+   "corrected_by": [
+    "F106",
+    "F107"
+   ],
+   "corrects": [],
+   "page": "findings.html#F105"
+  },
+  {
+   "id": "F106",
+   "group": "labels",
+   "headline": "Under the FAIR four-fold comparator the frozen pretrained LM sits BETWEEN the rules and the focal-line char bag (fair gap −0.023 to −0.031, not F105's −0.045); a char₁ ⊕ frozen-LM joint head adds a MARGINAL, control-clean +0.014 [+0.008, +0.019] over char₁ (within-session +0.015 ± 0.003) and +0.010 over R0 ⊕ char₁ — the first real-label complementarity signal (model-dependent in SIZE: the two secondary LMs give +0.006 / +0.010, every CI > 0), still ≈ 0.03 below the bar",
+   "labels": [
+    "MARGINAL"
+   ],
+   "plain_words": "Trained on the same rows as the baseline, the frozen models close part of the gap and still sit below it. Joined with the baseline they add a little.",
+   "file": "findings/realism_transfer/F106_fair_comparator_narrows_f105_gap_frozen_lm_marginal_complement.md",
+   "sha256": "6e8a421a9b74db9531cab463b77f6a29330c9070bfe0ff563ad022f6b256875e",
+   "corrected_by": [],
+   "corrects": [
+    "F105"
+   ],
+   "page": "findings.html#F106"
+  },
+  {
+   "id": "F106-addendum",
+   "group": "labels",
+   "headline": "F106's two open questions measured (TP-81, post-hoc CPU, pre-registered): the frozen-LM dense head is DATA-BOUND at 36 k training rows (3/3 primaries still rising on the last doubling, +0.009 / +0.017 / +0.022 AUROC per doubling; the fitted line meets char₁ 0.805 at 2.1–6.6× the rows and the bar 0.855 at 11–272× — beyond an archive whose positives L already exhausts), and the +0.0135 complement is NOT a read-site or penalty artefact (last@14 −0.0003 vs C1, focal_mean@7 −0.0045 n.s., a 10× lighter dense penalty −0.0072 significantly WORSE)",
+   "labels": [
+    "DATA-BOUND"
+   ],
+   "plain_words": "The frozen models' scores were still rising with more training rows. Reaching the baseline would take, by extrapolation, more labelled calls than the archive holds.",
+   "file": "findings/realism_transfer/F106-addendum_2026_11_11_learning_curve_data_bound_complement_not_site_or_penalty_limited.md",
+   "sha256": "a126a11ec2f5981956cac0eac8d5c339ccccbcbe968588c68b969e36f6d1bc8d",
+   "corrected_by": [],
+   "corrects": [],
+   "page": "findings.html#F106-addendum"
+  },
+  {
+   "id": "F107",
+   "group": "labels",
+   "headline": "The ladder's bottom rungs MEASURED: an in-distribution d192 @ 256 backbone (R2 events and R3 bytes, 3 seeds each, 30 units) reads real is_error BELOW both frozen predictions — P2 and P5 REFUTED-DOWN, the trained tiny LM lands where the frozen 0.6–1.5 B LMs landed, Branch Z holds at these rungs",
+   "labels": [
+    "REFUTED",
+    "REFUTED-DOWN"
+   ],
+   "plain_words": "The two smallest rungs of the ladder were trained after all, on the same logs. Both scored below what had been predicted for them.",
+   "file": "findings/realism_transfer/F107_bottom_rungs_measured_p2_p5_refuted_down_branch_z_holds.md",
+   "sha256": "5c86d579968719954e9c7d181ca2c5f2c2d7d053c4204fcf8864712cb9df8897",
+   "corrected_by": [],
+   "corrects": [
+    "F105"
+   ],
+   "page": "findings.html#F107"
+  },
+  {
+   "id": "F111",
+   "group": "labels",
+   "headline": "TP-83 / G-8 / active-plan item 1: CodeTraceBench's human step-level failure labels (incorrect ∪ unuseful) on four foreign agent scaffolds are PREFIX-PREDICTABLE at zero parameters and LEXICAL — the labeled step's OWN action text is the strongest floor (char TF-IDF 0.774 task-grouped out-of-fold AUROC [0.740, 0.806]; word 0.769), the parsed-step rules read 0.753 with their history features adding nothing (R0 over the focal step alone = R0 over the whole prefix to 1e-4), six-step bags DILUTE (0.733–0.735), the step's own observation adds nothing (0.768), position alone 0.681; within-trajectory 0.75–0.79 (n = 346), so the signal is step-level, not trajectory base rate; Gate 1 PASS, locality LEXICAL, POSITIONAL flag off → the frozen stop rule CLOSES the sensor arm (plan item 2 stays gated for good). Strongly heterogeneous: SWE-bench / GPT-5 0.91, TerminalBench 0.65, Terminus2 0.61; a permuted-grouping twin inflates the content floors by +0.08 (task memorisation), vindicating task-grouped folds.",
+   "labels": [
+    "LEXICAL",
+    "PREFIX-PREDICTABLE"
+   ],
+   "plain_words": "On a public benchmark of human labelled agent steps, the step's own text predicts the label better than any history the simple baselines were given. Only simple baselines were run.",
+   "file": "findings/realism_transfer/F111_tp83_codetracebench_step_labels_lexical_zero_parameter_floor_closes_sensor_arm.md",
+   "sha256": "d327cf78fd6951c4f6eeab8dc7d2c3e5fb4c8898ca6a8629908dc2857bade1ca",
+   "corrected_by": [],
+   "corrects": [],
+   "page": "findings.html#F111"
+  },
+  {
+   "id": "F115",
+   "group": "labels",
+   "headline": "TP-89 (readout closers, no training): the trained d192 backbone adds NOTHING beyond the call-line char bag (the event backbone MARGINAL); the F112 \"repeat penalty\" is a LATER-DISPLACEMENT penalty that needs neither a visible twin nor a repeat; the real-trained LM's content surprisal is FLAT under full context (its marker delta falls a quarter)",
+   "labels": [
+    "LATER-DISPLACEMENT",
+    "MARGINAL",
+    "NOTHING"
+   ],
+   "plain_words": "Three closing checks, with nothing trained: the small model trained on the logs' bytes adds less to the baseline than the planned bar for adding anything, and the one trained on events adds a little; cells added afterwards suggest the extra surprise on a repeated call is about a call arriving later than its place; and a model trained on real traces gains nothing in its content readout from full context.",
+   "file": "findings/realism_transfer/F115_tp89_readout_closers_backbone_nothing_beyond_char1_displacement_penalty_real_lm_flat.md",
+   "sha256": "997156bf5525afd32372733c28d6670e7382a06e0e4b7095659ceff66edb09f8",
+   "corrected_by": [],
+   "corrects": [
+    "F112",
+    "F113"
+   ],
+   "page": "findings.html#F115"
+  },
+  {
+   "id": "F109",
+   "group": "scorer",
+   "headline": "TP-84 / G-25: the first battery of TRAJECTORY-DEPENDENCY violations — dependency inversion, orphan result, tool-NAME coreference mismatch, redundant loop, role-sequence break — read AT the violation site on held-out synthetic traces against the F95 backoff floor: every detected type is DETECT-AT-FLOOR (a ≤ 20-byte local model reproduces 102–333 % of the LM's site signal; shuffle anchor 136 %), the redundant loop is BLIND in both directions (the verbatim copy is NOT cheaper for the LM: +0.05–0.07 nats, sign 0.58–0.75), and the NAME-coreference \"D-20 cell\" is confounded by construction — the result header's name is locally predictable from the use block's argument tail, so the frozen k = 20 floor reads it (f = 1.15) while the k ≤ 12 floors are blind (negative). F79's \"local block-transition detector\" verdict extends from shuffle to the whole trajectory-frame family; F14's open question 4 is answered: byte-preserving trajectory anomalies ARE detected, and all of them locally.",
+   "labels": [
+    "BLIND",
+    "DETECT-AT-FLOOR",
+    "TRAJECTORY-DEPENDENCY"
+   ],
+   "plain_words": "Five kinds of broken trajectory in held out synthetic sessions, read where they break. The model notices four, and a short n-gram notices those just as well; the repeated call read as blind until F112.",
+   "file": "findings/realism_transfer/F109_g25_trajectory_dependency_battery_every_type_at_floor_loop_blind.md",
+   "sha256": "6bdd685b73489fe015a3ae869e100aa89143b151d4436d0fba60e72353cababc",
+   "corrected_by": [
+    "F112"
+   ],
+   "corrects": [],
+   "page": "findings.html#F109"
+  },
+  {
+   "id": "F112",
+   "group": "scorer",
+   "headline": "TP-85: the F109 battery RE-READ under a FULL-LEFT-CONTEXT scorer. per_token_surprisal scores a long text as INDEPENDENT, byte-0-aligned 256-B chunks, so at the scoring readout a byte's usable context is uniform on [0, 255] (mean ≈ 128 B) — and F109's redundant-loop copy had its complete original in-chunk for 5.4 % of its bytes (none for 43.7 %). With sliding_surprisal (every byte gets the full 255-B left window the model was trained with) the loop cell RE-CLASSES from BLIND to DETECT-AT-FLOOR on the whole-copy readout (sign+ 1.00 / 0.96 / 1.00 of 24; f 1.12 vs the re-derived shuffle anchor 1.31) and its TAIL — the copy bytes beyond the first 20, where a ≤ 20-byte floor's delta is exactly 0 by construction — reads a sign-consistent REPEAT PENALTY of +0.070 / +0.087 / +0.070 nats/byte (24 / 23 / 22 of 24 positive) against a NEGATIVE drift control: no induction discount at this scale; the verbatim repeat is read as LESS likely once the model can see what it repeats. The four one-block header cells move ≤ 8 % (f down 0.01–0.08) and stay DETECT-AT-FLOOR. The chunk handicap is a few percent on a 20-byte site and the whole result on a 170-byte span; every \"256-byte window\" statement at the scoring readout in this project was a mean-128-byte statement.",
+   "labels": [
+    "BLIND",
+    "DETECT-AT-FLOOR",
+    "FULL-LEFT-CONTEXT"
+   ],
+   "plain_words": "The scorer had been scoring long texts in separate windows. With a full window for every byte, the blind case is detected, at the n-gram's level.",
+   "file": "findings/realism_transfer/F112_tp85_sliding_scorer_loop_reclassed_detect_at_floor_tail_repeat_penalty.md",
+   "sha256": "23096074e5b39a22c22f1bdbd8b50965146f6501dcf65e27ef1962942ad4e7aa",
+   "corrected_by": [
+    "F115"
+   ],
+   "corrects": [
+    "F109"
+   ],
+   "page": "findings.html#F112"
+  },
+  {
+   "id": "F112-addendum",
+   "group": "scorer",
+   "headline": "TP-87: the realism arm (F78 / F79 / F95) re-read under the full-left-context scorer. DEFLATE-STANDS, and the local lower bound TIGHTENS: ≥ 59 % → ≥ 63 %. With every byte given its full 255-byte left window, the real marker-channel shuffle delta FALLS 5–7 % on all three anomaly seeds and both masks (seed 42 full +0.3488 → +0.3256, 20/20; 43 +0.3227 → +0.3054; 44 +0.3230 → +0.3073; frame −3.7 … −5.3 %), the backoff floor is scorer-independent (k = 12 +0.2062), so the local share rises 0.591 → 0.633 (0.635 / 0.651; frame 0.644–0.649). F112's direction prediction — \"the LM side would rise a few percent, the ≥ 59 % bound would loosen slightly\" — is REFUTED on real traces: the mean-128-byte chunked scoring had been INFLATING the LM's real marker delta, not handicapping it. The ALL-bytes delta is unchanged (+0.006); the real CONTENT channel's original mean is HIGHER under full context (5.155 vs 5.008 nats/byte, +2.9 %). Filed as an addendum by the frozen rule (no class changes; the LM moved < 10 %).",
+   "labels": [
+    "DEFLATE-STANDS",
+    "REFUTED"
+   ],
+   "plain_words": "The same correction on real traces lowers the model's signal, which tightens the earlier bound on how much of it is local.",
+   "file": "findings/realism_transfer/F112-addendum_2026_11_13_realism_arm_under_sliding_scorer_bound_tightens.md",
+   "sha256": "c08485831a0771ac3ac9f88c0efdf4de403a8aa58c90fd53a24f84c4ba9987cf",
+   "corrected_by": [],
+   "corrects": [
+    "F95",
+    "F79",
+    "F77",
+    "F78"
+   ],
+   "page": "findings.html#F112-addendum"
+  },
+  {
+   "id": "F113",
+   "group": "scorer",
+   "headline": "TP-86: F112's loop TAIL repeat penalty is REPEAT-SPECIFIC — an UNSEEN native pair copied to an out-of-place site reads ≈ 0 on its tail (+0.008 / +0.004 / +0.005 nats/byte drift-adjusted, signs 0.50–0.67, 0.07 × the anchor), a FOREIGN pair reads +0.072 / +0.155 / +0.082 (24/24 in every seed), the verbatim copy +0.070 / +0.087 / +0.070 (anchor reproduced to 6e-7) — so the penalty needs a VISIBLE EARLIER COPY (H1), not an out-of-place position (H2). Post-hoc, the swap's two halves and the primary's variants split the same way: a pair whose content overlaps what the model has just seen reads MORE surprising (DOWN +0.042 / +0.071 / +0.043; later_after +0.028 / +0.036 / +0.030), one moved AWAY from the content it overlaps reads LESS (later_before −0.041 / −0.069 / −0.051, 0 of 15 positive) — a graded \"already-seen content\" penalty, descriptive only.",
+   "labels": [
+    "REPEAT-SPECIFIC"
+   ],
+   "plain_words": "A control for the repeated call: an unseen pair in the wrong place read as normal, a foreign pair did not. F115 later read this differently.",
+   "file": "findings/realism_transfer/F113_tp86_repeat_penalty_is_repeat_specific_unseen_pair_reads_zero.md",
+   "sha256": "cd4b965094831a0a919f512dac4d0466e942776ae8f5e3a9bcd76405006ad1a1",
+   "corrected_by": [
+    "F115"
+   ],
+   "corrects": [],
+   "page": "findings.html#F113"
+  },
+  {
+   "id": "F2",
+   "group": "answer",
+   "headline": "Top-K dominated by content novelty, NOT trajectory structure",
+   "labels": [],
+   "plain_words": "The bytes the model finds most surprising are rare content such as names and code, not the places where a session's structure breaks.",
+   "file": "findings/mechanism/F2_top_k_dominated_by_content_novelty_not_trajectory_structure.md",
+   "sha256": "5fafafe8b60e0cd73748f95171278a3f7434c61481384e58bc5f2bfc8b1b5f4e",
+   "corrected_by": [],
+   "corrects": [],
+   "page": "findings.html#F2"
+  },
+  {
+   "id": "F77",
+   "group": "answer",
+   "headline": "Realism gate (TP-24): trajectory STRUCTURE transfers to real CC traces; CONTENT novelty dominates the session metric and dilutes the structural signal",
+   "labels": [],
+   "plain_words": "On real sessions the session average is swamped by unfamiliar content, while the structural markers are predicted almost as well as on synthetic data. F99 later found that the converter writes those markers.",
+   "file": "findings/realism_transfer/F77_realism_gate_structure_transfers_content_dominates.md",
+   "sha256": "820f9023a63d64e067985d40080c2f05f960457213229fa148953916e77e10b0",
+   "corrected_by": [
+    "F79",
+    "F95",
+    "F112-addendum"
+   ],
+   "corrects": [],
+   "page": "findings.html#F77"
+  },
+  {
+   "id": "F78",
+   "group": "answer",
+   "headline": "A structure-restricted readout RECOVERS the real-trace trajectory signal: marker-channel shuffle delta transfers at near-synthetic strength (F77's dilution mechanism confirmed)",
+   "labels": [],
+   "plain_words": "Restricting the readout to the structural markers recovers a clear shuffle signal on every real session tested.",
+   "file": "findings/realism_transfer/F78_marker_channel_readout_recovers_real_trajectory_signal.md",
+   "sha256": "c42a6bc556e0ffd88efca86c3d372aae427296ae8c4e92fa3d2cc1b2a0de8fc1",
+   "corrected_by": [
+    "F79",
+    "F95",
+    "F112-addendum"
+   ],
+   "corrects": [],
+   "page": "findings.html#F78"
+  },
+  {
+   "id": "F79",
+   "group": "answer",
+   "headline": "F78's marker-channel transfer is SUBSTANTIALLY local block-transition statistics: a same-locality n-gram floor reproduces ≥52% on real (98% on synthetic) → DEFLATE",
+   "labels": [],
+   "plain_words": "A short n-gram fitted on the same data reproduces at least half of that recovered signal, so most of it is local block order; what the rest is was argued, not measured.",
+   "file": "findings/realism_transfer/F79_marker_channel_floor_deflates_to_local_block_transition.md",
+   "sha256": "18e4d8a209139b49aa08aadbeb889dfe514fe9c34da6d94d80decb297c474a5b",
+   "corrected_by": [
+    "F92",
+    "F95",
+    "F112-addendum"
+   ],
+   "corrects": [
+    "F77",
+    "F78"
+   ],
+   "page": "findings.html#F79"
+  },
+  {
+   "id": "F80",
+   "group": "answer",
+   "headline": "Train ON the real-trace distribution: is the dead content channel intrinsically uninformative, or just OOD-saturated? (in-distribution re-run of the F77/F78 channel decomposition)",
+   "labels": [],
+   "plain_words": "A model trained on real traces learns their content and still shows almost no trajectory signal in it.",
+   "file": "findings/realism_transfer/F80_in_distribution_content_channel_test.md",
+   "sha256": "79db4a0a3b0fedbf2d986aa0bda93bfc217d4418ba2e2dd7bdd2ef2dbd67d935",
+   "corrected_by": [],
+   "corrects": [],
+   "page": "findings.html#F80"
+  },
+  {
+   "id": "F89",
+   "group": "answer",
+   "headline": "Real Read(X)→Edit(X) path coreference READS OUT on real path tokens when engineered in-reach + predictively-necessary: §5 Branch A CONFIRM (the project's FIRST real-data non-local readout). BUT the F61 leg-(b) DECODE isolation does NOT reproduce — the LOOSE backbone's representation carries the high-entropy real-path coreference REGARDLESS of predictive-necessity (permutation-confirmed decode 0.97 vs floor 0.51), the F46→F59 readout-geometry pattern STRONG for real tokens (vs F61's single-letter loose 0.654). Predictive-necessity gates the LM's native USE (detection), NOT the representation",
+   "labels": [],
+   "plain_words": "A real long range link, a file read and later edited, is read out when placed within reach; in real logs it almost never is. A model trained with no use for the link still carried it, so for real file paths, need decided whether the model used the link, not whether a probe could find it.",
+   "file": "findings/realism_transfer/F89_real_readedit_coreference_predictive_necessity.md",
+   "sha256": "ec54d76a40889d2d8f132d1f92ce4e2dbe9f2a1c220f02f7ae51c4980b2e6640",
+   "corrected_by": [],
+   "corrects": [],
+   "page": "findings.html#F89"
+  },
+  {
+   "id": "F95",
+   "group": "answer",
+   "headline": "TP-72: the BACKOFF n-gram floor RESTORES coverage but the order sweep is STILL not an identified range dial (Gate-1 HALT, no B2 branch) — the decline is now λ-over-trust of fit-corpus contexts off-distribution, not coverage collapse. Two results survive: the backoff floor at its peak order tightens F79's local lower bound from ≥52% to ≥59% (the DEFLATE hardens), and the effective-order diagnostic MEASURES that real traces carry at most ~7.9 bytes of seen context (of 20 permitted) vs synthetic's 19.3. Arm A2 (fresh anomaly seeds {43–47}): both frozen rules fire and AGREE — A2-NAME-NULL (median d_name/d_frame = 0.113, name sign near-chance 4/5) AND A2-BAND-CONFIRM — closing F77's tool-name confound and discharging F78 OQ4 on never-observed seeds.",
+   "labels": [
+    "BAND-CONFIRM",
+    "NAME-NULL"
+   ],
+   "plain_words": "A backoff n-gram fixes the coverage problem and still cannot serve as a dial for range on unfamiliar data. It tightens the local bound.",
+   "file": "findings/realism_transfer/F95_backoff_floor_coverage_restored_range_still_unidentified.md",
+   "sha256": "62d0535105c46d2bce08592f626e623e8f5c2ac9d58383969074c9863f8cf8b3",
+   "corrected_by": [
+    "F112-addendum"
+   ],
+   "corrects": [
+    "F79",
+    "F77",
+    "F78"
+   ],
+   "page": "findings.html#F95"
+  },
+  {
+   "id": "F99",
+   "group": "answer",
+   "headline": "The realism arm's \"frame\" is CONVERTER-IMPOSED: convert_real_traces.py renders real Claude Code logs into the synthetic corpus's own [user] / [claude] / [tool_use:NAME] / [tool_result:NAME] tag literals, so F77's \"the model predicts the literal frame at 0.009 nats on real data\" partly measures the project's renderer; what is genuinely real in the MARKER channel is block ORDER and tool NAMES — re-scopes F77/F78, strengthens F79/F92/F95",
+   "labels": [
+    "CONVERTER-IMPOSED"
+   ],
+   "plain_words": "The frame the model predicts on real traces is written by the project's own converter, which narrows what the transfer result can mean.",
+   "file": "findings/realism_transfer/F99_converter_imposed_frame_scopes_f77_f78.md",
+   "sha256": "6b93dec6cafad7970e5f53f10895785e598bfb9f301c60dae92f1809fe562b5b",
+   "corrected_by": [],
+   "corrects": [],
+   "page": "findings.html#F99"
+  },
+  {
+   "id": "F97",
+   "group": "corrections",
+   "headline": "The counting DISC leg's headline cells are reproduced by a DECLARED-DIGIT MARGINAL shortcut the arm's floors cannot see: a digit-only classifier scores 1.000 on F75's n=3 and n=max buckets and 0.80 overall on F57's protocol; the trained F57 discs fall to 0.52–0.59 under a digit-BALANCED corrupt draw, and the F75 discs INVERT at the unseen +1 gap",
+   "labels": [
+    "DECLARED-DIGIT",
+    "MARGINAL"
+   ],
+   "plain_words": "A rule that looks only at the declared digit matches the headline results of the counting classifiers.",
+   "file": "findings/json_validator/F97_counting_disc_digit_marginal_shortcut.md",
+   "sha256": "29c167fcf3c423b8b2b9ffa0d9f4b0de368d77e250d20a0542eab8c511a79245",
+   "corrected_by": [],
+   "corrects": [
+    "F57",
+    "F75"
+   ],
+   "page": "findings.html#F97"
+  },
+  {
+   "id": "F101",
+   "group": "corrections",
+   "headline": "The A1 SPECIALIST checkpoints' LM head is UNTRAINED (classification-only loss on a tied input/output embedding): on clean v1 sessions it sits at the uniform floor ln 256 = 5.545 nats/byte (5.52–5.59 across four specialists) vs 0.207 for the plain LM — so F31's r=−0.31, F47's path \"bump\" and F48's \"tr_mm is invisible to the LM head\" all read a dead instrument; path_injection ≈ chance SURVIVES on real LM heads (F12/F14/F41/F51), F48's mechanism sentence does NOT (tr_mm IS detected by plain LMs: F12 0.839 / F14 0.921 / F50 0.778)",
+   "labels": [],
+   "plain_words": "Checkpoints trained only to classify have an untrained language model head. Three earlier findings had read surprisal from them.",
+   "file": "findings/mechanism/F101_specialist_lm_head_untrained_uniform_floor.md",
+   "sha256": "515bc3509fb87a3dc69991c323597c3a5abf23318ba96f195e6e374f479d33c9",
+   "corrected_by": [],
+   "corrects": [
+    "F31",
+    "F47",
+    "F48"
+   ],
+   "page": "findings.html#F101"
+  },
+  {
+   "id": "F116",
+   "group": "corrections",
+   "headline": "Pre-archive audit (2026-11-15): two sentences the record carries are weaker than they read. (A) The classifier arm's published AUROCs are the BEST of 60–80 validation checks on the reported metric — every published per-seed value equals its log maximum (84/84 runs), the median checkpoint of the path_injection specialist reads 0.501 where 0.605 is published, and all nine F41 capacity cells have median checkpoints of 0.43–0.51, so \"capacity does not matter\" (F41) is a null on a task with no signal at any size, not a measurement of capacity on learnable structure. (B) F82's single-separation 235 B \"wall\" and F100's \"scaffold rescues it\" never separated the scaffold from EXPOSURE: F82's cells saw at most 16,200 complete 235 B bindings (and were READ at ≤ 10,800), the 119 B cell that bound saw 32,989, the scaffolded mix 97,209 — separation and exposure are collinear. \"Not architectural\" stands; \"a scaffold is needed\" is untested. TP-90 is the pre-registered decider.",
+   "labels": [],
+   "plain_words": "Every published score in the early classifier arm was the best of many validation checks. At a typical check the capacity comparison read at chance for every model size.",
+   "file": "findings/methodology/F116_pre_archive_audit_selection_on_reported_metric_and_exposure_collinearity.md",
+   "sha256": "e500f5d8852fa4564428602129668fe4f7e9eb7cb572feffeb9fb72490d5abe8",
+   "corrected_by": [],
+   "corrects": [
+    "F41"
+   ],
+   "page": "findings.html#F116"
+  }
+ ]
+}

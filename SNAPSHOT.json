@@ -1,0 +1,1203 @@
+{
+ "name": "trajectory-anomaly-findings",
+ "record": "trajectory-anomaly (a private repository)",
+ "record_commit": "39d12a1ddff26d0bda0245deea4b36bed2f7bda1",
+ "made_on": "2026-12-07",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "bytes": 8,
+   "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+  },
+  {
+   "path": ".gitignore",
+   "bytes": 28,
+   "sha256": "a51104264729e7b362ea8c739de0ada29ba6e4f6047580ec3a3fd330ad20fd47"
+  },
+  {
+   "path": "CITATION.cff",
+   "bytes": 953,
+   "sha256": "89e3df892cbb07d28d6351c622dded8c608983a02b07a0552b901ddd686993d7"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 908,
+   "sha256": "80d8594e2cbbf757fbdbe4eda239366aee74984ca05d3dbde17aaa2d7b08d4f5"
+  },
+  {
+   "path": "README.md",
+   "bytes": 10672,
+   "sha256": "3a2e8630ac04aa4095bd36fb9c3302e189c2a47b0e15c8f32ef2f680fcf7e76f"
+  },
+  {
+   "path": "docs/.nojekyll",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "docs/card.png",
+   "bytes": 88957,
+   "sha256": "a35583cac77f673eec4260640b2d8704c0d30a41e1c634a2f3a6c9ccfd16b8cd"
+  },
+  {
+   "path": "docs/favicon.svg",
+   "bytes": 986,
+   "sha256": "c42dea489a5d8194b671954447d57f4dc0b0d5e1df52b8aaa1758ec5cbb2412d"
+  },
+  {
+   "path": "docs/findings.html",
+   "bytes": 108860,
+   "sha256": "0ad2469e3b2d5219abbb3372d160b7aa2819eb26b9d8299444e8c3b189b81b75"
+  },
+  {
+   "path": "docs/findings.json",
+   "bytes": 49123,
+   "sha256": "445b071a07252616fb979b478f7f246575ae3f859937b712c490c0aba10faaba"
+  },
+  {
+   "path": "docs/fonts/STIXTwoText-OFL.txt",
+   "bytes": 4519,
+   "sha256": "0c8825913b60d858aacdb33c4ca6660a7d64b0d6464702efbb19313f5765861a"
+  },
+  {
+   "path": "docs/fonts/STIXTwoText[wght].woff2",
+   "bytes": 158184,
+   "sha256": "e2a13a91ad5d98da25a6972e8b19ce216e1997037004d9051290d0094b10a58b"
+  },
+  {
+   "path": "docs/fonts/SourceCodePro-LICENSE.md",
+   "bytes": 4473,
+   "sha256": "0b2c3168605cb4f3ba54cf3cf2003f67ff894c66484c75702007f23eda92c353"
+  },
+  {
+   "path": "docs/fonts/SourceCodePro-Medium.ttf.woff2",
+   "bytes": 73924,
+   "sha256": "924641f3612b80982d2d32350d4bed27fad682d7220b3dcf2f3370c94b949c34"
+  },
+  {
+   "path": "docs/fonts/SourceCodePro-Regular.ttf.woff2",
+   "bytes": 74052,
+   "sha256": "714eee29b70d191f5bf4b3a06b68f2c50522b1303d31c7d44dcefdcc5f9defd0"
+  },
+  {
+   "path": "docs/glossary.html",
+   "bytes": 12942,
+   "sha256": "75cf508d0965fe246080b02279d4be4ee31ed8b35343e3b589f1f036389e0567"
+  },
+  {
+   "path": "docs/index.html",
+   "bytes": 99636,
+   "sha256": "fa69f24f4de6fc51beaa32fd522c02aa042b9980a22156e5764a38f6f603ca68"
+  },
+  {
+   "path": "docs/limits.html",
+   "bytes": 28426,
+   "sha256": "924961f86b411a2af0389f37d9836cdaabd7cde1f5d93c3feb0a8e738c5af1c2"
+  },
+  {
+   "path": "docs/modules.html",
+   "bytes": 355778,
+   "sha256": "68f08ad87d63e0c5e13ce33f308821bb6c3892f303e182a4075785d092f8de57"
+  },
+  {
+   "path": "docs/modules/agent-log-parser.zip",
+   "bytes": 844890,
+   "sha256": "db4f9190f2fde6df58791acdf702868400c10eac344055c81c3ebab14e1ac9b7"
+  },
+  {
+   "path": "docs/modules/lexical-floor.zip",
+   "bytes": 731282,
+   "sha256": "48dbaebcf87734c8bf9759bc84b947342cfc4a64c2bd3e53cfd67024e97fa746"
+  },
+  {
+   "path": "docs/quotes.json",
+   "bytes": 169694,
+   "sha256": "31cf43212fa8766f25393d067f7b30cc5744be5c92c31937e8c779c1e77c388d"
+  },
+  {
+   "path": "docs/site.js",
+   "bytes": 7453,
+   "sha256": "e9596372dda2c628dfd8d38c5a0b5177caf02afe2c5e6ec23cded38d369db7cb"
+  },
+  {
+   "path": "docs/style.css",
+   "bytes": 44250,
+   "sha256": "210603f72f2cb9660f77029c79cdd9d7ad2d0dc3245d1c20d3de0c813d12bec7"
+  },
+  {
+   "path": "modules/README.md",
+   "bytes": 6351,
+   "sha256": "2f800c540ddb5971bb3b80fa263a35c5e954c0dc57ecd27585d94c7e76f097e9"
+  },
+  {
+   "path": "modules/agent-log-parser/CHANGES.md",
+   "bytes": 22902,
+   "sha256": "b9435ea9072019da89dd46cc9f0071a10964c311f3beabb8a9c1483dc8524271"
+  },
+  {
+   "path": "modules/agent-log-parser/LICENSE",
+   "bytes": 908,
+   "sha256": "80d8594e2cbbf757fbdbe4eda239366aee74984ca05d3dbde17aaa2d7b08d4f5"
+  },
+  {
+   "path": "modules/agent-log-parser/MANIFEST.json",
+   "bytes": 9464,
+   "sha256": "d544d5353e7edf106838dffe49ad25987ae11970a2c39c5280aa0063532ccd99"
+  },
+  {
+   "path": "modules/agent-log-parser/NOTES.md",
+   "bytes": 43622,
+   "sha256": "6b345f1e02460e0ca7fc4edd2accee90cda33bf73f163c5686a73363505e83e5"
+  },
+  {
+   "path": "modules/agent-log-parser/README.md",
+   "bytes": 4417,
+   "sha256": "ba6fe269635e6526052cfca2ee43ba6b7bdb32b3ffa442db50955e9313022557"
+  },
+  {
+   "path": "modules/agent-log-parser/agent_logs/__init__.py",
+   "bytes": 2086,
+   "sha256": "23f35c85a84ae2cb276c92df078c7fc798301201bb189bb9ec1f5b36be593753"
+  },
+  {
+   "path": "modules/agent-log-parser/agent_logs/__main__.py",
+   "bytes": 177,
+   "sha256": "a29d12a94cd9471f19973885962dc45378b143ce2e8728bdc189a06c90e4e9cb"
+  },
+  {
+   "path": "modules/agent-log-parser/agent_logs/archive_snapshot.py",
+   "bytes": 51821,
+   "sha256": "0ae8c108d02f00e6f96f9c66d98f7074104b75877fe42a471054b207192b8a27"
+  },
+  {
+   "path": "modules/agent-log-parser/agent_logs/cc_events.py",
+   "bytes": 27781,
+   "sha256": "8a7eb72205360d611edc05d8022d0a542617e58e22a8c5e6bec2d3bfe59e57d8"
+  },
+  {
+   "path": "modules/agent-log-parser/agent_logs/codex_events.py",
+   "bytes": 20663,
+   "sha256": "ea85794aed0ca531a505174dea4b3d0cbcf654afa17c9d825629c633d09b3b9d"
+  },
+  {
+   "path": "modules/agent-log-parser/agent_logs/convert_real_traces.py",
+   "bytes": 9541,
+   "sha256": "0d537af777a85a9c72b37b62333e4d076e7e6aa1469056d17056b176f42c0cea"
+  },
+  {
+   "path": "modules/agent-log-parser/agent_logs/derive_labels.py",
+   "bytes": 99304,
+   "sha256": "4df94e7656a05ce8c5fedc5bb40489c276168bb232fafc88175407c983634e5a"
+  },
+  {
+   "path": "modules/agent-log-parser/agent_logs/floor_check.py",
+   "bytes": 29668,
+   "sha256": "791cf17d59f9e8be191488a6a068dc6a8efd8cfaa7ed4bbbbd53bf38f8ad43ed"
+  },
+  {
+   "path": "modules/agent-log-parser/agent_logs/grouped_folds.py",
+   "bytes": 5458,
+   "sha256": "955cae4e97c227c11f59674ae5c10dc56bd1f22022ad6e08969cae98b757a594"
+  },
+  {
+   "path": "modules/agent-log-parser/agent_logs/label.py",
+   "bytes": 31804,
+   "sha256": "0e83a1eaafe4ab7ad86c9c5bb120f37e66c9115708ba3d86b5bfc7d877b6f1da"
+  },
+  {
+   "path": "modules/agent-log-parser/agent_logs/shell_status.py",
+   "bytes": 70741,
+   "sha256": "46191021e4719922d2b692ee3209b3184d25db071b16867414e6e7d59d84c873"
+  },
+  {
+   "path": "modules/agent-log-parser/agent_logs/summary.py",
+   "bytes": 39405,
+   "sha256": "bc9d6831b4bfdefad979b7499a988c13d712ca73c3dfd4e0df149d2fb1ac8d6c"
+  },
+  {
+   "path": "modules/agent-log-parser/config/archives.local.json.example",
+   "bytes": 71,
+   "sha256": "84c6a62b9caea60aee0c68a4591ce010c519bcad57ecb36e291a1d57ada05fdd"
+  },
+  {
+   "path": "modules/agent-log-parser/measured/author_logs.txt",
+   "bytes": 7548,
+   "sha256": "ef01f90481aaa937ddc4dfeb630171a7139e9625773a13cf164263d09178a97a"
+  },
+  {
+   "path": "modules/agent-log-parser/pyproject.toml",
+   "bytes": 1821,
+   "sha256": "47a763aee8a97d93d5676eb2123f6c2d2460b532caabcb7e1d20257b3a1545db"
+  },
+  {
+   "path": "modules/agent-log-parser/pytest.ini",
+   "bytes": 109,
+   "sha256": "95fb792d8a383ace4ba5b6672a1c2f2db6f9e981a356b7e0fc9247d984b9ec8a"
+  },
+  {
+   "path": "modules/agent-log-parser/quickstart.py",
+   "bytes": 9409,
+   "sha256": "ebdb6206ff16f79a40d71027021502f62e94c02b45709928a5f29b69cae73910"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/test_archive_snapshot.py",
+   "bytes": 28241,
+   "sha256": "a41430653a960bc120b518010bb9ec1f1d141d1a8cd1d69fa3d34273b1821709"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/test_cc_events.py",
+   "bytes": 16225,
+   "sha256": "f54729eaa1da7cec5cf08d7e6e5c3baa1d43474a54263a741b09c87c6ed4276f"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/test_codex_events.py",
+   "bytes": 14671,
+   "sha256": "08db0138aeba4ee8aa9a203bf270aa8bde2065fa77f5bdae5eb4e71fd4f25b11"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/test_derive_labels.py",
+   "bytes": 36511,
+   "sha256": "64075e910734da3b1d47c79f4373cbb0e1454ab6b0d299faeb6868ec676bb2e6"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/test_exit_status_report.py",
+   "bytes": 26136,
+   "sha256": "f274d2f55889c8575d5344078256ec962e34b3cbf94713a9684e4b0842a34a69"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/test_floor_check.py",
+   "bytes": 41298,
+   "sha256": "904f48f1c8b939dd70866bd2a5c630705660f449ad521c814aa0bbb6ba7a2be0"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/test_label_my_logs.py",
+   "bytes": 26022,
+   "sha256": "792df9a0d32d4409b19f0e192c5254c1ffaec1adde0c064e87590b6daf53431b"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/test_limit_pin.py",
+   "bytes": 6768,
+   "sha256": "b61c55d4fc564aa6999cf28a1a5bb1b4f43b86507b3978a5fcaf0ece5513dd15"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/test_measured.py",
+   "bytes": 10355,
+   "sha256": "ce43c1cae296ce34f61c94542a9dae561f96ad04a674c3f4f68ed2aba0131b43"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/test_robustness_logs.py",
+   "bytes": 80401,
+   "sha256": "3f7d3dedcb1ba99e1ec2ef17e2c3205a6e10b5b81be180182233a0c4c55d0720"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/test_shell_status.py",
+   "bytes": 47803,
+   "sha256": "025f1e9c7049c66ded8767654ad95ef1bc5ef1a0f9e52251966b006fb986b374"
+  },
+  {
+   "path": "modules/agent-log-parser/tests/test_summary.py",
+   "bytes": 16325,
+   "sha256": "472ef1ec263cca9705de80e89ae74f4757c3d7f952a5ecadd95bce792ed3d305"
+  },
+  {
+   "path": "modules/binding-backbone/CHANGES.md",
+   "bytes": 9131,
+   "sha256": "4dae76fb7e01f3bbc5bcb9a3b168d6aa85743196a085638e0727ec535dc67e37"
+  },
+  {
+   "path": "modules/binding-backbone/LICENSE",
+   "bytes": 908,
+   "sha256": "80d8594e2cbbf757fbdbe4eda239366aee74984ca05d3dbde17aaa2d7b08d4f5"
+  },
+  {
+   "path": "modules/binding-backbone/MANIFEST.json",
+   "bytes": 16387,
+   "sha256": "428c0d77e15ee64c8ae1fc430e4f493144d0149cee21f635654e1c8c44333e8b"
+  },
+  {
+   "path": "modules/binding-backbone/NOTES.md",
+   "bytes": 47374,
+   "sha256": "b6865588e0876ccfb74857daaa1a9f3e2a2eababa803ca2d27223536e98a22b4"
+  },
+  {
+   "path": "modules/binding-backbone/README.md",
+   "bytes": 8273,
+   "sha256": "f4809b4254621df901d0e48f167ba90ec32a871d372553e0db8eb0756196228c"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/__init__.py",
+   "bytes": 1807,
+   "sha256": "f463d6f5c992984c69ff1ae641eb5e57ec74b740fbe0427645e5696e35388240"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/backbone/checkpoint.pt",
+   "bytes": 8871778,
+   "sha256": "6c21f850c1f7cf0070961c1b1648444f47cdbfaaa5533a39b27198ef6e602015"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/backbone/run_manifest.json",
+   "bytes": 1095,
+   "sha256": "31a672a415d8220abe6656819af069cda38db96f3a713e3a17a540a8380f62eb"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/contrast.py",
+   "bytes": 12692,
+   "sha256": "787052ee8db19efced0bc9c1501b23e37db3c3a9653af851bbadd580e5952fc3"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/data/binding_rigid_sepmix_k4.jsonl",
+   "bytes": 1726723,
+   "sha256": "35528d69cfa0b169d759cec3b499a11ce70ab8df32b4a10d205e186a997ce451"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/data/binding_rigid_v1.jsonl",
+   "bytes": 540000,
+   "sha256": "70c632dc4b6f8b9b4b5030adc37bf3f42cc3844086b0877632b0c2da676bb5f3"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/figure.py",
+   "bytes": 7613,
+   "sha256": "5d6225f34ef3bd40c0868365354b2029c69eec404e1df173a78dc5a00e0a99b6"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/figure.svg",
+   "bytes": 16641,
+   "sha256": "2c5c2861707e7ca2add65a23177d01358a59ca6f865dce465c0d902095382f4a"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/files.py",
+   "bytes": 17252,
+   "sha256": "9056a3d2a18673610a67c47e133910ee2e6dbf21c75f20d0d07f716dc772a52f"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/generate.py",
+   "bytes": 5993,
+   "sha256": "fa0fe36d691d46d0715ee62c98b2656e40961429ad482abbcc2d55204f74c974"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/heads.py",
+   "bytes": 39250,
+   "sha256": "867df1d82660701fddfc5e36cb0395ea0ccdc9bca7bb4ad1a03e313281844793"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/model.py",
+   "bytes": 16321,
+   "sha256": "28638d566327c31855a6bbd53818324e44fe200aeaaf29c0ab6a570eb4cc46c9"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/models.json",
+   "bytes": 31812,
+   "sha256": "7e27b742dd6730a616c2b6919ce94ff47092393038f1f4dc55b42076d1c0429b"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/models/mix_1338/checkpoint.pt",
+   "bytes": 8871778,
+   "sha256": "33305c8849870effc034d4765fa1a7712849a356ac925edcb8e393dbcc617407"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/models/mix_1338/run_manifest.json",
+   "bytes": 1095,
+   "sha256": "c208442c417fb49f7e7fc50e0e04284918e3266f4fd4d63bc1408bb65eda5571"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/models/mix_1339/checkpoint.pt",
+   "bytes": 8871778,
+   "sha256": "0eabbc4f98ad0871a8d53da848193420341d713c2e9fe07f3569e4f2886176e9"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/models/mix_1339/run_manifest.json",
+   "bytes": 1095,
+   "sha256": "3a2754d95f5c77729a6fc53f0451c3f7bde0d9128123012bfbd16f1a337be196"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/models/one-gap-55_1337/checkpoint.pt",
+   "bytes": 8808802,
+   "sha256": "716ce7871fd4188b34e8229bd1d8a5aa9f13a6a6c8e6adf0c6c2d0365ae4bfa3"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/models/one-gap-55_1337/run_manifest.json",
+   "bytes": 1088,
+   "sha256": "6e829a62c7c6a6cef9f0634e7ae850f41b76e5f80c56221b9a1d9ea12f1a9555"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/models/one-gap-55_1338/checkpoint.pt",
+   "bytes": 8808802,
+   "sha256": "fc5acb90140c050990f3395a148aafa716e2b5c79f91e8ad5a65a11bc0cba137"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/models/one-gap-55_1339/checkpoint.pt",
+   "bytes": 8808802,
+   "sha256": "eb5dab234c9553cef41b0ee8a539cec871fcd1ecb53f7b5af422308d748ccd84"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/record/README.md",
+   "bytes": 7168,
+   "sha256": "5d7349b74996771a8e53107ed951ed2938a4772197971e8e17e9e17582a82efd"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/record/a55_s1337.json",
+   "bytes": 20216,
+   "sha256": "a2265050820a1b3399908c456224e8c0df82c7105c021d882441a37622730d7a"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/record/a55_s1338.json",
+   "bytes": 18940,
+   "sha256": "4165f1af1b332267a44bf3cf41ed4c3441d4db452d163623972e2ddff213eb3e"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/record/a55_s1339.json",
+   "bytes": 20242,
+   "sha256": "6f5bbf36904b23e20268e15dc62d887f6fce7d3adb4bddba39d5985054ba235b"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/record/c235_s1337.json",
+   "bytes": 15675,
+   "sha256": "0ccd33818a5116f494eac48c1cc8988a27456219cda730b63cc8d84ba4cfda95"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/record/c235_s1338.json",
+   "bytes": 15239,
+   "sha256": "7756f47957d5af887a95189496667cc0361a473ba8deddf250fb877a0f1e0775"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/record/c235_s1339.json",
+   "bytes": 16952,
+   "sha256": "c403aa9313532fb60f21f51da0fa257acb65b6de1030bbbd3feaa99152775ebd"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/record/c55_s1337.json",
+   "bytes": 18798,
+   "sha256": "30c122a454da98ee2ebbf97130caf03bf891df7fce61d15ce881997749b44e98"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/record/c55_s1338.json",
+   "bytes": 17985,
+   "sha256": "8c03c354522b49e71a37e1f496737f3c0a3e2e5bc492b67b8f028caf67a9255e"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/record/c55_s1339.json",
+   "bytes": 18213,
+   "sha256": "d2a3189cecac2ce91f170b279877f7689ac4a764271c4f9280e53551d70baab8"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/registry.py",
+   "bytes": 5310,
+   "sha256": "e65fe2378aa258aa416f35d2e2c68514fbae38e0297b637e960ae15d06dfbcc3"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/tokenizer.py",
+   "bytes": 1222,
+   "sha256": "232b9cdba92143bdaa9efd833caaa719119b1234a3339fdec97f0e60d2d47f85"
+  },
+  {
+   "path": "modules/binding-backbone/binding_backbone/train.py",
+   "bytes": 10340,
+   "sha256": "3c201c7599ca3801a6e547a38306cc192e15b8442a2f53340081b8a577bc0370"
+  },
+  {
+   "path": "modules/binding-backbone/pyproject.toml",
+   "bytes": 1968,
+   "sha256": "2f60abea46e2979919e1fc033fe90194db56006d866b3507c1db90e169027947"
+  },
+  {
+   "path": "modules/binding-backbone/pytest.ini",
+   "bytes": 109,
+   "sha256": "95fb792d8a383ace4ba5b6672a1c2f2db6f9e981a356b7e0fc9247d984b9ec8a"
+  },
+  {
+   "path": "modules/binding-backbone/quickstart.py",
+   "bytes": 41414,
+   "sha256": "2645b796354519f5e7079e8cfae0015c2703e6d57f01bd21f365725db1f0de95"
+  },
+  {
+   "path": "modules/binding-backbone/tests/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "modules/binding-backbone/tests/test_backbone_claim.py",
+   "bytes": 15936,
+   "sha256": "4c4eaeb41a1fae1fd13fec4b62f14467b5797e0f63a3fcb20abbe5358b9aa8ec"
+  },
+  {
+   "path": "modules/binding-backbone/tests/test_contrast.py",
+   "bytes": 7704,
+   "sha256": "455907719302dc12967714c309d15c571abac98a24553a36b07f1d7d63dd09a1"
+  },
+  {
+   "path": "modules/binding-backbone/tests/test_files.py",
+   "bytes": 11536,
+   "sha256": "100418a09fb5757a6ad763e52456fade8cb31838e5dd7376850b16fc6c99a19d"
+  },
+  {
+   "path": "modules/binding-backbone/tests/test_generate.py",
+   "bytes": 4350,
+   "sha256": "b29a8f08a5c470a8c7e67c9d9f0ddfe92f7e2722792050563eaeb39e067104c9"
+  },
+  {
+   "path": "modules/binding-backbone/tests/test_heads.py",
+   "bytes": 31879,
+   "sha256": "4be5c72c53cdec5c70dcad1e37a12d2e0cd32f796977b17a97a3e772e78860f5"
+  },
+  {
+   "path": "modules/binding-backbone/tests/test_model.py",
+   "bytes": 8630,
+   "sha256": "46d6b1245a840b53c24333c03a3fc66fd732c37750f86c564606347df1c3804d"
+  },
+  {
+   "path": "modules/binding-backbone/tests/test_registry.py",
+   "bytes": 6887,
+   "sha256": "863fcf45c1a14f19559da6b8e54ae9eb6e0319bba17c8b1dce6e99bae6f0361a"
+  },
+  {
+   "path": "modules/binding-backbone/tests/test_tokenizer.py",
+   "bytes": 1725,
+   "sha256": "add6be9a688d09c4dd1b64cdb4c7d0177ff973ea03791b7018c6e3a973666e4d"
+  },
+  {
+   "path": "modules/binding-backbone/tests/test_train.py",
+   "bytes": 8854,
+   "sha256": "023372a12289b2a57bf342af0c07844cd225765e26eb52d62532f97b1ce432a8"
+  },
+  {
+   "path": "modules/lexical-floor/CHANGES.md",
+   "bytes": 15136,
+   "sha256": "3f72af54e4e15fd9ae594e7ddd592c650056e1ed5b4d3b5bba96784a257617b2"
+  },
+  {
+   "path": "modules/lexical-floor/LICENSE",
+   "bytes": 908,
+   "sha256": "80d8594e2cbbf757fbdbe4eda239366aee74984ca05d3dbde17aaa2d7b08d4f5"
+  },
+  {
+   "path": "modules/lexical-floor/MANIFEST.json",
+   "bytes": 10452,
+   "sha256": "5ea9d76386c49d5a1f650bd1b3cb1391b00094a504bbe8faf1088b77ee2404e7"
+  },
+  {
+   "path": "modules/lexical-floor/NOTES.md",
+   "bytes": 37786,
+   "sha256": "0cc369fe66099f1d6f5d55393d077b676902443d1e900d375b223bf256e8fca2"
+  },
+  {
+   "path": "modules/lexical-floor/README.md",
+   "bytes": 5608,
+   "sha256": "96a35e4a758d0c76f9cdf2e73ea619b87f45f5e7d93a7a8b60d43e4e163fe968"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/NOTICE",
+   "bytes": 4232,
+   "sha256": "bf0d85ac7bde1b4242b1242ce291558cc7201a70faf7f424212e3b58b9790a1c"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/__init__.py",
+   "bytes": 2797,
+   "sha256": "cf68db6c04dad319fc063148f593d9b43e8f5535a5455963bd45a928cd63d728"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/__main__.py",
+   "bytes": 186,
+   "sha256": "456782115030489db1afdf234283db60764a44f1df5ad17274a4eb8ba7967100"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/calibration.json",
+   "bytes": 46279,
+   "sha256": "c0e7de6118eb92c69570f8e3b4780af40cb2261c05345798e8792985b3d859f4"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/comparison.py",
+   "bytes": 16753,
+   "sha256": "113aa4b4ad681f8ad23222eaafde51ad9c770acc28ce27cb6c68dfa30603dad5"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/ctb_adapter.py",
+   "bytes": 23780,
+   "sha256": "2ae5b3a43839981b47759d6a124900fec7a187beb970dda68bc2e2d393b7f462"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/ctb_download.py",
+   "bytes": 6641,
+   "sha256": "18fc0d4370f3d4d0aff151cd8290a6f4953949a903aa24e5c13cd508b377908d"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/ctb_rows.py",
+   "bytes": 9136,
+   "sha256": "233261192bc929182bd87bfa5a0e57b6b7260dfa910b7f4521c585683fa05e29"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/floor.py",
+   "bytes": 67604,
+   "sha256": "ca7c0fd28cbd94b808e9dcdadfaa46afaeb5d5878a488998babc0cf1f3ada206"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/grouped_folds.py",
+   "bytes": 5458,
+   "sha256": "955cae4e97c227c11f59674ae5c10dc56bd1f22022ad6e08969cae98b757a594"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/logistic.py",
+   "bytes": 32638,
+   "sha256": "58d26ba3ab18e2ed4ec0c80dbfbde0c01a2d202171355fbea39dbe90da1f2615"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/metrics.py",
+   "bytes": 25841,
+   "sha256": "d56cc61669091d44781c101f18ad4dbd6fba5ce20617bf9fc3e279fca7cf738e"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/ngrams.py",
+   "bytes": 11910,
+   "sha256": "2d54559a597cf50d50458251c642e682a189b77d920f5de60c5b960c741c9029"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/selfcheck.py",
+   "bytes": 20943,
+   "sha256": "f6580c908cc2a2769099a9cc37dc0af13eb37fbfdff60da5ac4ee784087643ca"
+  },
+  {
+   "path": "modules/lexical-floor/lexical_floor/tfidf.py",
+   "bytes": 10566,
+   "sha256": "657883288c7843c88c0869ecc78037b7db2fc10b0b4ca0b7fbd5be34cb9ee3e4"
+  },
+  {
+   "path": "modules/lexical-floor/pyproject.toml",
+   "bytes": 1931,
+   "sha256": "090d4755e652f9a04b4f94d1b5269a992e15c48cfc6e07517592fb4da324e0d7"
+  },
+  {
+   "path": "modules/lexical-floor/pytest.ini",
+   "bytes": 109,
+   "sha256": "95fb792d8a383ace4ba5b6672a1c2f2db6f9e981a356b7e0fc9247d984b9ec8a"
+  },
+  {
+   "path": "modules/lexical-floor/quickstart.py",
+   "bytes": 6164,
+   "sha256": "bef73dfb4990ad2962940de4a9d4e9208c3e93ed83c68bcf0a2ceb47580e0480"
+  },
+  {
+   "path": "modules/lexical-floor/tests/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "modules/lexical-floor/tests/phase_b_reference.json",
+   "bytes": 160293,
+   "sha256": "f036496f35cf358e140ca3560c06e3f84ca311db238453a687e8364c375805e0"
+  },
+  {
+   "path": "modules/lexical-floor/tests/probe_baselines.py",
+   "bytes": 2635,
+   "sha256": "8e5961f448ce9e6bea1df7e3ac0c96337a3a7d80b5bfdc43057e729b201d4ee3"
+  },
+  {
+   "path": "modules/lexical-floor/tests/test_compare.py",
+   "bytes": 27711,
+   "sha256": "48ae162ff9bfc3e3738f36c2fc368189a496718c327f9a8a852e4adf375fb03f"
+  },
+  {
+   "path": "modules/lexical-floor/tests/test_ctb_adapter.py",
+   "bytes": 13075,
+   "sha256": "fac0d545100fc6ddba560d6cf90533bd2d44c0d1381c662f909629516bcb2c1e"
+  },
+  {
+   "path": "modules/lexical-floor/tests/test_ctb_download.py",
+   "bytes": 6864,
+   "sha256": "ec1360e0132a542bdcf08423bb11d401ca4b697ead2708d4a08191e63ec0befb"
+  },
+  {
+   "path": "modules/lexical-floor/tests/test_ctb_rows.py",
+   "bytes": 5766,
+   "sha256": "d2ea8f8696852f1578721460af460a5c56f76a833b06b7300fa9e013fd4fddfa"
+  },
+  {
+   "path": "modules/lexical-floor/tests/test_grouped_folds.py",
+   "bytes": 4735,
+   "sha256": "90f48cc5cf7fee2f1bbbd0d6b411dbbe1c8f800353cb67a249e38bdecf2a426d"
+  },
+  {
+   "path": "modules/lexical-floor/tests/test_lexical_floor.py",
+   "bytes": 64332,
+   "sha256": "939aab15ed72f1af500db7c6fde7787a48fa2ca0bf18b990557b0413ea53b768"
+  },
+  {
+   "path": "modules/lexical-floor/tests/test_logistic.py",
+   "bytes": 27865,
+   "sha256": "57d0b87699547b3df78e28558ac9d90c88a4f88ab8fca6241a536b8312e4b487"
+  },
+  {
+   "path": "modules/lexical-floor/tests/test_metrics.py",
+   "bytes": 20201,
+   "sha256": "d0f85091b855990b680097ca9d7835697281e213d56af39ec48dcbd23cc10043"
+  },
+  {
+   "path": "modules/lexical-floor/tests/test_ngrams.py",
+   "bytes": 8271,
+   "sha256": "9bceb361a6086536f04827c94628c3ab6390c6184339307118a668c48deb44cb"
+  },
+  {
+   "path": "modules/lexical-floor/tests/test_reference.py",
+   "bytes": 5320,
+   "sha256": "722f755c0e3f91c623a94145ee1a1360c35e7bdee85e073143e131ffd56cb4e0"
+  },
+  {
+   "path": "modules/lexical-floor/tests/test_selfcheck.py",
+   "bytes": 9946,
+   "sha256": "4d1c82570e04f7f7b5882f92ff9c2f2bcd12557f423527262c9b8851ce3d9ad9"
+  },
+  {
+   "path": "modules/lexical-floor/tests/test_tfidf.py",
+   "bytes": 5816,
+   "sha256": "a143d436bf7da08450feaa4260606f1aa6dd41cfaadbb39724c77f4b8da8f683"
+  },
+  {
+   "path": "record/FINDINGS.md",
+   "bytes": 186672,
+   "sha256": "a17f113f1c8a673054f319cd14e34cb8efec16306afbe05924f2fb453dbc44fc"
+  },
+  {
+   "path": "record/docs/CLOSING_SYNTHESIS_2026-11.md",
+   "bytes": 67444,
+   "sha256": "1a648e8608d44d47cffa06f57e11235a349040fd34102b2b6bcbcbdff95393b7"
+  },
+  {
+   "path": "record/docs/backbone_checks_2026-12-03/README.md",
+   "bytes": 8998,
+   "sha256": "f079cce329165453e6db7519217c50d882eb65418501f24f239f62a69f7613fb"
+  },
+  {
+   "path": "record/findings/json_validator/F100_scaffold_rescues_235B_binding_wall.md",
+   "bytes": 23347,
+   "sha256": "4ca388606c7ba4b3c8506d480c77eb8181e7f0bba8ff6e14a9f9d2b6be351af1"
+  },
+  {
+   "path": "record/findings/json_validator/F102_scaffolded_binding_is_a_relay_not_the_f62_head.md",
+   "bytes": 22720,
+   "sha256": "a630b2bfc0c3e453e0614e5b8c6e7ff722e7ecbc0f32d3d6f9ca1cb8cd353fc3"
+  },
+  {
+   "path": "record/findings/json_validator/F108_g30_relay_generality_mechanism_follows_curriculum_relay_on_scaffolded_direct_head_on_single_sep.md",
+   "bytes": 33995,
+   "sha256": "6dbc8b3d639f6341cabce16fa244f5ab16029fcf776a0b89496d9645957f924b"
+  },
+  {
+   "path": "record/findings/json_validator/F110_tp79a_one_head_control_a2_takes_a55_direct_only_afar_inconclusive.md",
+   "bytes": 10976,
+   "sha256": "b4a9423105d485f550a60ce8547970d483695ed6cb94c308f7b61846c6205efe"
+  },
+  {
+   "path": "record/findings/json_validator/F114_tp88_training_time_key_rename_relay_reforms_119b_carrier_is_whole_layer_0.md",
+   "bytes": 8633,
+   "sha256": "c2fdfdc16d8c60518adeb9dbf523c5dbd98a573523cc2cb6b07cb8dd83937bcb"
+  },
+  {
+   "path": "record/findings/json_validator/F117_tp90_repeating_f82s_235b_corpus_memorises_it_never_binds.md",
+   "bytes": 11961,
+   "sha256": "7d6469ce3a54561914265f3b09a66ab57523fba9ee5a61847c2308ed6d4faa72"
+  },
+  {
+   "path": "record/findings/json_validator/F118_tp91_single_separation_235b_binds_late_on_new_documents_no_scaffold.md",
+   "bytes": 14767,
+   "sha256": "84167b8e0e50112ca9ffc4b5b1256e2dd7d8890d4ba5e1dd9b32ca3318438e45"
+  },
+  {
+   "path": "record/findings/json_validator/F119_tp92_unscaffolded_235b_models_seed_split_relay_and_direct_head.md",
+   "bytes": 12617,
+   "sha256": "99f3fdcb31ca3b1ec588929bbdd9139df574a57fa260adeb9bfbaa3734ab209f"
+  },
+  {
+   "path": "record/findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "bytes": 10668,
+   "sha256": "4512ef2604d28b73a145a499dee62fbf0f8a4d00bf66401e4ecdfefe605e0eb3"
+  },
+  {
+   "path": "record/findings/json_validator/F121_single_heads_119b_one_layer0_head_necessary.md",
+   "bytes": 7368,
+   "sha256": "eaf907694d3ffb5d73ede4fb99e65a3240bbfbb83a8717bf7f08f1ebb04ad5e7"
+  },
+  {
+   "path": "record/findings/json_validator/F122_every_head_alone_in_the_release_models_seed_1338_has_two_necessary_heads.md",
+   "bytes": 27980,
+   "sha256": "93716f691918de0940474673877882cff0be8f50348fb51e04cc9be5d148f60c"
+  },
+  {
+   "path": "record/findings/json_validator/F123_fresh_seeds_one_gap_direct_2_of_2_mix_relay_1_of_2_retrain_bit_identical.md",
+   "bytes": 17266,
+   "sha256": "774264c027de0c8708d720f33d748c6d3904a57cddcc2b65c52e17c6b1eacd75"
+  },
+  {
+   "path": "record/findings/json_validator/F124_resample_ablation_13_of_15_agree_stricter_where_not.md",
+   "bytes": 10024,
+   "sha256": "58f441d83df2ce3fb612e7e99ca5644eb278e967da1a63ef8973469873073540"
+  },
+  {
+   "path": "record/findings/json_validator/F126_recipe_separation_route_follows_gaps_at_matched_budget.md",
+   "bytes": 14593,
+   "sha256": "add907c9ca32123c784a364e8fce1dff3af7db4766346f63873d98bc63fc76be"
+  },
+  {
+   "path": "record/findings/json_validator/F61_predictive_necessity_is_the_lever_loose_vs_rigid_retrain.md",
+   "bytes": 10367,
+   "sha256": "db5dd5e4c0da453b0c61b0c53e5031112bf056944cbc3955ce15d1a5c6da7cbc"
+  },
+  {
+   "path": "record/findings/json_validator/F67_activation_patch_f62_head_causal_necessity.md",
+   "bytes": 9095,
+   "sha256": "57b33c9b089a54c85c6c1253748c201f9ef2dbfab9acd636b8fbd6591e440721"
+  },
+  {
+   "path": "record/findings/json_validator/F82_binding_learnability_frontier.md",
+   "bytes": 8215,
+   "sha256": "a56b78ead89426e2ff9018d5904b28adc6457e4d8c80a19e025db9a91bc97b98"
+  },
+  {
+   "path": "record/findings/json_validator/F97_counting_disc_digit_marginal_shortcut.md",
+   "bytes": 15245,
+   "sha256": "29c167fcf3c423b8b2b9ffa0d9f4b0de368d77e250d20a0542eab8c511a79245"
+  },
+  {
+   "path": "record/findings/mechanism/F101_specialist_lm_head_untrained_uniform_floor.md",
+   "bytes": 9409,
+   "sha256": "515bc3509fb87a3dc69991c323597c3a5abf23318ba96f195e6e374f479d33c9"
+  },
+  {
+   "path": "record/findings/mechanism/F2_top_k_dominated_by_content_novelty_not_trajectory_structure.md",
+   "bytes": 6168,
+   "sha256": "5fafafe8b60e0cd73748f95171278a3f7434c61481384e58bc5f2bfc8b1b5f4e"
+  },
+  {
+   "path": "record/findings/methodology/F116_pre_archive_audit_selection_on_reported_metric_and_exposure_collinearity.md",
+   "bytes": 12881,
+   "sha256": "e500f5d8852fa4564428602129668fe4f7e9eb7cb572feffeb9fb72490d5abe8"
+  },
+  {
+   "path": "record/findings/realism_transfer/F103_real_is_error_prefix_predictable_floors_register_gate1_pass.md",
+   "bytes": 31138,
+   "sha256": "395a5a8efba94c89fa18606a0fffe8e5584d68a4374055316eae3d2d9b6236e8"
+  },
+  {
+   "path": "record/findings/realism_transfer/F104_focal_line_floor_dominates_rules_short_range_surprisal_weak.md",
+   "bytes": 14342,
+   "sha256": "f48ea268e9e30eb61e35545564c442382ec68144303bb6e12ca8957617a9e7aa"
+  },
+  {
+   "path": "record/findings/realism_transfer/F105_pretrained_ceiling_below_focal_line_floor_branch_z.md",
+   "bytes": 9077,
+   "sha256": "a86a4bbe9cec06b58b9703e848fd32a77090db74b17cea36cb4a11eb8c796921"
+  },
+  {
+   "path": "record/findings/realism_transfer/F106-addendum_2026_11_11_learning_curve_data_bound_complement_not_site_or_penalty_limited.md",
+   "bytes": 12910,
+   "sha256": "a126a11ec2f5981956cac0eac8d5c339ccccbcbe968588c68b969e36f6d1bc8d"
+  },
+  {
+   "path": "record/findings/realism_transfer/F106_fair_comparator_narrows_f105_gap_frozen_lm_marginal_complement.md",
+   "bytes": 13825,
+   "sha256": "6e8a421a9b74db9531cab463b77f6a29330c9070bfe0ff563ad022f6b256875e"
+  },
+  {
+   "path": "record/findings/realism_transfer/F107_bottom_rungs_measured_p2_p5_refuted_down_branch_z_holds.md",
+   "bytes": 15262,
+   "sha256": "5c86d579968719954e9c7d181ca2c5f2c2d7d053c4204fcf8864712cb9df8897"
+  },
+  {
+   "path": "record/findings/realism_transfer/F109_g25_trajectory_dependency_battery_every_type_at_floor_loop_blind.md",
+   "bytes": 17009,
+   "sha256": "6bdd685b73489fe015a3ae869e100aa89143b151d4436d0fba60e72353cababc"
+  },
+  {
+   "path": "record/findings/realism_transfer/F111_tp83_codetracebench_step_labels_lexical_zero_parameter_floor_closes_sensor_arm.md",
+   "bytes": 16620,
+   "sha256": "d327cf78fd6951c4f6eeab8dc7d2c3e5fb4c8898ca6a8629908dc2857bade1ca"
+  },
+  {
+   "path": "record/findings/realism_transfer/F112-addendum_2026_11_13_realism_arm_under_sliding_scorer_bound_tightens.md",
+   "bytes": 12675,
+   "sha256": "c08485831a0771ac3ac9f88c0efdf4de403a8aa58c90fd53a24f84c4ba9987cf"
+  },
+  {
+   "path": "record/findings/realism_transfer/F112_tp85_sliding_scorer_loop_reclassed_detect_at_floor_tail_repeat_penalty.md",
+   "bytes": 11964,
+   "sha256": "23096074e5b39a22c22f1bdbd8b50965146f6501dcf65e27ef1962942ad4e7aa"
+  },
+  {
+   "path": "record/findings/realism_transfer/F113_tp86_repeat_penalty_is_repeat_specific_unseen_pair_reads_zero.md",
+   "bytes": 10322,
+   "sha256": "cd4b965094831a0a919f512dac4d0466e942776ae8f5e3a9bcd76405006ad1a1"
+  },
+  {
+   "path": "record/findings/realism_transfer/F115_tp89_readout_closers_backbone_nothing_beyond_char1_displacement_penalty_real_lm_flat.md",
+   "bytes": 10847,
+   "sha256": "997156bf5525afd32372733c28d6670e7382a06e0e4b7095659ceff66edb09f8"
+  },
+  {
+   "path": "record/findings/realism_transfer/F77_realism_gate_structure_transfers_content_dominates.md",
+   "bytes": 7739,
+   "sha256": "820f9023a63d64e067985d40080c2f05f960457213229fa148953916e77e10b0"
+  },
+  {
+   "path": "record/findings/realism_transfer/F78_marker_channel_readout_recovers_real_trajectory_signal.md",
+   "bytes": 6070,
+   "sha256": "c42a6bc556e0ffd88efca86c3d372aae427296ae8c4e92fa3d2cc1b2a0de8fc1"
+  },
+  {
+   "path": "record/findings/realism_transfer/F79_marker_channel_floor_deflates_to_local_block_transition.md",
+   "bytes": 9229,
+   "sha256": "18e4d8a209139b49aa08aadbeb889dfe514fe9c34da6d94d80decb297c474a5b"
+  },
+  {
+   "path": "record/findings/realism_transfer/F80_in_distribution_content_channel_test.md",
+   "bytes": 13232,
+   "sha256": "79db4a0a3b0fedbf2d986aa0bda93bfc217d4418ba2e2dd7bdd2ef2dbd67d935"
+  },
+  {
+   "path": "record/findings/realism_transfer/F89_real_readedit_coreference_predictive_necessity.md",
+   "bytes": 14845,
+   "sha256": "ec54d76a40889d2d8f132d1f92ce4e2dbe9f2a1c220f02f7ae51c4980b2e6640"
+  },
+  {
+   "path": "record/findings/realism_transfer/F95_backoff_floor_coverage_restored_range_still_unidentified.md",
+   "bytes": 18123,
+   "sha256": "62d0535105c46d2bce08592f626e623e8f5c2ac9d58383969074c9863f8cf8b3"
+  },
+  {
+   "path": "record/findings/realism_transfer/F99_converter_imposed_frame_scopes_f77_f78.md",
+   "bytes": 8635,
+   "sha256": "6b93dec6cafad7970e5f53f10895785e598bfb9f301c60dae92f1809fe562b5b"
+  },
+  {
+   "path": "record/modules/agent-log-parser/README.md",
+   "bytes": 4417,
+   "sha256": "ba6fe269635e6526052cfca2ee43ba6b7bdb32b3ffa442db50955e9313022557"
+  },
+  {
+   "path": "record/modules/agent-log-parser/measured/author_logs.txt",
+   "bytes": 7548,
+   "sha256": "ef01f90481aaa937ddc4dfeb630171a7139e9625773a13cf164263d09178a97a"
+  },
+  {
+   "path": "record/modules/agent-log-parser/quickstart.py",
+   "bytes": 9409,
+   "sha256": "ebdb6206ff16f79a40d71027021502f62e94c02b45709928a5f29b69cae73910"
+  },
+  {
+   "path": "record/modules/binding-backbone/NOTES.md",
+   "bytes": 47374,
+   "sha256": "b6865588e0876ccfb74857daaa1a9f3e2a2eababa803ca2d27223536e98a22b4"
+  },
+  {
+   "path": "record/modules/binding-backbone/quickstart.py",
+   "bytes": 41414,
+   "sha256": "2645b796354519f5e7079e8cfae0015c2703e6d57f01bd21f365725db1f0de95"
+  },
+  {
+   "path": "record/modules/lexical-floor/README.md",
+   "bytes": 5608,
+   "sha256": "96a35e4a758d0c76f9cdf2e73ea619b87f45f5e7d93a7a8b60d43e4e163fe968"
+  },
+  {
+   "path": "record/modules/lexical-floor/quickstart.py",
+   "bytes": 6164,
+   "sha256": "bef73dfb4990ad2962940de4a9d4e9208c3e93ed83c68bcf0a2ceb47580e0480"
+  },
+  {
+   "path": "record/modules/source/agent-log-parser/agent_logs/__init__.py",
+   "bytes": 2086,
+   "sha256": "23f35c85a84ae2cb276c92df078c7fc798301201bb189bb9ec1f5b36be593753"
+  },
+  {
+   "path": "record/modules/source/agent-log-parser/agent_logs/__main__.py",
+   "bytes": 177,
+   "sha256": "a29d12a94cd9471f19973885962dc45378b143ce2e8728bdc189a06c90e4e9cb"
+  },
+  {
+   "path": "record/modules/source/agent-log-parser/agent_logs/archive_snapshot.py",
+   "bytes": 51821,
+   "sha256": "0ae8c108d02f00e6f96f9c66d98f7074104b75877fe42a471054b207192b8a27"
+  },
+  {
+   "path": "record/modules/source/agent-log-parser/agent_logs/cc_events.py",
+   "bytes": 27781,
+   "sha256": "8a7eb72205360d611edc05d8022d0a542617e58e22a8c5e6bec2d3bfe59e57d8"
+  },
+  {
+   "path": "record/modules/source/agent-log-parser/agent_logs/codex_events.py",
+   "bytes": 20663,
+   "sha256": "ea85794aed0ca531a505174dea4b3d0cbcf654afa17c9d825629c633d09b3b9d"
+  },
+  {
+   "path": "record/modules/source/agent-log-parser/agent_logs/convert_real_traces.py",
+   "bytes": 9541,
+   "sha256": "0d537af777a85a9c72b37b62333e4d076e7e6aa1469056d17056b176f42c0cea"
+  },
+  {
+   "path": "record/modules/source/agent-log-parser/agent_logs/derive_labels.py",
+   "bytes": 99304,
+   "sha256": "4df94e7656a05ce8c5fedc5bb40489c276168bb232fafc88175407c983634e5a"
+  },
+  {
+   "path": "record/modules/source/agent-log-parser/agent_logs/floor_check.py",
+   "bytes": 29668,
+   "sha256": "791cf17d59f9e8be191488a6a068dc6a8efd8cfaa7ed4bbbbd53bf38f8ad43ed"
+  },
+  {
+   "path": "record/modules/source/agent-log-parser/agent_logs/grouped_folds.py",
+   "bytes": 5458,
+   "sha256": "955cae4e97c227c11f59674ae5c10dc56bd1f22022ad6e08969cae98b757a594"
+  },
+  {
+   "path": "record/modules/source/agent-log-parser/agent_logs/label.py",
+   "bytes": 31804,
+   "sha256": "0e83a1eaafe4ab7ad86c9c5bb120f37e66c9115708ba3d86b5bfc7d877b6f1da"
+  },
+  {
+   "path": "record/modules/source/agent-log-parser/agent_logs/shell_status.py",
+   "bytes": 70741,
+   "sha256": "46191021e4719922d2b692ee3209b3184d25db071b16867414e6e7d59d84c873"
+  },
+  {
+   "path": "record/modules/source/agent-log-parser/agent_logs/summary.py",
+   "bytes": 39405,
+   "sha256": "bc9d6831b4bfdefad979b7499a988c13d712ca73c3dfd4e0df149d2fb1ac8d6c"
+  },
+  {
+   "path": "record/modules/source/binding-backbone/binding_backbone/__init__.py",
+   "bytes": 1807,
+   "sha256": "f463d6f5c992984c69ff1ae641eb5e57ec74b740fbe0427645e5696e35388240"
+  },
+  {
+   "path": "record/modules/source/binding-backbone/binding_backbone/contrast.py",
+   "bytes": 12692,
+   "sha256": "787052ee8db19efced0bc9c1501b23e37db3c3a9653af851bbadd580e5952fc3"
+  },
+  {
+   "path": "record/modules/source/binding-backbone/binding_backbone/figure.py",
+   "bytes": 7613,
+   "sha256": "5d6225f34ef3bd40c0868365354b2029c69eec404e1df173a78dc5a00e0a99b6"
+  },
+  {
+   "path": "record/modules/source/binding-backbone/binding_backbone/files.py",
+   "bytes": 17252,
+   "sha256": "9056a3d2a18673610a67c47e133910ee2e6dbf21c75f20d0d07f716dc772a52f"
+  },
+  {
+   "path": "record/modules/source/binding-backbone/binding_backbone/generate.py",
+   "bytes": 5993,
+   "sha256": "fa0fe36d691d46d0715ee62c98b2656e40961429ad482abbcc2d55204f74c974"
+  },
+  {
+   "path": "record/modules/source/binding-backbone/binding_backbone/heads.py",
+   "bytes": 39250,
+   "sha256": "867df1d82660701fddfc5e36cb0395ea0ccdc9bca7bb4ad1a03e313281844793"
+  },
+  {
+   "path": "record/modules/source/binding-backbone/binding_backbone/model.py",
+   "bytes": 16321,
+   "sha256": "28638d566327c31855a6bbd53818324e44fe200aeaaf29c0ab6a570eb4cc46c9"
+  },
+  {
+   "path": "record/modules/source/binding-backbone/binding_backbone/registry.py",
+   "bytes": 5310,
+   "sha256": "e65fe2378aa258aa416f35d2e2c68514fbae38e0297b637e960ae15d06dfbcc3"
+  },
+  {
+   "path": "record/modules/source/binding-backbone/binding_backbone/tokenizer.py",
+   "bytes": 1222,
+   "sha256": "232b9cdba92143bdaa9efd833caaa719119b1234a3339fdec97f0e60d2d47f85"
+  },
+  {
+   "path": "record/modules/source/binding-backbone/binding_backbone/train.py",
+   "bytes": 10340,
+   "sha256": "3c201c7599ca3801a6e547a38306cc192e15b8442a2f53340081b8a577bc0370"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/__init__.py",
+   "bytes": 2797,
+   "sha256": "cf68db6c04dad319fc063148f593d9b43e8f5535a5455963bd45a928cd63d728"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/__main__.py",
+   "bytes": 186,
+   "sha256": "456782115030489db1afdf234283db60764a44f1df5ad17274a4eb8ba7967100"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/comparison.py",
+   "bytes": 16753,
+   "sha256": "113aa4b4ad681f8ad23222eaafde51ad9c770acc28ce27cb6c68dfa30603dad5"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/ctb_adapter.py",
+   "bytes": 23780,
+   "sha256": "2ae5b3a43839981b47759d6a124900fec7a187beb970dda68bc2e2d393b7f462"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/ctb_download.py",
+   "bytes": 6641,
+   "sha256": "18fc0d4370f3d4d0aff151cd8290a6f4953949a903aa24e5c13cd508b377908d"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/ctb_rows.py",
+   "bytes": 9136,
+   "sha256": "233261192bc929182bd87bfa5a0e57b6b7260dfa910b7f4521c585683fa05e29"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/floor.py",
+   "bytes": 67604,
+   "sha256": "ca7c0fd28cbd94b808e9dcdadfaa46afaeb5d5878a488998babc0cf1f3ada206"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/grouped_folds.py",
+   "bytes": 5458,
+   "sha256": "955cae4e97c227c11f59674ae5c10dc56bd1f22022ad6e08969cae98b757a594"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/logistic.py",
+   "bytes": 32638,
+   "sha256": "58d26ba3ab18e2ed4ec0c80dbfbde0c01a2d202171355fbea39dbe90da1f2615"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/metrics.py",
+   "bytes": 25841,
+   "sha256": "d56cc61669091d44781c101f18ad4dbd6fba5ce20617bf9fc3e279fca7cf738e"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/ngrams.py",
+   "bytes": 11910,
+   "sha256": "2d54559a597cf50d50458251c642e682a189b77d920f5de60c5b960c741c9029"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/selfcheck.py",
+   "bytes": 20943,
+   "sha256": "f6580c908cc2a2769099a9cc37dc0af13eb37fbfdff60da5ac4ee784087643ca"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/lexical_floor/tfidf.py",
+   "bytes": 10566,
+   "sha256": "657883288c7843c88c0869ecc78037b7db2fc10b0b4ca0b7fbd5be34cb9ee3e4"
+  },
+  {
+   "path": "record/modules/source/lexical-floor/tests/probe_baselines.py",
+   "bytes": 2635,
+   "sha256": "8e5961f448ce9e6bea1df7e3ac0c96337a3a7d80b5bfdc43057e729b201d4ee3"
+  },
+  {
+   "path": "verify.py",
+   "bytes": 9539,
+   "sha256": "77f5b7f7a4a98b183273b7bbf9aed5a73392f2a9414b9a491b2b12258c0a38c1"
+  }
+ ],
+ "release_files": [
+  {
+   "path": "binding-backbone.zip",
+   "module": "binding-backbone",
+   "tag": "v1.0.0",
+   "url": "https://github.com/Mike-Byrne-AI/trajectory-anomaly-findings/releases/download/v1.0.0/binding-backbone.zip",
+   "bytes": 55880482,
+   "sha256": "17c5015e8ace1811ac30d2c0726a4a0aa3c9f08f646ce21a7e635053d4b8bdc9"
+  }
+ ]
+}

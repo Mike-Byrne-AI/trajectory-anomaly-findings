@@ -1,0 +1,89 @@
+agent-logs 0.5.0 on its author's own Claude Code logs, run on 2026-12-01. Counts, scores and run times only.
+The blocks are as the command printed them. Left out: the first lines, which name the logs folder, the pin and progress lines, the labelling block (its counts, the cut check and the planted control), and the closing lines. The run shared the machine with other work, which used 6.2 times the command's own processor time, so the times the blocks print may be longer than a free machine gives.
+agent-logs --floor
+
+What failed (safe to paste: counts only, no folder, project, session or file names and no log text;
+tools that are not built into Claude Code, such as MCP tools, are counted in one line)
+  tool calls with a result  45,635   failed     730     1.60 %
+    in main sessions        11,887   failed     175     1.47 %
+    in sub-agents           33,748   failed     555     1.64 %
+
+  tool                       failed      calls      rate   share of failures
+    Bash                        648     29,979     2.2 %     88.8 %
+    Write                        26      1,827     1.4 %      3.6 %
+    Read                         22      8,879     0.2 %      3.0 %
+    Edit                         21      3,039     0.7 %      2.9 %
+    Grep                          3        490     0.6 %      0.4 %
+    TaskStop                      3         82     3.7 %      0.4 %
+    WebFetch                      2        285     0.7 %      0.3 %
+    Monitor                       2        248     0.8 %      0.3 %
+    14 more built-in tools        3        806     0.4 %      0.4 %
+
+  kind of failure                                                                 failed   share
+    the command exited non-zero (Exit code N)                                        536   73.4 %
+    Claude Code refused or could not run the call (<tool_use_error>)                 108   14.8 %
+    blocked by a permission rule                                                      43    5.9 %
+    another message (an interrupted call, a hook, a tool's own error text, ...)       28    3.8 %
+    a search that matched nothing (grep, ls, find, ... exit code 1)                   13    1.8 %
+    rejected by the user                                                               2    0.3 %
+
+  the 5 sessions with the most failures hold 66.7 % of them
+  44 of 55 sessions had a failure (a session counts its sub-agents)
+  6,400 calls (14.0 %) have an earlier parallel call's result in their text (field sibling_results_in_prefix)
+  main sessions read: 55; 55 made a tool call that has a result
+
+Exit status of shell calls (Bash; PowerShell calls are counted as not read), read from each call's own
+text. A shell reports the status of the last stage of the last command it ran, so a failure can go
+unrecorded: `pytest | tail` reports tail's status. (Counted: the command each pipeline starts with,
+or the next stage when the first only feeds it (echo, cat, ...), unless it only sets up, reports or
+tests, such as cd, echo and [ ], or is a fallback to the right of ||. In `pytest | tail` that is
+pytest. A command inside bash -c "...", a function or a $(...) argument is not read.)
+  shell calls                                          29,982
+    every counted command's status reaches the call's   6,976   23.3 %   failed    172   2.47 %
+    some counted commands' do, some do not              9,358   31.2 %   failed    380   4.06 %
+    no counted command's does                          12,609   42.1 %   failed     88   0.70 %
+    run in the background (the tool's own flag)           981    3.3 %   failed      4   0.41 %
+    not read                                               58    0.2 %   failed      4   6.90 %
+      not read: the line reads a saved exit status ($?, wait $!) 52; PowerShell 3; could not be parsed 3
+  check of the shell's options: 200 calls end in echo or true after other commands, and 3,242 end in
+  one pipeline into a filter (tail, head, wc, ...). A bash that starts with default options ends all
+  of them with status 0; 0 of the first kind and 0 of the second were recorded with a failing exit
+  code (1, or 3 to 127). `set -e` already on gives the first kind such codes (together with `pipefail`
+  when the failing command is piped), and `pipefail` the second.
+  The classes above assume default options; the logs show nothing against it.
+  why a command's status does not reach the call's (calls with such a command; a call can have several)
+    piped into a filter (| tail, | head, | tee, ...)        14,843
+    another command runs after it (; or a new line)         12,961
+    piped into another command (| grep, ...)                 1,679
+    it is in a loop's body (only the last pass counts)         658
+    it is the test of an if, while or until                    377
+    a fallback swallows the failure (|| true, || echo ...)     357
+    sent to the background (&)                                 106
+  the same programs, status seen and not seen (calls of one command; 16 programs, each with its subcommand,
+  ran at least 20 times each way; not seen here means piped, or with another command after it):
+    status seen      6,078 calls   129 failed by exit status   2.12 %
+    status not seen  3,515 calls    10 recorded as failed by exit status; at each program's seen rate, 43 would be
+  (An estimate: it assumes that whether a run is piped, followed by another command or guarded by
+  `|| exit` has nothing to do with whether it fails.)
+  So for shell calls a failed command can go unrecorded: every counted command's status
+  reaches the call's in 23.3 % of them.
+
+Lexical floor on each call's own text (call_text), whole sessions held out:
+  rows used: 45,635 of 45,635 (55 of 55 sessions), 730 failed
+  the call's own text          AUROC 0.805   95 % interval 0.733 to 0.877 (over the folds)
+  which tool it was, alone     AUROC 0.613   95 % interval 0.581 to 0.645   (each tool's failure rate in the training folds)
+  what the text adds           +0.192         95 % interval +0.114 to +0.270 (over the folds' differences)
+  careless split (control)     AUROC 0.842   (sessions split across folds on purpose; far above the first line means the text can name its session)
+  WARNING: one session holds 25 % of the rows used. The fold that holds it is far larger than the others, and every fold counts alike in the answer and in its interval: read both as rough.
+  5 folds, the same for the text and the tool name; every AUROC is the mean of the folds' own; took 64 min 42 s. A model of these calls has to beat the first line.
+  the riskiest 1 % of calls by the text's score (457 calls) failed 27.8 % of the time, 17 times the overall rate (1.60 %)
+
+The same test on the Bash calls in which every counted command's exit status reaches the call's (the
+first class of the exit-status block). In the block above, a call that ends in `| tail` reports tail's
+status whatever its command did, and its text shows the pipe. This block leaves such calls out:
+  rows used: 6,976 of 29,979 Bash calls (53 sessions), 172 failed
+  the text, on these calls     AUROC 0.761   95 % interval 0.633 to 0.889 (over the folds)
+  which program it ran, alone  AUROC 0.592   95 % interval 0.479 to 0.705   (each program's failure rate in the training folds)
+  what the text adds there     +0.169         95 % interval +0.055 to +0.283 (over the folds' differences)
+  warning: the folds are unequal, 991 to 2093 rows (a group is kept whole, and one is large): the fold mean weighs a small fold as much as a large one.
+  took 2 min 21 s.

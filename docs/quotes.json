@@ -1,0 +1,2183 @@
+{
+ "record_commit": "39d12a1ddff2",
+ "files": [
+  {
+   "path": "FINDINGS.md",
+   "bytes": 186672,
+   "sha256": "a17f113f1c8a673054f319cd14e34cb8efec16306afbe05924f2fb453dbc44fc"
+  },
+  {
+   "path": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "bytes": 67444,
+   "sha256": "1a648e8608d44d47cffa06f57e11235a349040fd34102b2b6bcbcbdff95393b7"
+  },
+  {
+   "path": "docs/backbone_checks_2026-12-03/README.md",
+   "bytes": 8998,
+   "sha256": "f079cce329165453e6db7519217c50d882eb65418501f24f239f62a69f7613fb"
+  },
+  {
+   "path": "findings/json_validator/F100_scaffold_rescues_235B_binding_wall.md",
+   "bytes": 23347,
+   "sha256": "4ca388606c7ba4b3c8506d480c77eb8181e7f0bba8ff6e14a9f9d2b6be351af1"
+  },
+  {
+   "path": "findings/json_validator/F102_scaffolded_binding_is_a_relay_not_the_f62_head.md",
+   "bytes": 22720,
+   "sha256": "a630b2bfc0c3e453e0614e5b8c6e7ff722e7ecbc0f32d3d6f9ca1cb8cd353fc3"
+  },
+  {
+   "path": "findings/json_validator/F108_g30_relay_generality_mechanism_follows_curriculum_relay_on_scaffolded_direct_head_on_single_sep.md",
+   "bytes": 33995,
+   "sha256": "6dbc8b3d639f6341cabce16fa244f5ab16029fcf776a0b89496d9645957f924b"
+  },
+  {
+   "path": "findings/json_validator/F110_tp79a_one_head_control_a2_takes_a55_direct_only_afar_inconclusive.md",
+   "bytes": 10976,
+   "sha256": "b4a9423105d485f550a60ce8547970d483695ed6cb94c308f7b61846c6205efe"
+  },
+  {
+   "path": "findings/json_validator/F114_tp88_training_time_key_rename_relay_reforms_119b_carrier_is_whole_layer_0.md",
+   "bytes": 8633,
+   "sha256": "c2fdfdc16d8c60518adeb9dbf523c5dbd98a573523cc2cb6b07cb8dd83937bcb"
+  },
+  {
+   "path": "findings/json_validator/F117_tp90_repeating_f82s_235b_corpus_memorises_it_never_binds.md",
+   "bytes": 11961,
+   "sha256": "7d6469ce3a54561914265f3b09a66ab57523fba9ee5a61847c2308ed6d4faa72"
+  },
+  {
+   "path": "findings/json_validator/F118_tp91_single_separation_235b_binds_late_on_new_documents_no_scaffold.md",
+   "bytes": 14767,
+   "sha256": "84167b8e0e50112ca9ffc4b5b1256e2dd7d8890d4ba5e1dd9b32ca3318438e45"
+  },
+  {
+   "path": "findings/json_validator/F119_tp92_unscaffolded_235b_models_seed_split_relay_and_direct_head.md",
+   "bytes": 12617,
+   "sha256": "99f3fdcb31ca3b1ec588929bbdd9139df574a57fa260adeb9bfbaa3734ab209f"
+  },
+  {
+   "path": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "bytes": 10668,
+   "sha256": "4512ef2604d28b73a145a499dee62fbf0f8a4d00bf66401e4ecdfefe605e0eb3"
+  },
+  {
+   "path": "findings/json_validator/F121_single_heads_119b_one_layer0_head_necessary.md",
+   "bytes": 7368,
+   "sha256": "eaf907694d3ffb5d73ede4fb99e65a3240bbfbb83a8717bf7f08f1ebb04ad5e7"
+  },
+  {
+   "path": "findings/json_validator/F122_every_head_alone_in_the_release_models_seed_1338_has_two_necessary_heads.md",
+   "bytes": 27980,
+   "sha256": "93716f691918de0940474673877882cff0be8f50348fb51e04cc9be5d148f60c"
+  },
+  {
+   "path": "findings/json_validator/F123_fresh_seeds_one_gap_direct_2_of_2_mix_relay_1_of_2_retrain_bit_identical.md",
+   "bytes": 17266,
+   "sha256": "774264c027de0c8708d720f33d748c6d3904a57cddcc2b65c52e17c6b1eacd75"
+  },
+  {
+   "path": "findings/json_validator/F124_resample_ablation_13_of_15_agree_stricter_where_not.md",
+   "bytes": 10024,
+   "sha256": "58f441d83df2ce3fb612e7e99ca5644eb278e967da1a63ef8973469873073540"
+  },
+  {
+   "path": "findings/json_validator/F126_recipe_separation_route_follows_gaps_at_matched_budget.md",
+   "bytes": 14593,
+   "sha256": "add907c9ca32123c784a364e8fce1dff3af7db4766346f63873d98bc63fc76be"
+  },
+  {
+   "path": "findings/json_validator/F61_predictive_necessity_is_the_lever_loose_vs_rigid_retrain.md",
+   "bytes": 10367,
+   "sha256": "db5dd5e4c0da453b0c61b0c53e5031112bf056944cbc3955ce15d1a5c6da7cbc"
+  },
+  {
+   "path": "findings/json_validator/F67_activation_patch_f62_head_causal_necessity.md",
+   "bytes": 9095,
+   "sha256": "57b33c9b089a54c85c6c1253748c201f9ef2dbfab9acd636b8fbd6591e440721"
+  },
+  {
+   "path": "findings/json_validator/F82_binding_learnability_frontier.md",
+   "bytes": 8215,
+   "sha256": "a56b78ead89426e2ff9018d5904b28adc6457e4d8c80a19e025db9a91bc97b98"
+  },
+  {
+   "path": "findings/json_validator/F97_counting_disc_digit_marginal_shortcut.md",
+   "bytes": 15245,
+   "sha256": "29c167fcf3c423b8b2b9ffa0d9f4b0de368d77e250d20a0542eab8c511a79245"
+  },
+  {
+   "path": "findings/mechanism/F101_specialist_lm_head_untrained_uniform_floor.md",
+   "bytes": 9409,
+   "sha256": "515bc3509fb87a3dc69991c323597c3a5abf23318ba96f195e6e374f479d33c9"
+  },
+  {
+   "path": "findings/mechanism/F2_top_k_dominated_by_content_novelty_not_trajectory_structure.md",
+   "bytes": 6168,
+   "sha256": "5fafafe8b60e0cd73748f95171278a3f7434c61481384e58bc5f2bfc8b1b5f4e"
+  },
+  {
+   "path": "findings/methodology/F116_pre_archive_audit_selection_on_reported_metric_and_exposure_collinearity.md",
+   "bytes": 12881,
+   "sha256": "e500f5d8852fa4564428602129668fe4f7e9eb7cb572feffeb9fb72490d5abe8"
+  },
+  {
+   "path": "findings/realism_transfer/F103_real_is_error_prefix_predictable_floors_register_gate1_pass.md",
+   "bytes": 31138,
+   "sha256": "395a5a8efba94c89fa18606a0fffe8e5584d68a4374055316eae3d2d9b6236e8"
+  },
+  {
+   "path": "findings/realism_transfer/F104_focal_line_floor_dominates_rules_short_range_surprisal_weak.md",
+   "bytes": 14342,
+   "sha256": "f48ea268e9e30eb61e35545564c442382ec68144303bb6e12ca8957617a9e7aa"
+  },
+  {
+   "path": "findings/realism_transfer/F105_pretrained_ceiling_below_focal_line_floor_branch_z.md",
+   "bytes": 9077,
+   "sha256": "a86a4bbe9cec06b58b9703e848fd32a77090db74b17cea36cb4a11eb8c796921"
+  },
+  {
+   "path": "findings/realism_transfer/F106-addendum_2026_11_11_learning_curve_data_bound_complement_not_site_or_penalty_limited.md",
+   "bytes": 12910,
+   "sha256": "a126a11ec2f5981956cac0eac8d5c339ccccbcbe968588c68b969e36f6d1bc8d"
+  },
+  {
+   "path": "findings/realism_transfer/F106_fair_comparator_narrows_f105_gap_frozen_lm_marginal_complement.md",
+   "bytes": 13825,
+   "sha256": "6e8a421a9b74db9531cab463b77f6a29330c9070bfe0ff563ad022f6b256875e"
+  },
+  {
+   "path": "findings/realism_transfer/F107_bottom_rungs_measured_p2_p5_refuted_down_branch_z_holds.md",
+   "bytes": 15262,
+   "sha256": "5c86d579968719954e9c7d181ca2c5f2c2d7d053c4204fcf8864712cb9df8897"
+  },
+  {
+   "path": "findings/realism_transfer/F109_g25_trajectory_dependency_battery_every_type_at_floor_loop_blind.md",
+   "bytes": 17009,
+   "sha256": "6bdd685b73489fe015a3ae869e100aa89143b151d4436d0fba60e72353cababc"
+  },
+  {
+   "path": "findings/realism_transfer/F111_tp83_codetracebench_step_labels_lexical_zero_parameter_floor_closes_sensor_arm.md",
+   "bytes": 16620,
+   "sha256": "d327cf78fd6951c4f6eeab8dc7d2c3e5fb4c8898ca6a8629908dc2857bade1ca"
+  },
+  {
+   "path": "findings/realism_transfer/F112-addendum_2026_11_13_realism_arm_under_sliding_scorer_bound_tightens.md",
+   "bytes": 12675,
+   "sha256": "c08485831a0771ac3ac9f88c0efdf4de403a8aa58c90fd53a24f84c4ba9987cf"
+  },
+  {
+   "path": "findings/realism_transfer/F112_tp85_sliding_scorer_loop_reclassed_detect_at_floor_tail_repeat_penalty.md",
+   "bytes": 11964,
+   "sha256": "23096074e5b39a22c22f1bdbd8b50965146f6501dcf65e27ef1962942ad4e7aa"
+  },
+  {
+   "path": "findings/realism_transfer/F113_tp86_repeat_penalty_is_repeat_specific_unseen_pair_reads_zero.md",
+   "bytes": 10322,
+   "sha256": "cd4b965094831a0a919f512dac4d0466e942776ae8f5e3a9bcd76405006ad1a1"
+  },
+  {
+   "path": "findings/realism_transfer/F115_tp89_readout_closers_backbone_nothing_beyond_char1_displacement_penalty_real_lm_flat.md",
+   "bytes": 10847,
+   "sha256": "997156bf5525afd32372733c28d6670e7382a06e0e4b7095659ceff66edb09f8"
+  },
+  {
+   "path": "findings/realism_transfer/F77_realism_gate_structure_transfers_content_dominates.md",
+   "bytes": 7739,
+   "sha256": "820f9023a63d64e067985d40080c2f05f960457213229fa148953916e77e10b0"
+  },
+  {
+   "path": "findings/realism_transfer/F78_marker_channel_readout_recovers_real_trajectory_signal.md",
+   "bytes": 6070,
+   "sha256": "c42a6bc556e0ffd88efca86c3d372aae427296ae8c4e92fa3d2cc1b2a0de8fc1"
+  },
+  {
+   "path": "findings/realism_transfer/F79_marker_channel_floor_deflates_to_local_block_transition.md",
+   "bytes": 9229,
+   "sha256": "18e4d8a209139b49aa08aadbeb889dfe514fe9c34da6d94d80decb297c474a5b"
+  },
+  {
+   "path": "findings/realism_transfer/F80_in_distribution_content_channel_test.md",
+   "bytes": 13232,
+   "sha256": "79db4a0a3b0fedbf2d986aa0bda93bfc217d4418ba2e2dd7bdd2ef2dbd67d935"
+  },
+  {
+   "path": "findings/realism_transfer/F89_real_readedit_coreference_predictive_necessity.md",
+   "bytes": 14845,
+   "sha256": "ec54d76a40889d2d8f132d1f92ce4e2dbe9f2a1c220f02f7ae51c4980b2e6640"
+  },
+  {
+   "path": "findings/realism_transfer/F95_backoff_floor_coverage_restored_range_still_unidentified.md",
+   "bytes": 18123,
+   "sha256": "62d0535105c46d2bce08592f626e623e8f5c2ac9d58383969074c9863f8cf8b3"
+  },
+  {
+   "path": "findings/realism_transfer/F99_converter_imposed_frame_scopes_f77_f78.md",
+   "bytes": 8635,
+   "sha256": "6b93dec6cafad7970e5f53f10895785e598bfb9f301c60dae92f1809fe562b5b"
+  },
+  {
+   "path": "modules/agent-log-parser/README.md",
+   "bytes": 4417,
+   "sha256": "ba6fe269635e6526052cfca2ee43ba6b7bdb32b3ffa442db50955e9313022557"
+  },
+  {
+   "path": "modules/agent-log-parser/measured/author_logs.txt",
+   "bytes": 7548,
+   "sha256": "ef01f90481aaa937ddc4dfeb630171a7139e9625773a13cf164263d09178a97a"
+  },
+  {
+   "path": "modules/agent-log-parser/quickstart.py",
+   "bytes": 9409,
+   "sha256": "ebdb6206ff16f79a40d71027021502f62e94c02b45709928a5f29b69cae73910"
+  },
+  {
+   "path": "modules/binding-backbone/NOTES.md",
+   "bytes": 47374,
+   "sha256": "b6865588e0876ccfb74857daaa1a9f3e2a2eababa803ca2d27223536e98a22b4"
+  },
+  {
+   "path": "modules/binding-backbone/quickstart.py",
+   "bytes": 41414,
+   "sha256": "2645b796354519f5e7079e8cfae0015c2703e6d57f01bd21f365725db1f0de95"
+  },
+  {
+   "path": "modules/lexical-floor/README.md",
+   "bytes": 5608,
+   "sha256": "96a35e4a758d0c76f9cdf2e73ea619b87f45f5e7d93a7a8b60d43e4e163fe968"
+  },
+  {
+   "path": "modules/lexical-floor/quickstart.py",
+   "bytes": 6164,
+   "sha256": "bef73dfb4990ad2962940de4a9d4e9208c3e93ed83c68bcf0a2ceb47580e0480"
+  },
+  {
+   "path": "modules/source/agent-log-parser/agent_logs/__init__.py",
+   "bytes": 2086,
+   "sha256": "23f35c85a84ae2cb276c92df078c7fc798301201bb189bb9ec1f5b36be593753"
+  },
+  {
+   "path": "modules/source/agent-log-parser/agent_logs/__main__.py",
+   "bytes": 177,
+   "sha256": "a29d12a94cd9471f19973885962dc45378b143ce2e8728bdc189a06c90e4e9cb"
+  },
+  {
+   "path": "modules/source/agent-log-parser/agent_logs/archive_snapshot.py",
+   "bytes": 51821,
+   "sha256": "0ae8c108d02f00e6f96f9c66d98f7074104b75877fe42a471054b207192b8a27"
+  },
+  {
+   "path": "modules/source/agent-log-parser/agent_logs/cc_events.py",
+   "bytes": 27781,
+   "sha256": "8a7eb72205360d611edc05d8022d0a542617e58e22a8c5e6bec2d3bfe59e57d8"
+  },
+  {
+   "path": "modules/source/agent-log-parser/agent_logs/codex_events.py",
+   "bytes": 20663,
+   "sha256": "ea85794aed0ca531a505174dea4b3d0cbcf654afa17c9d825629c633d09b3b9d"
+  },
+  {
+   "path": "modules/source/agent-log-parser/agent_logs/convert_real_traces.py",
+   "bytes": 9541,
+   "sha256": "0d537af777a85a9c72b37b62333e4d076e7e6aa1469056d17056b176f42c0cea"
+  },
+  {
+   "path": "modules/source/agent-log-parser/agent_logs/derive_labels.py",
+   "bytes": 99304,
+   "sha256": "4df94e7656a05ce8c5fedc5bb40489c276168bb232fafc88175407c983634e5a"
+  },
+  {
+   "path": "modules/source/agent-log-parser/agent_logs/floor_check.py",
+   "bytes": 29668,
+   "sha256": "791cf17d59f9e8be191488a6a068dc6a8efd8cfaa7ed4bbbbd53bf38f8ad43ed"
+  },
+  {
+   "path": "modules/source/agent-log-parser/agent_logs/grouped_folds.py",
+   "bytes": 5458,
+   "sha256": "955cae4e97c227c11f59674ae5c10dc56bd1f22022ad6e08969cae98b757a594"
+  },
+  {
+   "path": "modules/source/agent-log-parser/agent_logs/label.py",
+   "bytes": 31804,
+   "sha256": "0e83a1eaafe4ab7ad86c9c5bb120f37e66c9115708ba3d86b5bfc7d877b6f1da"
+  },
+  {
+   "path": "modules/source/agent-log-parser/agent_logs/shell_status.py",
+   "bytes": 70741,
+   "sha256": "46191021e4719922d2b692ee3209b3184d25db071b16867414e6e7d59d84c873"
+  },
+  {
+   "path": "modules/source/agent-log-parser/agent_logs/summary.py",
+   "bytes": 39405,
+   "sha256": "bc9d6831b4bfdefad979b7499a988c13d712ca73c3dfd4e0df149d2fb1ac8d6c"
+  },
+  {
+   "path": "modules/source/binding-backbone/binding_backbone/__init__.py",
+   "bytes": 1807,
+   "sha256": "f463d6f5c992984c69ff1ae641eb5e57ec74b740fbe0427645e5696e35388240"
+  },
+  {
+   "path": "modules/source/binding-backbone/binding_backbone/contrast.py",
+   "bytes": 12692,
+   "sha256": "787052ee8db19efced0bc9c1501b23e37db3c3a9653af851bbadd580e5952fc3"
+  },
+  {
+   "path": "modules/source/binding-backbone/binding_backbone/figure.py",
+   "bytes": 7613,
+   "sha256": "5d6225f34ef3bd40c0868365354b2029c69eec404e1df173a78dc5a00e0a99b6"
+  },
+  {
+   "path": "modules/source/binding-backbone/binding_backbone/files.py",
+   "bytes": 17252,
+   "sha256": "9056a3d2a18673610a67c47e133910ee2e6dbf21c75f20d0d07f716dc772a52f"
+  },
+  {
+   "path": "modules/source/binding-backbone/binding_backbone/generate.py",
+   "bytes": 5993,
+   "sha256": "fa0fe36d691d46d0715ee62c98b2656e40961429ad482abbcc2d55204f74c974"
+  },
+  {
+   "path": "modules/source/binding-backbone/binding_backbone/heads.py",
+   "bytes": 39250,
+   "sha256": "867df1d82660701fddfc5e36cb0395ea0ccdc9bca7bb4ad1a03e313281844793"
+  },
+  {
+   "path": "modules/source/binding-backbone/binding_backbone/model.py",
+   "bytes": 16321,
+   "sha256": "28638d566327c31855a6bbd53818324e44fe200aeaaf29c0ab6a570eb4cc46c9"
+  },
+  {
+   "path": "modules/source/binding-backbone/binding_backbone/registry.py",
+   "bytes": 5310,
+   "sha256": "e65fe2378aa258aa416f35d2e2c68514fbae38e0297b637e960ae15d06dfbcc3"
+  },
+  {
+   "path": "modules/source/binding-backbone/binding_backbone/tokenizer.py",
+   "bytes": 1222,
+   "sha256": "232b9cdba92143bdaa9efd833caaa719119b1234a3339fdec97f0e60d2d47f85"
+  },
+  {
+   "path": "modules/source/binding-backbone/binding_backbone/train.py",
+   "bytes": 10340,
+   "sha256": "3c201c7599ca3801a6e547a38306cc192e15b8442a2f53340081b8a577bc0370"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/__init__.py",
+   "bytes": 2797,
+   "sha256": "cf68db6c04dad319fc063148f593d9b43e8f5535a5455963bd45a928cd63d728"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/__main__.py",
+   "bytes": 186,
+   "sha256": "456782115030489db1afdf234283db60764a44f1df5ad17274a4eb8ba7967100"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/comparison.py",
+   "bytes": 16753,
+   "sha256": "113aa4b4ad681f8ad23222eaafde51ad9c770acc28ce27cb6c68dfa30603dad5"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/ctb_adapter.py",
+   "bytes": 23780,
+   "sha256": "2ae5b3a43839981b47759d6a124900fec7a187beb970dda68bc2e2d393b7f462"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/ctb_download.py",
+   "bytes": 6641,
+   "sha256": "18fc0d4370f3d4d0aff151cd8290a6f4953949a903aa24e5c13cd508b377908d"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/ctb_rows.py",
+   "bytes": 9136,
+   "sha256": "233261192bc929182bd87bfa5a0e57b6b7260dfa910b7f4521c585683fa05e29"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/floor.py",
+   "bytes": 67604,
+   "sha256": "ca7c0fd28cbd94b808e9dcdadfaa46afaeb5d5878a488998babc0cf1f3ada206"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/grouped_folds.py",
+   "bytes": 5458,
+   "sha256": "955cae4e97c227c11f59674ae5c10dc56bd1f22022ad6e08969cae98b757a594"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/logistic.py",
+   "bytes": 32638,
+   "sha256": "58d26ba3ab18e2ed4ec0c80dbfbde0c01a2d202171355fbea39dbe90da1f2615"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/metrics.py",
+   "bytes": 25841,
+   "sha256": "d56cc61669091d44781c101f18ad4dbd6fba5ce20617bf9fc3e279fca7cf738e"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/ngrams.py",
+   "bytes": 11910,
+   "sha256": "2d54559a597cf50d50458251c642e682a189b77d920f5de60c5b960c741c9029"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/selfcheck.py",
+   "bytes": 20943,
+   "sha256": "f6580c908cc2a2769099a9cc37dc0af13eb37fbfdff60da5ac4ee784087643ca"
+  },
+  {
+   "path": "modules/source/lexical-floor/lexical_floor/tfidf.py",
+   "bytes": 10566,
+   "sha256": "657883288c7843c88c0869ecc78037b7db2fc10b0b4ca0b7fbd5be34cb9ee3e4"
+  },
+  {
+   "path": "modules/source/lexical-floor/tests/probe_baselines.py",
+   "bytes": 2635,
+   "sha256": "8e5961f448ce9e6bea1df7e3ac0c96337a3a7d80b5bfdc43057e729b201d4ee3"
+  }
+ ],
+ "quotes": [
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F61_predictive_necessity_is_the_lever_loose_vs_rigid_retrain.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "Predictive-necessity is the lever: a matched loose-vs-rigid retrain isolates leg (b)"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F67_activation_patch_f62_head_causal_necessity.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "The F62 binding head is CAUSALLY NECESSARY: activation-patching upgrades attention-mass correlation to necessity"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F82_binding_learnability_frontier.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "Within-window binding learnability frontier: a graded learnability decay (clean ≤135 B → init-sensitive ~167 B → HARD WALL by 235 B), and the leg-(b) gap DECAYS with binding strength BEFORE the cliff (qualifies F81)"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F100_scaffold_rescues_235B_binding_wall.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "SCAFFOLD-RESCUES: on ONE matched rigid/loose corpus mixing separations {23, 55, 119, 167, 235} B, the F82 backbone (d192-l4, split-seed 42) learns the 235 B rigid binding at **3/3 seeds** from the 6000-step tier (payload surprisal 0.010 / 0.018 / 0.015 nats; frozen ref-site decode 1.000 vs causal floor 0.490; anchors 1.000; split guards pass) — with FEWER complete 235 B binding windows than F82's failing single-separation cells — so F82's \"HARD WALL by 235 B\" was corpus-induced (no scaffold), not architectural; leg (a) reverts to F56's statement for the binding construction; D-20's reach caveat is PROPOSED for re-scope (user-only)"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F100_scaffold_rescues_235B_binding_wall.md",
+   "lines": [
+    9,
+    14
+   ],
+   "text": "**Verdict: SCAFFOLD-RESCUES at tier 6000 (first deciding tier), 3/3 rigid seeds; tier 2000 VOID (anchor under-trained, by the frozen rule); tier 12000 SCAFFOLD-RESCUES 3/3 (confirmatory only — see the checkpoint-identity caveat).** F82's observation stands as measured for single-separation corpora. What it was generalized into — \"a HARD optimization wall bracketed (167, 235]\" as a property of the model and the window (D-20 reach caveat, RESULTS §3/§6) — is not a property of the model: give the same backbone short bindings in the same corpus and it binds the full window."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F102_scaffolded_binding_is_a_relay_not_the_f62_head.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "On the SCAFFOLDED (sep-mix) backbones the F62/F67 direct Layer-0 tag head is DISPENSABLE: knocking it out at the 55 B anchor is a no-op (3/3 seeds — payload surprisal 0.009→0.009 / 0.014→0.025 / 0.012→0.014 nats, decode stays 1.000, where F67's identical knock-out on single-separation backbones went 0.014→4.3 and 1.000→0.21), and at 235 B NO head reads the tag byte directly (top tag mass ≤ 1.3 %, 3/3) — the full-window binding F100 measured is carried by a two-hop RELAY: Layer 0 stamps the tag into the fixed-position delimiter/key bytes right after it (bytes 7/9/11/12/27; present in rigid AND loose), and rigid-only Layer-2/3 heads at the query read those slots at EVERY distance. Frozen pre-registered rule → INCONCLUSIVE (its premise — the direct head carries the anchor — is false here); post-hoc knock-out of the relay-reading head(s) DESTROYS the binding at BOTH distances — LM payload surprisal 0.010→1.97 / 0.018→1.90 / 0.015→3.35 nats at 235 B and 0.009→2.60 / 0.014→0.93 / 0.012→3.09 at 55 B (3/3 seeds; frozen decode 1.000→0.34–0.51 at 235 B), control heads and the loose arm inert in every cell"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F102_scaffolded_binding_is_a_relay_not_the_f62_head.md",
+   "lines": [
+    10,
+    24
+   ],
+   "text": "**Verdict (frozen rule): INCONCLUSIVE — and informatively so.** The pre-registered categories all assumed the binding's carrier is a head with high direct tag attention at the query (F62/F67's mechanism), with the 55 B anchor as the positive control. On the scaffolded backbones that premise fails at the anchor itself: the top Layer-0 tag head's knock-out is a no-op at 55 B in 3/3 seeds, and at 235 B no head has ≥ 1.3 % direct tag mass. **Mechanism (exploratory trace, 3/3 seeds, then post-hoc knock-out): a position-fixed RELAY.** Layer-0 heads at the bytes immediately after the tag (its closing quote at 9, the `\"f0\"` key at 11–13, later `\"f1\"` at 27) attend back to the tag byte in every model — rigid and loose alike (hop 1, generic). Only in the RIGID models do one or two Layer-2/3 heads at the query attend to exactly those slots (hop 2: seed 1337 L3H5→byte 12 at 0.91 + L3H1→bytes 7/9 at 0.75; seed 1338 L3H1→bytes 27/12/11 at 0.90; seed 1339 L2H0→byte 9 at 0.96 + L2H2→bytes 9/11 at 0.70), and the SAME heads do so at 55 B. Predictive necessity gates hop 2, not the direct head. **The post-hoc knock-out makes the relay causal**: removing the relay-reading head (or its two-head set where the trace showed two) destroys the LM's payload prediction in 3/3 seeds at 235 B (1.97 / 1.90 / 3.35 nats) AND at 55 B (2.60 / 0.93 / 3.09), and drives the frozen decode to or below the floor at 235 B (0.34 / 0.51 / 0.36); the control heads are no-ops and the loose arm never moves. On the scaffolded backbones the relay, not the direct head, IS the binding — at every distance."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F108_g30_relay_generality_mechanism_follows_curriculum_relay_on_scaffolded_direct_head_on_single_sep.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "G-30 relay generality (TP-79, CPU eval-only, frozen rules): the in-window binding MECHANISM follows the training CURRICULUM, not the separation — on the scaffolded sep-mix backbones the fixed-slot RELAY carries the binding at 235 B AND at 55 B (RELAY-ONLY 3/3 + 3/3, the direct Layer-0 head dispensable), on the single-separation v1 backbones the direct head carries it at 55 B (DIRECT-ONLY on every valid cell), the sl512 coreference backbone reads type → value through DIRECT heads at 21–125 B (DIRECT-ONLY 3/3) and is not bound enough to ask at ≥ 205 B (VOID); slot perturbation reads MIXED (re-routing across a ~50-slot mailbox, CONTENT in one seed); anchor A2 FAILS by the frozen rule, so sub-test (a) is HALTED and reported only"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F108_g30_relay_generality_mechanism_follows_curriculum_relay_on_scaffolded_direct_head_on_single_sep.md",
+   "lines": [
+    10,
+    46
+   ],
+   "text": "**Verdict (frozen rules, `g30_verdict.py`; `[probable]`, cap stated in the pack: existing checkpoints only, one capacity, a single backbone seed in (a-far) and (b), two constructions, (c) an inference-time perturbation).** - **(a) single-separation binders — HALTED.** Anchor **A2 FAILS**: both ORIGINAL v1 seeds reproduce F67's direct head (seed 1338 L0H2 0.046 → 2.137, seed 1339 L0H5 0.013 → 3.904, both NECESSARY; the 15–18-head reader set NOT-NECESSARY), but seed 1338's control knock-out — four heads, one per layer, because the rule named 15 readers — moved the readout by 0.40 nats ≥ 0.15·B, so that cell is VOID and the two-seed anchor rule is not met. Sub-test (a) therefore ran REPORTED-ONLY: every valid 55 B v1 cell is **DIRECT-ONLY** (seed 1339; the TP-57 same-recipe seed-1337 retrain L0H1 0.014 → 4.317), and F82's single-separation 119 / 135 / 151 B cells read INCONCLUSIVE / RELAY-ONLY / INCONCLUSIVE (decode-primary) — the direct head is already NOT-NECESSARY by the LM readout at 119 and 135 B (Δ 0.02 / 0.05 nats). - **(b) F56's sl512 coreference backbone — (b-short) DIRECT-ONLY 3/3** (21 / 62 / 125 B: the named direct heads {L0H5 + one Layer-2 head} Δ 1.15 / 1.20 / 0.96 nats, L0H5 alone 1.29 / 1.37 / 0.96; the reader set, ≈ every head of layers 1–3, Δ ≤ 0.05; control ≤ 0.016; null arm < 0.004). **(b-long) INCONCLUSIVE — all VOID by the frozen eligibility rule**: class surprisal at 205 / 285 / 365 / 445 B is 0.91 / 0.90 / 0.98 / 1.10 nats against the ln 4 = 1.386 no-binding ceiling (B 0.29–0.47 < 0.693), too weakly bound to ask which mechanism carries it. Anchor **A3 TAKES** (all 24 heads at vp−1: 0.451 → 1.672). **A4** (reported): on `json_v4_sepsweep` the frozen rule re-names F54's **L3H5** and its knock-out is NECESSARY (0.038 → 0.830, Δ 0.79 ≥ ½B 0.674; the 17-head reader set Δ 0.12 NOT-NECESSARY) — the first causal test of F54's attribution is positive — but the cell is VOID on validity because the readers cover every head of layers 1–3 and no control head exists. - **(c) TP-76 scaffolded backbones — (c-235) RELAY-ONLY 3/3.** Anchor **A1 TAKES** (seed 1337: R = {L3H1, L3H5}, 0.0098 → 1.968; L3H5 alone 1.966, L3H1 alone 0.000; F102's L3H5 0.010 → 1.97 reproduced). Seeds 1338 / 1339: R = {L3H1} 0.018 → 1.903 and R = {L2H0, L2H2, L3H4, L3H5} 0.015 → 2.344 (L2H0 alone +1.03); no direct head is nameable at 235 B (top tag mass 0.004–0.013, enrichment ≤ 3.2×). **(c-55), reported-only in the pack: RELAY-ONLY 3/3** — at 55 B in the SAME models the named Layer-0 direct head (mass_T 0.11 / 0.29 / 0.11, enrichment 7.5× / 27× / 8.1×) is NOT-NECESSARY (Δ 0.001 / 0.011 / 0.002) while the reader set is NECESSARY (Δ 2.07 / 1.67 / 2.99), and ONE member carries it: L3H5 +2.59 / L3H1 +0.91 / L2H0 +0.73 — the same head that carries 235 B in that seed (F102's \"same heads at both distances\", now causal in 3/3 at both). - **(c) slot perturbation — (c-235-slots) MIXED (2/3; one CONTENT).** Rewriting the slots the readers use (class-preserving, seeded) moves the readout +0.038 / +0.539 / +1.579 nats while the readers' mass on those slots falls 1.21 → 0.16 / 0.92 → 0.09 / 2.01 → 0.85 (control Q +0.001 / +0.005 / +0.002; loose arm ≤ 0.002): seeds 1337 and 1338 re-route to other stamped slots (MIXED), seed 1339 depends on the slot content (CONTENT); letter-only rewrites (`\"f0\"` → another key letter) cost +0.007 / +0.105 / −0.001, delimiter-only +0.563 / +0.288 / +1.502. **(c-55-slots) INCONCLUSIVE — all VOID**: in a 67-B doc the 41-slot mailbox leaves no neutral positions, so the matched control Q itself moves the readout (Δs_Q 0.39 / 0.12 ≥ 0.10) and seed 1339 cannot draw a same-class control at all. - **Mechanism, stated across all of it.** Same architecture, same 55 B geometry, same readout: a backbone trained on ONE separation binds through a Layer-0 head that reads the tag directly (DIRECT-ONLY; the F62/F67 regime), a backbone trained on the {23, 55, 119, 167, 235} B scaffold binds through Layer-0 stamping into the bytes after the tag plus one Layer-2/3 reader (RELAY-ONLY; the F102 regime) — at 55 B as much as at 235 B. The scaffold does not add a relay beside the direct head; it replaces the direct head's load-bearing role. The coreference backbone (sl512, one separation mix of its own) sits in the direct-head regime at the separations where it binds."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F110_tp79a_one_head_control_a2_takes_a55_direct_only_afar_inconclusive.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-79a (F108 open item 4, active-plan item 3(a)): with a pre-registered ONE-HEAD control the A2 anchor TAKES on both original v1 seeds, so F108's sub-test (a) becomes DECIDING — **(a-55) DIRECT-ONLY 3/3** (the Layer-0 tag head is the only NECESSARY member in every seed: +4.30 / +2.09 / +3.89 nats; the 16–19-head reader sets ≤ 0.08) and **(a-far) INCONCLUSIVE** (119 B: no named route is necessary — knocking out EVERY named head moves 0.38 of B = 1.33; 135 B: RELAY-ONLY, R +2.14; 151 B: the direct head NECESSARY by the decode readout while the readers read PARTIAL). On single-separation backbones the direct head's necessity ends between 55 and 119 B and the frozen naming rule identifies no single successor route. TP-79's four-head control, re-measured, reads PARTIAL (+0.40) where its one-head replacements read ≤ 0.063 — the F108 control-cardinality lesson confirmed by measurement."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F110_tp79a_one_head_control_a2_takes_a55_direct_only_afar_inconclusive.md",
+   "lines": [
+    13,
+    17
+   ],
+   "text": "**Verdict (frozen rule; `[probable]`, cap as in TP-79: existing checkpoints, one capacity, single backbone seed in (a-far)).** **A2 TAKES 2/2** (seed 1338 and 1339 v1 backbones: direct head NECESSARY, one-head controls NOT-NECESSARY, null arm ≤ 0.001, faithfulness 0) → sub-test (a) is DECIDING. **(a-55) → DIRECT-ONLY** (3 of 3 non-VOID cells). **(a-far) → INCONCLUSIVE** (INCONCLUSIVE / RELAY-ONLY / INCONCLUSIVE at 119 / 135 / 151 B — no category reaches 2/3). The 167 B seed-1339 cell (reported-only stratum) reads INCONCLUSIVE. F108's HALT on (a) is lifted and its reported-only readings are confirmed as the frozen branches, now under valid controls."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F114_tp88_training_time_key_rename_relay_reforms_119b_carrier_is_whole_layer_0.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-88 (mechanism closers): under a training-time key rename the scaffolded relay RE-FORMS on the same delimiter slots (RELAY-ONLY 3/3 at 235 B and 55 B; the direct head not even named); on single-separation backbones the 119 B carrier is LAYER 0 AS A WHOLE (necessary where no single head was), 135 B is layers 0 + 1 in series, 151 B is below the LM bar"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F121_single_heads_119b_one_layer0_head_necessary.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "Every head knocked out ALONE at the 119 B single-separation cell (the single-head half of F114 open item 1): **ONE-HEAD** — layer-0 head L0H0 is NECESSARY by the LM readout (+1.078 nats, 0.81 of B 1.330), every other head NOT-NECESSARY (≤ 0.031). The record's \"layer 0 is necessary where no single head was\" at 119 B (F110's dated note, F114, the synthesis note of 2026-11-14) is WRONG: the stored cells had knocked out only two of layer 0's six heads alone (L0H1, L0H2), and never L0H0."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F122_every_head_alone_in_the_release_models_seed_1338_has_two_necessary_heads.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "Every head knocked out ALONE in the 21 models of the backbone release (63 reads, pre-registered, CPU): no route class of the record changes (19 of 19 classed cells consistent), and the one-gap 55 B model of seed 1338 has TWO first-layer heads that are each NECESSARY alone (L0H1 +2.04, L0H2 +2.09 nats; B 1.34) and carry the tag jointly: swapped together the answer follows the donor in every document under all twelve tag pairs, swapped alone each moves it for some pairs and never for others. Also new: the renamed-key mix model of seed 1339 has NO head necessary alone at any gap; a capital `A` or `C` written at byte 12 of the shipped model overrides the tag; the \"MLP of layer 0 alone\" path patch is pair-specific; with each document moved later in the 256-byte window (every shift, 18 units) the frozen class is FOLLOWS-DOCUMENT in 8 units and DOES-NOT in 10: in the mix models from 55 B on the answer stays right (lowest 0.981) and the reader keeps looking at the same byte of the document, but in those of seeds 1338 and 1339 its knock-out alone falls under half of B at up to 155 of 193 shifts with no other head reaching half of B, and at 23 B all three mix models get moved documents wrong at some shifts (lowest 0.750 to 0.824); the MLPs of layers 0 to 2 at byte 12 are NECESSARY together at every gap by mean ablation, the MLP of layer 0 alone too, while by zero ablation the same knock-out leaves 0.894 to 1.000 of the documents right from 55 B on."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F117_tp90_repeating_f82s_235b_corpus_memorises_it_never_binds.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-90 (F116 Part B's control, pre-registered): F82's single-separation 235 B corpus trained 12.5× longer — to 202,497 complete bindings, twice the scaffolded mix's total — **never binds in any of three seeds; it is MEMORISED.** Held-out payload surprisal goes from chance (1.39) to **5.4 – 6.4 nats**, training payloads become 99 % predictable **with the tag cut off**, and the whole-stream held-out loss climbs 1.49 → 7.0 nats/byte. Frozen class: **SCAFFOLD-NEEDED (bounded)** — but the class name over-reads the run: \"more steps on a fixed 598 KB corpus\" is an EPOCHS manipulation (41 → 1,028 passes), not an exposure one. What is established is that F82's wall is not a step-budget artefact: repeating that corpus feeds memorisation, not the rule. Whether a scaffold is NEEDED stays open → TP-91."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F118_tp91_single_separation_235b_binds_late_on_new_documents_no_scaffold.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-91 (the corrected exposure control, pre-registered): the same single-separation 235 B recipe on a corpus of NEW documents ten times larger **BINDS at 2/3 seeds with no scaffold** — late (first valid take at the 150,000-step checkpoint, 202k complete bindings; one seed already bound at 120,000), abruptly, and with no memorisation. Held-out payload surprisal **0.0051 / 0.0026 nats** (top-1 1.000) against chance 1.386; hiding the tag puts both back at 1.389. Frozen class: **EXPOSURE-SUFFICES.** F82's \"wall\" was reads taken an order of magnitude too early on a corpus too small to train longer without being memorised (F117). A short-separation scaffold is an ACCELERATOR — at least 18× fewer steps and 43× fewer 235 B bindings — not a requirement."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F119_tp92_unscaffolded_235b_models_seed_split_relay_and_direct_head.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-92 (pre-registered, CPU, nothing trained): the two unscaffolded 235 B models use DIFFERENT circuits. Seed 1338 is **RELAY-ONLY** — no head attends to the tag from the query (largest mass 0.002) and one layer-2 reader is necessary (+1.88 nats alone, +3.16 with its set; B 1.38). Seed 1339 is **DIRECT-ONLY** — one layer-0 head puts **0.88** of its attention on the tag 235 bytes back and knocking it out costs **+3.69 nats**, while its six \"readers\" together cost +0.001. Frozen class: **SEED-SPLIT.** The relay does not need a scaffold, a direct head can span 235 B, and under single-separation training which one forms is decided by the run."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-93 (pre-registered; two exact replays, a checkpoint every 1,000 steps): both circuits form the same way. The carrier's ATTENTION rises first, the readout follows within 1,000 – 3,000 steps, and the link goes from chance to a bound read inside 3,000 steps — after 114,000 (relay) and 131,000 (direct head) steps at chance. Frozen classes: seed 1338 **INTERMEDIATE / ATTENTION-LEADS**, seed 1339 **ABRUPT / ATTENTION-LEADS**. The relay's reader made one failed attempt first (attention to 0.36 at step 109,000, back to 0.01 at 110,000). Both replays equal TP-91's checkpoints tensor for tensor, through 150,000 steps."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F123_fresh_seeds_one_gap_direct_2_of_2_mix_relay_1_of_2_retrain_bit_identical.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "Fresh seeds of the two recipes, read under a rule frozen before any run (pre-registered; 9 training runs, each once): OVERALL **SPLIT**. The one-gap 55 B recipe CONFIRMS (both new models DIRECT-ONLY at 55 B, one first-layer head necessary alone in each). The mix recipe is SPLIT, 1 of 2: seed 1341 is RELAY-ONLY at 235 B, seed 1340 reads **BOTH** (a first-layer head with 0.23 of its attention on the tag 235 B back and the reader set are each PARTIAL, all named heads together NECESSARY) and is DIRECT-ONLY at 55 B. So \"the mix gives a relay\" is 4 of 5 seeds, not a rule, and a mix model can hold a head that reads the tag across 235 B. The seed 1337 retrain with the package's trainer equals the shipped model bit for bit (43 of 43 tensors)."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F126_recipe_separation_route_follows_gaps_at_matched_budget.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "The recipe separation (pre-registered, nine training runs): at a matched number of training documents and a matched 6,000-step budget, the binding route still follows the gap mix. **ROUTE-FOLLOWS-GAPS**: the two new one-gap arms (as many documents as the mix, or trained as long) read DIRECT-ONLY 3 of 3 each, the mix arm with as few documents as the one-gap recipe reads RELAY-ONLY 3 of 3 (at 55 B and at 235 B), and both matched pairs separate. What the design does NOT match is the SAVED step: best-validation selection saved the mix side later in both pairs, and the og-long arm is the shipped one-gap model plus at most 1,000 steps (seed 1339's saved weights ARE the shipped model's)."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F103_real_is_error_prefix_predictable_floors_register_gate1_pass.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "Real prospective `is_error` on Claude Code tool calls IS prefix-predictable at zero parameters: TP-77 (G-29 Gates 0+1) — Gate 0 PASS under two re-derived readings, Gate 1 PASS (R0 parsed-event rules 0.792 / word TF-IDF 0.724 / char TF-IDF 0.730 grouped out-of-fold AUROC; every session-cluster bootstrap CI clears 0.5 by > 0.2; all three survive Holm) → \"TP-78 may be authored\"; but tool identity alone reads 0.670 and the within-session mean is 0.65, so much of the pooled margin is BETWEEN-session; T2 Codex `turn_aborted` HALTS at Gate 0a (297 < 864)"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F103_real_is_error_prefix_predictable_floors_register_gate1_pass.md",
+   "lines": [
+    11,
+    22
+   ],
+   "text": "**Verdict: Gate 0 PASS (under two author re-derived readings — owner to confirm) · Gate 1 PASS → \"TP-78 may be authored\".** On 4,415 real prospective `is_error` positives against 189,066 same-session negatives (872 sessions, 412 project folders, pinned archive snapshot of 2026-11-07), every zero-parameter floor registers far above the frozen margin M = 0.05: R0 parsed-event rules **0.792** (session-cluster bootstrap 95 % 0.775–0.807, B = 1000), word TF-IDF 0.724 (0.703–0.743), char TF-IDF 0.730 (0.709–0.747), all three Holm-surviving; the winning floor is R0, so **FLOOR = 0.792**. The label IS prefix-predictable at this altitude (not Branch N) and the ladder has a live carrier to be read against (F91). Calibration, in the same breath: (i) the tool-name-only label-marginal floor (F97) already reads **0.670**; (ii) the within-session mean AUROC is **0.65**, so a large share of the pooled margin is between-session base rate, not step-level trajectory dynamics; (iii) Gate 0 passes only under the lenient POSITIONAL 0b reading and the recall-anchored 0c bar — under the pack's literal text both would read FAIL — so the verdict is conditional on the owner confirming corrections 1–2 (§3). T2 (Codex `turn_aborted`) HALTS at Gate 0a (297 positives < N_min 864) and is reported as census + descriptive floors only. [numbers verified — this run; reading (ii) probable]"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F104_focal_line_floor_dominates_rules_short_range_surprisal_weak.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "On real prospective `is_error` the strongest zero-parameter detector is the labeled call's OWN LINE (char TF-IDF over one event: 0.811 on TP-78's row set L, 0.804 on the full set) — F103's 0.730 was the same content DILUTED over a six-event bag; the rule floor is short-range (the last 6 events ≈ the whole prefix); zero-parameter sequence surprisal carries ≤ 0.60; on L the TP-78 WORKS bar becomes 0.855 denial-free; erratum: F103's R0 0.7922 → 0.7928 (one two-folder session)"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F104_focal_line_floor_dominates_rules_short_range_surprisal_weak.md",
+   "lines": [
+    12,
+    23
+   ],
+   "text": "**Verdict.** (1) The labeled call's own rendered line is the strongest zero-parameter floor on every line read — pooled, denial-free, within-session, full set and L: char TF-IDF at `r1_k_events` = 1 reads **0.811 pooled / 0.805 denial-free / 0.804 within-session (positive-weighted) on L**, vs **0.720 / 0.703 / 0.710 for F103's frozen six-event bag** on the same rows and folds. F103's TF-IDF floors (0.724 / 0.730) were the focal-line signal diluted by up to 5 × 512 B of results and assistant text — the F49 / F59 / F77 mean-dilution shape, now inside a zero-parameter floor. (2) The parsed-event rule floor is short-range: R0 over the last 6 events reads 0.777 of the full prefix's 0.793 (full set) and 0.762 of 0.761 denial-free (L); a 256-B window reads 0.70 (and, per the vetting's C-1 visibility count, holds no prior error for any row). (3) Zero-parameter sequence surprisal is weak: best event n-gram 0.576, best byte n-gram 0.597 (focal line) on L; last-6-event byte surprisal is at chance. (4) Consequence for TP-78 (frozen in `config/tp78_frozen.json`, DRAFT until 78-B): **FLOOR_L = char₁ 0.805 denial-free, margin 0.05, WORKS bar 0.855**; the within-session floor is char₁'s 0.804. (5) Erratum: F103's full-prefix R0 is **0.7928**, not 0.7922 — 533 rows / 10 positives of one session id living under two folders had been cut against the smaller copy; F103's Gate 1 verdict stands. [all numbers verified — this session, committed code; readings marked]"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F105_pretrained_ceiling_below_focal_line_floor_branch_z.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "No pretrained LM (0.6–1.5 B) clears the focal-line content floor on real `is_error`; the null survives a read-site × layer re-read → TP-78 closes on Branch Z by the ceiling check"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F106_fair_comparator_narrows_f105_gap_frozen_lm_marginal_complement.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "Under the FAIR four-fold comparator the frozen pretrained LM sits BETWEEN the rules and the focal-line char bag (fair gap −0.023 to −0.031, not F105's −0.045); a char₁ ⊕ frozen-LM joint head adds a MARGINAL, control-clean +0.014 [+0.008, +0.019] over char₁ (within-session +0.015 ± 0.003) and +0.010 over R0 ⊕ char₁ — the first real-label complementarity signal (model-dependent in SIZE: the two secondary LMs give +0.006 / +0.010, every CI > 0), still ≈ 0.03 below the bar"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F106-addendum_2026_11_11_learning_curve_data_bound_complement_not_site_or_penalty_limited.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "F106's two open questions measured (TP-81, post-hoc CPU, pre-registered): the frozen-LM dense head is DATA-BOUND at 36 k training rows (3/3 primaries still rising on the last doubling, +0.009 / +0.017 / +0.022 AUROC per doubling; the fitted line meets char₁ 0.805 at 2.1–6.6× the rows and the bar 0.855 at 11–272× — beyond an archive whose positives L already exhausts), and the +0.0135 complement is NOT a read-site or penalty artefact (`last@14` −0.0003 vs C1, `focal_mean@7` −0.0045 n.s., a 10× lighter dense penalty −0.0072 significantly WORSE)"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F107_bottom_rungs_measured_p2_p5_refuted_down_branch_z_holds.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "The ladder's bottom rungs MEASURED: an in-distribution d192 @ 256 backbone (R2 events and R3 bytes, 3 seeds each, 30 units) reads real `is_error` BELOW both frozen predictions — P2 and P5 REFUTED-DOWN, the trained tiny LM lands where the frozen 0.6–1.5 B LMs landed, Branch Z holds at these rungs"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F111_tp83_codetracebench_step_labels_lexical_zero_parameter_floor_closes_sensor_arm.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-83 / G-8 / active-plan item 1: CodeTraceBench's human step-level failure labels (`incorrect` ∪ `unuseful`) on four foreign agent scaffolds are PREFIX-PREDICTABLE at zero parameters and **LEXICAL** — the labeled step's OWN action text is the strongest floor (char TF-IDF **0.774** task-grouped out-of-fold AUROC [0.740, 0.806]; word 0.769), the parsed-step rules read 0.753 with their history features adding nothing (R0 over the focal step alone = R0 over the whole prefix to 1e-4), six-step bags DILUTE (0.733–0.735), the step's own observation adds nothing (0.768), position alone 0.681; within-trajectory 0.75–0.79 (n = 346), so the signal is step-level, not trajectory base rate; Gate 1 PASS, locality LEXICAL, POSITIONAL flag off → the frozen stop rule **CLOSES the sensor arm** (plan item 2 stays gated for good). Strongly heterogeneous: SWE-bench / GPT-5 0.91, TerminalBench 0.65, Terminus2 0.61; a permuted-grouping twin inflates the content floors by +0.08 (task memorisation), vindicating task-grouped folds."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F111_tp83_codetracebench_step_labels_lexical_zero_parameter_floor_closes_sensor_arm.md",
+   "lines": [
+    12,
+    16
+   ],
+   "text": "**Verdict (frozen rule, `tools/ctb_floors.py --verdict`; `[probable]`).** FLOOR = **0.7743** (char₁, the labeled step's own action text), cluster-bootstrap 95 % [0.740, 0.806] over 558 task groups, Wilson [0.754, 0.794], Holm-surviving (p < 1/1000 for all three primaries); FLOOR − 0.5 = 0.274 ≫ M = 0.05 → **Gate 1 PASS**. Locality: the focal-text floors (0.774 / 0.769) are the maximum, the six-step floors (R0@6 0.745, char₆ 0.735, word₆ 0.733) and the full-prefix rules (0.753) sit BELOW them → **LEXICAL**; position-only 0.681 < FLOOR − M → POSITIONAL flag off. **Stop rule → \"label is LEXICAL: the sensor arm stays CLOSED; item 2 not unlocked.\"**"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F115_tp89_readout_closers_backbone_nothing_beyond_char1_displacement_penalty_real_lm_flat.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-89 (readout closers, no training): the trained d192 backbone adds NOTHING beyond the call-line char bag (the event backbone MARGINAL); the F112 \"repeat penalty\" is a LATER-DISPLACEMENT penalty that needs neither a visible twin nor a repeat; the real-trained LM's content surprisal is FLAT under full context (its marker delta falls a quarter)"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F109_g25_trajectory_dependency_battery_every_type_at_floor_loop_blind.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-84 / G-25: the first battery of TRAJECTORY-DEPENDENCY violations — dependency inversion, orphan result, tool-NAME coreference mismatch, redundant loop, role-sequence break — read AT the violation site on held-out synthetic traces against the F95 backoff floor: **every detected type is DETECT-AT-FLOOR** (a ≤ 20-byte local model reproduces 102–333 % of the LM's site signal; shuffle anchor 136 %), the **redundant loop is BLIND in both directions** (the verbatim copy is NOT cheaper for the LM: +0.05–0.07 nats, sign 0.58–0.75), and the NAME-coreference \"D-20 cell\" is **confounded by construction** — the result header's name is locally predictable from the use block's argument tail, so the frozen k = 20 floor reads it (f = 1.15) while the k ≤ 12 floors are blind (negative). F79's \"local block-transition detector\" verdict extends from `shuffle` to the whole trajectory-frame family; F14's open question 4 is answered: byte-preserving trajectory anomalies ARE detected, and all of them locally."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F109_g25_trajectory_dependency_battery_every_type_at_floor_loop_blind.md",
+   "lines": [
+    10,
+    25
+   ],
+   "text": "**Verdict (frozen rule, `tp84_traj_battery.py --verdict`; `[probable]` per type).** Primary readout = the per-trace delta of mean surprisal over the violation SITE (the `[tag]` bytes of the blocks the corruption touched), on the 24 HELD-OUT sessions P_val, three plain-LM seeds, against one Witten-Bell backoff floor (`BackoffNgramScorer(order=20)`, fit on the LMs' 94 training sessions) read at k = 20 (primary; 8 / 12 reported). Anchor `f_shuffle(20)` = D_ng/D_lm on `shuffle` = **1.357**. | type | n | D_lm^site, seeds 1337 / 1338 / 1339 (sign +) | D_ng^site k = 8 / 12 / 20 | f(20) | branch (predicted) | |---|---|---|---|---|---| | shuffle (anchor) | 18 | +0.423 / +0.421 / +0.462 (18/18 ×3) | +0.034 / +0.227 / +0.574 | 1.357 | AT-FLOOR by definition (DETECTED) | | (a) dependency_inversion | 24 | +0.753 / +0.731 / +0.746 (24/24 ×3) | +0.154 / +0.530 / +1.167 | 1.565 | **DETECT-AT-FLOOR** (AT-FLOOR) | | (b) orphan_result | 24 | +1.012 / +0.998 / +0.982 (24/24 ×3) | +0.009 / +0.440 / +1.022 | 1.024 | **DETECT-AT-FLOOR** (AT-FLOOR or BLIND) | | (c) name_mismatch | 24 | +0.257 / +0.268 / +0.274 (23 / 24 / 22 of 24) | −0.047 / −0.038 / +0.307 | 1.148 | **DETECT-AT-FLOOR** (the D-20 cell: ABOVE or BLIND) | | (d) redundant_loop | 24 | +0.073 / +0.053 / +0.062 (17 / 14 / 18 of 24) | +0.029 / +0.056 / +0.116 | 1.882 | **BLIND** (AT-FLOOR / INVERSION) | | (e) role_sequence | 24 | +1.034 / +1.266 / +1.232 (23 / 24 / 24 of 24) | +1.761 / +2.551 / +4.102 | 3.331 | **DETECT-AT-FLOOR** (AT-FLOOR) | ABOVE-FLOOR needed f ≤ 0.5 · f_shuffle = 0.68; no type reached it. Four of five predictions in the pre-registered table held; the one genuinely open cell, (c), read AT-FLOOR for a reason the table did not anticipate (§4)."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F112_tp85_sliding_scorer_loop_reclassed_detect_at_floor_tail_repeat_penalty.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-85: the F109 battery RE-READ under a FULL-LEFT-CONTEXT scorer. `per_token_surprisal` scores a long text as INDEPENDENT, byte-0-aligned 256-B chunks, so at the scoring readout a byte's usable context is uniform on [0, 255] (mean ≈ 128 B) — and F109's redundant-loop copy had its complete original in-chunk for **5.4 %** of its bytes (none for 43.7 %). With `sliding_surprisal` (every byte gets the full 255-B left window the model was trained with) the loop cell **RE-CLASSES from BLIND to DETECT-AT-FLOOR** on the whole-copy readout (sign+ 1.00 / 0.96 / 1.00 of 24; f 1.12 vs the re-derived shuffle anchor 1.31) and its **TAIL** — the copy bytes beyond the first 20, where a ≤ 20-byte floor's delta is **exactly 0 by construction** — reads a sign-consistent **REPEAT PENALTY** of +0.070 / +0.087 / +0.070 nats/byte (24 / 23 / 22 of 24 positive) against a NEGATIVE drift control: no induction discount at this scale; the verbatim repeat is read as LESS likely once the model can see what it repeats. The four one-block header cells move ≤ 8 % (f down 0.01–0.08) and stay DETECT-AT-FLOOR. The chunk handicap is a few percent on a 20-byte site and the whole result on a 170-byte span; every \"256-byte window\" statement at the scoring readout in this project was a mean-128-byte statement."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F112-addendum_2026_11_13_realism_arm_under_sliding_scorer_bound_tightens.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-87: the realism arm (F78 / F79 / F95) re-read under the full-left-context scorer. **DEFLATE-STANDS, and the local lower bound TIGHTENS: ≥ 59 % → ≥ 63 %.** With every byte given its full 255-byte left window, the real marker-channel shuffle delta FALLS 5–7 % on all three anomaly seeds and both masks (seed 42 full **+0.3488 → +0.3256**, 20/20; 43 +0.3227 → +0.3054; 44 +0.3230 → +0.3073; frame −3.7 … −5.3 %), the backoff floor is scorer-independent (k = 12 +0.2062), so the local share rises 0.591 → **0.633** (0.635 / 0.651; frame 0.644–0.649). F112's direction prediction — \"the LM side would rise a few percent, the ≥ 59 % bound would loosen slightly\" — is REFUTED on real traces: the mean-128-byte chunked scoring had been INFLATING the LM's real marker delta, not handicapping it. The ALL-bytes delta is unchanged (+0.006); the real CONTENT channel's original mean is HIGHER under full context (5.155 vs 5.008 nats/byte, +2.9 %). Filed as an addendum by the frozen rule (no class changes; the LM moved < 10 %)."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F113_tp86_repeat_penalty_is_repeat_specific_unseen_pair_reads_zero.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-86: F112's loop TAIL repeat penalty is REPEAT-SPECIFIC — an UNSEEN native pair copied to an out-of-place site reads ≈ 0 on its tail (+0.008 / +0.004 / +0.005 nats/byte drift-adjusted, signs 0.50–0.67, 0.07 × the anchor), a FOREIGN pair reads +0.072 / +0.155 / +0.082 (24/24 in every seed), the verbatim copy +0.070 / +0.087 / +0.070 (anchor reproduced to 6e-7) — so the penalty needs a VISIBLE EARLIER COPY (H1), not an out-of-place position (H2). Post-hoc, the swap's two halves and the primary's variants split the same way: a pair whose content overlaps what the model has just seen reads MORE surprising (DOWN +0.042 / +0.071 / +0.043; `later_after` +0.028 / +0.036 / +0.030), one moved AWAY from the content it overlaps reads LESS (`later_before` −0.041 / −0.069 / −0.051, 0 of 15 positive) — a graded \"already-seen content\" penalty, descriptive only."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F113_tp86_repeat_penalty_is_repeat_specific_unseen_pair_reads_zero.md",
+   "lines": [
+    5,
+    14
+   ],
+   "text": "**Verdict (frozen rule, `tp86_repeat_control.py --verdict`; `[probable]` — one architecture, three plain-LM seeds, synthetic corpus, n = 18–24).** Four cells on the SAME seeded pair i as TP-84/85 (anomaly seed 42), every tail read under `sliding_surprisal` as \"the copy's bytes beyond the first 20 at the new site minus the same bytes at their original site\", with the ≤ 20-byte floor's tail delta **exactly 0 in every cell, seed and order** (by construction; |max| 0.0e+00, P2). | cell (n per seed) | what it tests | LM tail, seeds 1337 / 1338 / 1339 (sign+ per seed) | reads | |---|---|---|---| | `loop` (24) — anchor = F112 | verbatim copy of pair i right after it: repeat + out of place | **+0.0700 / +0.0865 / +0.0700** (1.00 / 0.96 / 0.92); max \\|diff\\| vs TP-85's rows 5.7e-7 | TAIL-POSITIVE (P1 hit) | | `insert_unseen` (18) — primary | the next pair j copied to an out-of-place site (after i if a block lies between, else before i; i copied before/after the previous pair if i is last) — UNSEEN at the copy, native content; drift-adjusted | raw +0.0081 / +0.0110 / +0.0142; **adjusted +0.0081 / +0.0043 / +0.0047** (0.67 / 0.50 / 0.61) | NOT beyond drift: 0.07 × the anchor | | `swap_nearest` (18) — secondary | pair i and its nearest neighbour exchange places; SUM = UP + DOWN cancels linear drift | SUM +0.0424 / +0.0634 / +0.0455 (0.72 / 0.67 / 0.72) | NOT positive by the 0.80 sign bar → concordant with the primary (P4 hit) | | `insert_foreign` (24) — calibration | a seeded pair from another P_val session after pair i: unseen, out of place, FOREIGN content | **+0.0717 / +0.1547 / +0.0816** (1.00 / 1.00 / 1.00) | positive (P3 hit): the readout registers a tail penalty when there is one | Drift control (TP-85's, recomputed): median +0.0069 / −0.0199 / −0.0285 → shift per ordinal 0 / 0.020 / 0.029, applied to the six one-ordinal displacements. **Branch: REPEAT-SPECIFIC** (primary not beyond drift, secondary not positive) → filing F113 by the frozen rule. Predictions P1–P4 all hit; no H1/H2 direction had been predicted (the author's prior leaned H2)."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/mechanism/F2_top_k_dominated_by_content_novelty_not_trajectory_structure.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "Top-K dominated by content novelty, NOT trajectory structure"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F77_realism_gate_structure_transfers_content_dominates.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "Realism gate (TP-24): trajectory STRUCTURE transfers to real CC traces; CONTENT novelty dominates the session metric and dilutes the structural signal"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F78_marker_channel_readout_recovers_real_trajectory_signal.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "A structure-restricted readout RECOVERS the real-trace trajectory signal: marker-channel shuffle delta transfers at near-synthetic strength (F77's dilution mechanism confirmed)"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F79_marker_channel_floor_deflates_to_local_block_transition.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "F78's marker-channel transfer is SUBSTANTIALLY local block-transition statistics: a same-locality n-gram floor reproduces ≥52% on real (98% on synthetic) → DEFLATE"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F80_in_distribution_content_channel_test.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "Train ON the real-trace distribution: is the dead content channel intrinsically uninformative, or just OOD-saturated? (in-distribution re-run of the F77/F78 channel decomposition)"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F89_real_readedit_coreference_predictive_necessity.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "Real Read(X)→Edit(X) path coreference READS OUT on real path tokens when engineered in-reach + predictively-necessary: §5 Branch A CONFIRM (the project's FIRST real-data non-local readout). BUT the F61 leg-(b) DECODE isolation does NOT reproduce — the LOOSE backbone's representation carries the high-entropy real-path coreference REGARDLESS of predictive-necessity (permutation-confirmed decode 0.97 vs floor 0.51), the F46→F59 readout-geometry pattern STRONG for real tokens (vs F61's single-letter loose 0.654). Predictive-necessity gates the LM's native USE (detection), NOT the representation"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F95_backoff_floor_coverage_restored_range_still_unidentified.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "TP-72: the BACKOFF n-gram floor RESTORES coverage but the order sweep is STILL not an identified range dial (Gate-1 HALT, no B2 branch) — the decline is now λ-over-trust of fit-corpus contexts off-distribution, not coverage collapse. Two results survive: the backoff floor at its peak order tightens F79's local lower bound from ≥52% to **≥59%** (the DEFLATE hardens), and the effective-order diagnostic MEASURES that real traces carry at most ~7.9 bytes of seen context (of 20 permitted) vs synthetic's 19.3. Arm A2 (fresh anomaly seeds {43–47}): both frozen rules fire and AGREE — **A2-NAME-NULL** (median d_name/d_frame = 0.113, name sign near-chance 4/5) AND **A2-BAND-CONFIRM** — closing F77's tool-name confound and discharging F78 OQ4 on never-observed seeds."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F99_converter_imposed_frame_scopes_f77_f78.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "The realism arm's \"frame\" is CONVERTER-IMPOSED: `convert_real_traces.py` renders real Claude Code logs into the synthetic corpus's own `[user]` / `[claude]` / `[tool_use:NAME]` / `[tool_result:NAME]` tag literals, so F77's \"the model predicts the literal frame at 0.009 nats on real data\" partly measures the project's renderer; what is genuinely real in the MARKER channel is block ORDER and tool NAMES — re-scopes F77/F78, strengthens F79/F92/F95"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/realism_transfer/F99_converter_imposed_frame_scopes_f77_f78.md",
+   "lines": [
+    7,
+    13
+   ],
+   "text": "**Verdict: FRAME-BY-CONSTRUCTION.** The bracket-tag bytes the realism arm calls the \"structural frame\" do not exist in `~/.claude/projects/*.jsonl`; the converter writes them, using the same literals the synthetic training corpus uses. A model trained on that frame predicting that frame on re-rendered real logs is expected by construction. The non-trivial content of the structural claim is **block ORDER** (which block type follows which — real) and **tool NAMES** (real, OOD). F78's marker-channel shuffle delta is a genuine real-trace measurement of order; F79/F95's finding that ≥59% of it is reproduced by a ≤12-byte n-gram is, if anything, easier to understand once part of the \"grammar\" being matched is the renderer's."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F97_counting_disc_digit_marginal_shortcut.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "The counting DISC leg's headline cells are reproduced by a DECLARED-DIGIT MARGINAL shortcut the arm's floors cannot see: a digit-only classifier scores 1.000 on F75's n=3 and n=max buckets and 0.80 overall on F57's protocol; the trained F57 discs fall to 0.52–0.59 under a digit-BALANCED corrupt draw, and the F75 discs INVERT at the unseen +1 gap"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/json_validator/F97_counting_disc_digit_marginal_shortcut.md",
+   "lines": [
+    8,
+    15
+   ],
+   "text": "**Verdict: SHORTCUT-REPRODUCES-HEADLINE.** Every published counting-disc cell reproduces exactly (the rig is faithful; the numbers were real). But a one-feature classifier that sees ONLY the declared `n` digit — no array, no constraint — scores **1.000 on exactly the buckets F75 headlines** (v8 n=8, v10 n=12, plus n=3 in both) and **0.802 overall on F57's protocol** against floors the finding reports at **0.500**. The trained discs behave like that classifier: perfect where the digit suffices, weak-to-erratic where counting would be required, **inverted** when the digit's label-conditional marginal is flipped. The claim that survives is narrow: at the trained 1-off gap the disc detects INTERIOR cells weakly (v10 n=8 0.68/0.75/0.88). \"Counting is not magnitude-bounded\", \"n=12 detected best\", and \"the disc beats every floor at 0.90–0.96\" do not survive."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/mechanism/F101_specialist_lm_head_untrained_uniform_floor.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "The A1 SPECIALIST checkpoints' LM head is UNTRAINED (classification-only loss on a tied input/output embedding): on clean v1 sessions it sits at the uniform floor ln 256 = 5.545 nats/byte (5.52–5.59 across four specialists) vs 0.207 for the plain LM — so F31's r=−0.31, F47's path \"bump\" and F48's \"tr_mm is invisible to the LM head\" all read a dead instrument; path_injection ≈ chance SURVIVES on real LM heads (F12/F14/F41/F51), F48's mechanism sentence does NOT (tr_mm IS detected by plain LMs: F12 0.839 / F14 0.921 / F50 0.778)"
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/mechanism/F101_specialist_lm_head_untrained_uniform_floor.md",
+   "lines": [
+    8,
+    12
+   ],
+   "text": "**Verdict: INSTRUMENT-DEAD.** Every \"LM-head\" number the A1 mechanism map (F47 + F48) and F31's criterion (a) rest on was read off a checkpoint whose LM head had never received a next-byte gradient. The deltas those findings report (≈ 0 ± seed noise) are what a uniform head MUST produce. What the findings concluded about the LM head is therefore unsupported in both directions — except where an independent plain-LM measurement exists, and there the record is: path_injection ≈ chance (holds), tool_result_mismatch detected (F48's null is false)."
+  },
+  {
+   "page": "findings.html",
+   "file": "findings/methodology/F116_pre_archive_audit_selection_on_reported_metric_and_exposure_collinearity.md",
+   "lines": [
+    1,
+    1
+   ],
+   "text": "Pre-archive audit (2026-11-15): two sentences the record carries are weaker than they read. (A) The classifier arm's published AUROCs are the BEST of 60–80 validation checks on the reported metric — every published per-seed value equals its log maximum (84/84 runs), the median checkpoint of the path_injection specialist reads **0.501** where 0.605 is published, and all nine F41 capacity cells have median checkpoints of 0.43–0.51, so \"capacity does not matter\" (F41) is a null on a task with no signal at any size, not a measurement of capacity on learnable structure. (B) F82's single-separation 235 B \"wall\" and F100's \"scaffold rescues it\" never separated the scaffold from EXPOSURE: F82's cells saw at most 16,200 complete 235 B bindings (and were READ at ≤ 10,800), the 119 B cell that bound saw 32,989, the scaffolded mix 97,209 — separation and exposure are collinear. \"Not architectural\" stands; \"a scaffold is needed\" is untested. TP-90 is the pre-registered decider."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    347,
+    349
+   ],
+   "text": "What was read as a detector: the n-gram surprisal floors (0.576 event, 0.597 byte; F104) and the trained d192 backbones' own surprisal readouts (0.54–0.57; F107), all within 0.54–0.60."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    103,
+    103
+   ],
+   "text": "| tool name alone | 0.670 | the label-marginal floor |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    107,
+    107
+   ],
+   "text": "| tiny LM trained in-distribution (d192 @ 256 events / bytes), hidden state → head | 0.73 nested / 0.75–0.76 fair | both rungs BELOW their frozen predictions (F107) |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    104,
+    104
+   ],
+   "text": "| parsed-event rules over the whole prefix (R0) | 0.79 (full set) / 0.76 (ladder rows) | short-range: the last 6 events ≈ the whole prefix |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    108,
+    108
+   ],
+   "text": "| frozen 0.6–1.5 B LMs, hidden state → converged head | 0.774–0.782 | between the rules and the char bag (F106) |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    105,
+    105
+   ],
+   "text": "| **char n-gram bag of the call's own line (char₁)** | **0.805** denial-free, 0.804 within-session | the strongest zero-parameter detector; F103's 0.730 was this signal diluted over a six-event bag |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    20,
+    20
+   ],
+   "text": "| step | h, nats (chance 1.386) | h with the tag cut | m: L2H1 on its slots | knock-out of L2H1 `[reported-only]` |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    20,
+    20
+   ],
+   "text": "| step | h, nats (chance 1.386) | h with the tag cut | m: L2H1 on its slots | knock-out of L2H1 `[reported-only]` |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    23,
+    23
+   ],
+   "text": "| 105,000 | 1.3875 | 1.3880 | 0.046 | 0.000 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    24,
+    24
+   ],
+   "text": "| 106,000 | 1.3907 | 1.3907 | 0.084 | 0.000 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    25,
+    25
+   ],
+   "text": "| 107,000 | 1.3897 | 1.3895 | 0.126 | 0.000 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    26,
+    26
+   ],
+   "text": "| 108,000 | 1.3844 | 1.3875 | 0.305 | 0.000 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    27,
+    27
+   ],
+   "text": "| 109,000 | 1.4074 | 1.3886 | 0.356 | +0.002 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    28,
+    28
+   ],
+   "text": "| 110,000 | 1.3883 | 1.3886 | **0.015** | 0.000 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    29,
+    29
+   ],
+   "text": "| 111,000 | 1.3873 | 1.3873 | 0.115 | 0.000 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    30,
+    30
+   ],
+   "text": "| 112,000 | 1.3872 | 1.3876 | 0.238 | 0.000 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    31,
+    31
+   ],
+   "text": "| 113,000 | 1.3883 | 1.3887 | 0.324 | 0.000 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    32,
+    32
+   ],
+   "text": "| 114,000 | 1.3824 | 1.3920 | 0.765 | +0.010 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    33,
+    33
+   ],
+   "text": "| 115,000 | **1.0416** | 1.3884 | 0.995 | +0.423 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    34,
+    34
+   ],
+   "text": "| 116,000 | 0.4078 | 1.3879 | 1.000 | +1.425 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    35,
+    35
+   ],
+   "text": "| 117,000 | **0.0499** | 1.3865 | 0.998 | +1.628 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    36,
+    36
+   ],
+   "text": "| 118,000 | 0.0157 | 1.3896 | 1.000 | +2.451 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    37,
+    37
+   ],
+   "text": "| 119,000 | 0.1762 | 1.3949 | 0.998 | +1.380 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    38,
+    38
+   ],
+   "text": "| 120,000 | 0.0113 | 1.3878 | 0.989 | +2.427 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    46,
+    46
+   ],
+   "text": "| step | h, nats | h with the tag cut | m: L0H4 on the tag | knock-out of L0H4 `[reported-only]` |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    53,
+    53
+   ],
+   "text": "| 127,000 | 1.3872 | 1.3886 | 0.127 | +0.001 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    54,
+    54
+   ],
+   "text": "| 128,000 | 1.3867 | 1.3876 | 0.112 | +0.001 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    55,
+    55
+   ],
+   "text": "| 129,000 | 1.3846 | 1.3869 | 0.214 | +0.002 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    56,
+    56
+   ],
+   "text": "| 130,000 | 1.3368 | 1.3911 | 0.481 | +0.059 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    57,
+    57
+   ],
+   "text": "| 131,000 | 1.3413 | 1.3880 | 0.405 | +0.037 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    58,
+    58
+   ],
+   "text": "| 132,000 | **0.8777** | 1.4332 | 0.514 | +0.639 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    59,
+    59
+   ],
+   "text": "| 133,000 | 0.1649 | 1.3886 | 0.691 | +2.274 |"
+  },
+  {
+   "page": "index.html",
+   "file": "findings/json_validator/F120_tp93_formation_windows_attention_leads_the_readout_in_both_circuits.md",
+   "lines": [
+    60,
+    60
+   ],
+   "text": "| 134,000 | **0.0318** | 1.3928 | 0.794 | +1.912 |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    112,
+    113
+   ],
+   "text": "Reading: on the one real label at scale, the signal is *which calls fail* (command, path, permission rule), not *which trajectories go wrong*; the trajectory adds ≈ 0.01 on top of the call line; no transformer read beats a bag of character n-grams over the same bytes."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    136,
+    137
+   ],
+   "text": "**Gate 1 PASS** — FLOOR **0.774** [0.740, 0.806] is the char n-gram bag of **the labeled step's own action text** (word 0.769); every floor that adds context reads lower"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    78,
+    81
+   ],
+   "text": "**Scaffolded corpora (F102, F108):** that head is a no-op even at 55 B. The binding travels a **two-hop relay**: Layer 0 stamps the tag into the fixed-position delimiter bytes right after it (rigid and loose alike); rigid-only Layer-2/3 readers read those slots from the query. One reader per seed carries both 55 B and 235 B (RELAY-ONLY 3/3 at both distances). The slots are delimiter-addressed and redundant: rewriting the readers' slots re-routes across a ~50-slot mailbox (MIXED); a key-letter rename costs ≤ 0.1 nats."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    603,
+    610
+   ],
+   "text": "**Fresh seeds (F123).** Two new seeds of each recipe were trained, each once, after the class rule, the anchor rule and a guess at the outcome were frozen and committed (`a495298`). The one-gap half held: both new models are DIRECT-ONLY at 55 B, so the one-gap 55 B recipe has given a direct first-layer head in 5 of 5 seeds. The mix half did not hold as a rule: the mix of five gaps has given the relay in 4 of 5 seeds, at 235 B and at 55 B alike. The fifth, seed 1340, is DIRECT-ONLY at 55 B (its first-layer head L0H4 costs +1.650 nats alone, its named readers +0.048) and reads BOTH at 235 B: L0H4, with 0.23 of its attention on the tag 235 bytes back, costs +0.240, the nine named readers +0.541, each PARTIAL, and the ten together +2.045 against a B of 1.355. What carries its long gaps was not traced. All five mix seeds learn the 235 B link within 6,000 steps, whichever route they build, so what F100 measured stands. Two new seeds give no rate."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    615,
+    620
+   ],
+   "text": "Frozen class ROUTE-FOLLOWS-GAPS: with the number of training documents and the step budget matched, the route still went with the gaps. Three things bound it. The step whose state is read is not matched: each run keeps its best-validation state, and that came later on the mix side of both pairs (steps 1,600 to 2,600 against 3,200 to 3,800, and 3,000 to 4,600 against 5,000 to 5,600). The arm trained longer on the recipe's own documents varies the steps very little: its state is the shipped one-gap model's in one seed and that model trained 600 or 1,000 steps further in the other two. And what comes with the mix (complete bindings per window at each gap, passes over the stream, stream length) is not separated from it."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    625,
+    629
+   ],
+   "text": "And a count of necessary heads is a statement about place. With each document moved later in the 256-byte window, the mix models of seeds 1338 and 1339 have 329 shifts, over six units from 55 B on, at which the documents are answered right and no head is necessary alone, while the reader keeps its largest attention on the same byte of the document. The seed 1337 model keeps its reader necessary at every shift from 55 B on. So section 3's \"One reader per seed carries both 55 B and 235 B\" holds for seed 1337 at every place read, and for the other two with the document at byte 0 of the window."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    438,
+    441
+   ],
+   "text": "F114's table gives slot overlap 0.00 / 0.67 / 0.50 by seed at 235 B, the median exactly on its pre-registered bar (its stricter prediction of 0.7 per seed was refuted), and a median of 0.42 at 55 B (reported only), classed RELAY-RELOCATES. What holds: the relay re-forms in every renamed model, through positions that overlap the original ones partly, and in one run not at all."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    430,
+    435
+   ],
+   "text": "Every head was then knocked out alone under a rule frozen first: layer-0 head L0H0 costs +1.08 nats by itself (B 1.33; every other head at most 0.03; TP-88's layer and all-head sets reproduced exactly; the loose model unmoved). Frozen class ONE-HEAD. L0H0 holds 0.15 of its attention on the tag at the query, the second most after L0H1's 0.28; that the link depends on a direct layer-0 head here, as at 55 B, is probable. The frozen decode probe still ranks the tag after L0H0's removal (0.99993; accuracy 0.748) and falls to 0.692 with the whole layer out, so other layer-0 heads carry tag information too; the LM readout cannot split the layer's cost, which runs past chance. The \"third mechanism class\" is withdrawn."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    289,
+    292
+   ],
+   "text": "The same recipe on a ten-times corpus of NEW documents **binds 235 B with no scaffold at 2 of 3 seeds** — 0.005 / 0.003 nats, top-1 1.000, destroyed by hiding the tag — but only between 100,000 and 150,000 steps (135k–202k complete bindings), after nine checkpoints at chance and with no memorisation (F118). So F100's scaffold is an accelerator (≥ 18× fewer steps, ≥ 43× fewer 235 B bindings, 3/3 seeds), not a requirement"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    315,
+    320
+   ],
+   "text": "They disagree: seed 1338 is RELAY-ONLY (no head above 0.002 on the tag; one layer-2 reader costs +1.88 nats alone against a baseline of 1.38; its slots share nothing with the scaffolded backbone's), seed 1339 is DIRECT-ONLY (one layer-0 head holds 0.88 of its attention on the tag 235 bytes back; knocking it out costs +3.69 nats, its six candidate readers +0.001). Frozen class SEED-SPLIT. What the record supports now: a mixed-separation corpus yields the relay in every model read; a single-separation corpus yields a direct head at 55 B in every valid cell; a single-separation corpus at 235 B yields either, decided by the run."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    240,
+    242
+   ],
+   "text": "`per_token_surprisal` scores any text longer than 256 bytes as independent, byte-0-aligned chunks, so at the SCORING readout a byte's usable context is uniform on [0, 255] — mean ≈ 128 bytes — while the k = 20 n-gram floor always has its full context; training windows are sampled at every offset, so this is a scorer property, not a model one."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    273,
+    275
+   ],
+   "text": "F112's \"repeat penalty\" is a LATER-DISPLACEMENT penalty (a pair moved later with no copy reads like the copy; the next pair moved earlier reads ≈ 0; the original's visibility is irrelevant) — the model reads a dependent successor preceding its cause, one pair back;"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    16,
+    17
+   ],
+   "text": "*can per-token surprisal from a tiny char-level transformer trained on Claude Code traces flag genuinely anomalous agent trajectories — or does the signal collapse into a \"rare bytes detector\" at this scale?*"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    32,
+    35
+   ],
+   "text": "So the \"rare bytes detector\" reading of the question is right at this scale and *also* too coarse: the model reads out genuinely non-local constraints when they are in reach and predictively load-bearing, it does so through identifiable circuits, and none of that reaches the altitude of a trajectory anomaly — because the dependencies that make a trajectory anomalous sit far beyond any window this instrument has (§6), and because, where a label does exist, the lexical content of the labeled step already carries it."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    22,
+    22
+   ],
+   "text": "| what was pointed at the instrument | result | findings |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    24,
+    24
+   ],
+   "text": "| injected byte / JSON structure violations (shuffle, path injection, JSON grammar, coreference, counting, depth, binding) | detected **iff** in reach and predictive — the boundary law; the detections that survive are read out by a targeted head, not by the whole-document surprisal mean | F2–F76, D-20 |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    25,
+    25
+   ],
+   "text": "| the same law's mechanism | one direct tag-reading head on single-separation corpora; a two-hop relay through fixed delimiter slots on scaffolded corpora — the route follows the training curriculum | F62/F67, F100, F102, F108 |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    26,
+    26
+   ],
+   "text": "| injected **trajectory-frame dependency** violations (result before its call, orphan result, tool-name mismatch, repeated call, role break) | every one detected, every one **at the same-locality floor**: a ≤ 20-byte backoff n-gram reproduces 102–333 % of the LM's site signal; the repeated call is blind in both directions | F109 |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    27,
+    27
+   ],
+   "text": "| real Claude Code traces, structure channel | the marker-channel \"transfer\" is ≥ 59 % reproducible by a ≤ 12-byte local model, and the frame it predicts is the converter's own | F77/F78 → F79, F92, F95, F99 |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    28,
+    28
+   ],
+   "text": "| real Claude Code traces, content channel, trained in-distribution | content desaturates and stays dead to structure | F80 |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    29,
+    29
+   ],
+   "text": "| the one real outcome label at scale — prospective `is_error` on 211,014 real tool calls | predictable at 0.805 AUROC from a char n-gram bag of **the call's own line**; no transformer read — surprisal (≤ 0.60), a trained 1.9 M-parameter LM at d192 @ 256 (0.72–0.76), or 0.6–1.5 B frozen LMs (0.77–0.78) — beats it; a joint head adds +0.014 | F103–F107 |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    30,
+    30
+   ],
+   "text": "| a trajectory-LEVEL anomaly label | none reached Gate 0a on the owner's data (interrupts 98 markers, Codex aborts 297 < 864); the one external candidate — CodeTraceBench's human `incorrect` / `unuseful` step labels on four foreign scaffolds — is **lexical at zero parameters**: the labeled step's own action text reads 0.774, every context floor reads lower | F103, F111 |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    105,
+    105
+   ],
+   "text": "| **char n-gram bag of the call's own line (char₁)** | **0.805** denial-free, 0.804 within-session | the strongest zero-parameter detector; F103's 0.730 was this signal diluted over a six-event bag |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    108,
+    108
+   ],
+   "text": "| frozen 0.6–1.5 B LMs, hidden state → converged head | 0.774–0.782 | between the rules and the char bag (F106) |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    29,
+    29
+   ],
+   "text": "| the one real outcome label at scale — prospective `is_error` on 211,014 real tool calls | predictable at 0.805 AUROC from a char n-gram bag of **the call's own line**; no transformer read — surprisal (≤ 0.60), a trained 1.9 M-parameter LM at d192 @ 256 (0.72–0.76), or 0.6–1.5 B frozen LMs (0.77–0.78) — beats it; a joint head adds +0.014 |"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    347,
+    349
+   ],
+   "text": "What was read as a detector: the n-gram surprisal floors (0.576 event, 0.597 byte; F104) and the trained d192 backbones' own surprisal readouts (0.54–0.57; F107), all within 0.54–0.60."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    57,
+    58
+   ],
+   "text": "**Leg (b), predictive necessity, is the causal lever**, isolated by a matched loose-vs-rigid retrain on corpora byte-identical except for I(tag; payload): decode 1.000 when predictive vs 0.654 when not, floor 0.490 (F61); gap-robust across separation × arity (F81)."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    89,
+    90
+   ],
+   "text": "**(a-55) DIRECT-ONLY 3/3** (the Layer-0 tag head is the only necessary member among 16–19 in every seed: +4.30 / +2.09 / +3.89 nats)"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    54,
+    55
+   ],
+   "text": "with a short-separation scaffold in the same corpus it is learned to 235 B, the full window, at 3/3 seeds from 6,000 steps (F100)."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    605,
+    606
+   ],
+   "text": "The mix half did not hold as a rule: the mix of five gaps has given the relay in 4 of 5 seeds, at 235 B and at 55 B alike."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    289,
+    291
+   ],
+   "text": "The same recipe on a ten-times corpus of NEW documents **binds 235 B with no scaffold at 2 of 3 seeds** — 0.005 / 0.003 nats, top-1 1.000, destroyed by hiding the tag — but only between 100,000 and 150,000 steps (135k–202k complete bindings), after nine checkpoints at chance and with no memorisation (F118)."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    315,
+    317
+   ],
+   "text": "They disagree: seed 1338 is RELAY-ONLY (no head above 0.002 on the tag; one layer-2 reader costs +1.88 nats alone against a baseline of 1.38; its slots share nothing with the scaffolded backbone's), seed 1339 is DIRECT-ONLY (one layer-0 head holds 0.88 of its attention on the tag 235 bytes back; knocking it out costs +3.69 nats, its six candidate readers +0.001). Frozen class SEED-SPLIT."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    431,
+    432
+   ],
+   "text": "layer-0 head L0H0 costs +1.08 nats by itself (B 1.33; every other head at most 0.03; TP-88's layer and all-head sets reproduced exactly; the loose model unmoved)."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    241,
+    242
+   ],
+   "text": "independent, byte-0-aligned chunks, so at the SCORING readout a byte's usable context is uniform on [0, 255] — mean ≈ 128 bytes — while the k = 20 n-gram floor always has its full context;"
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    248,
+    248
+   ],
+   "text": "reads a sign-consistent REPEAT PENALTY of +0.07 nats/byte in all three seeds against a negative drift control."
+  },
+  {
+   "page": "index.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    262,
+    263
+   ],
+   "text": "the REAL marker delta FALLS 5–7 % (3 seeds, both masks, 20/20) while the floor is unchanged, so the \"≥ 59 % local\" bound TIGHTENS to **≥ 63 %**; the loosening predicted two bullets above is refuted in direction — chunked scoring had inflated the real number."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    199,
+    202
+   ],
+   "text": "**A trajectory-LEVEL anomaly label on the owner's data** — none reached Gate 0a (interrupts 98 markers; Codex aborts 297 < 864). The user-interrupt label needs 3–4× the markers (months of logging). CodeTraceBench's step labels (§5, F111) were the external substitute, on foreign scaffolds, and read lexical; 147 trajectories stayed excluded by alignment or missing artifacts, with the complete OpenHands SWE-bench streams (`swe_raw/`, ≈ 1.7 GiB) outside the approved download — unlikely to move a 0.27 margin."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    203,
+    205
+   ],
+   "text": "**A semantic label the labeled step's own text does not carry** — the one place a learned model could still earn its keep (G-29 Branch D's prior). `is_error` (F104) and CodeTraceBench `incorrect` (F111) both turned out lexical; `unuseful` is the nearest candidate and is under any N_min."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    206,
+    206
+   ],
+   "text": "**Cross-population realism (G-2 / TP-70)** — no second population of Claude Code users' traces."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    207,
+    208
+   ],
+   "text": "**The rungs above d192 @ 256 (P6, ≈ 8 GPU-h), 78-F fine-tuning, the tiny backbone's complementarity** — gated on §5 producing a non-lexical label; both measured rungs came in below prediction, so the prior for the rungs above is lower than at F105."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    209,
+    210
+   ],
+   "text": "**A genuinely non-local NAME-coreference test on the trajectory frame** — needs tool-neutral argument tails or a padded scaffold (F109 §4); the instrument is ready, the construction is not."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    211,
+    212
+   ],
+   "text": "**G-30 (d), the training-time key rename; a scaffolded coreference corpus for the long-separation relay** — mechanism completeness (F108 open items 1 and 3)."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    213,
+    214
+   ],
+   "text": "**The forward chapter** (same-type stacking past K = 3, placement, the orchestrator — G-14 / G-20 / G-21 / G-23 / G-26) — parked after F106/F107 set its bar: any learned sensor must first clear max(rules, call-line TF-IDF) on grouped folds, within session; none did."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    215,
+    215
+   ],
+   "text": "**The D-20 red-team (G-27)** — conditional on the mechanism note being written."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    216,
+    217
+   ],
+   "text": "**The two un-re-read E2 nulls** — F31 in-reach path coreference (API-gated; its evidence base weakened by F101) and F45 beyond-window balance (expected to survive)."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    218,
+    219
+   ],
+   "text": "**Fine depth resolution (G-13), counting reach on a scaffold (G-24), the realism-arm range instrument (G-16 / G-22)** — parked; each refines a leg the law already scopes."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    296,
+    299
+   ],
+   "text": "capacity is UNTESTED, not excluded.** `train_specialist.py` keeps the best validation AUROC over 60–80 checks on one anomaly draw and the published per-seed number is that maximum in 84 of 84 runs (F116 Part A). At the median check path_injection reads 0.501 against the published 0.605, and all nine F41 capacity cells read 0.43–0.51: F41 is a null at every size on a task with no signal at this instrument, which says nothing about capacity on a constraint the model can learn."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    302,
+    303
+   ],
+   "text": "**Still a gap:** the counting leg has no valid test (F97), and every mechanism claim is a necessity result — no sufficiency or causal-scrubbing read exists."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    321,
+    322
+   ],
+   "text": "There is no rate — two bound models, one of each — and the readings are necessity results."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    335,
+    336
+   ],
+   "text": "One run per circuit; the pre-registered classes are INTERMEDIATE (relay; one read slips to 0.18 at step 119,000) and ABRUPT (direct head), both ATTENTION-LEADS."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    352,
+    355
+   ],
+   "text": "The transformers were frozen pretrained models read through linear heads, and tiny models trained from scratch as language models. Nothing was fine-tuned on the label (78-F, §8), and the frozen models' heads were still improving with more rows when the archive ran out (F106-addendum). On CodeTraceBench (§5, F111) only zero-parameter floors were run; no model was read there."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    461,
+    467
+   ],
+   "text": "Read with the exit-status reader of agent-log-parser 0.4.0 on the record's own archive (all 571,298 label rows reproduced with their labels): of the 393,478 shell calls in those rows, the status of every command the reader counts reaches the call's in 26.8 %, of some in 27.3 % and of none in 41.6 %. For the 35 programs (each with its subcommand) that ran at least 20 times each way in calls of one command, 185 failures by exit status were recorded in the 62,891 calls whose status was not seen, against 658 at the same programs' rates when seen. That last number is an estimate: it assumes that whether a run is piped, followed by another command or guarded by `|| exit` has nothing to do with whether it fails. So on shell calls a failed command can go unrecorded: T1's positives are calls recorded as failed."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    469,
+    473
+   ],
+   "text": "On the Bash calls in which the status of every command the reader counts reaches the call's, the call's own text still adds to the program alone. On 44,310 such calls among the rows the floor drew (390 sessions, 1,200 failed), the call's own text reads 0.796 (0.767 to 0.817) against 0.702 (0.671 to 0.736) for the program alone: +0.094 (+0.065 to +0.120). On all 253,131 drawn rows it reads 0.802 against 0.624 for the tool's name. This is lexical-floor 0.3.1 at its fixed penalty `1e-4` (character 3- and 4-grams of the call's first 512 bytes, five folds by session, 481 of the 913 sessions drawn whole with seed 0), not F104's protocol on the row set L, so it does not re-read F104's 0.805."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    544,
+    546
+   ],
+   "text": "Read per fold, the four frozen-model cells are below the character bag of the call's own line by 0.0235 to 0.0314, in every fold. On the 5,962 calls where the status of every counted command is seen they are below it by 0.0115 to 0.0465, in four or five of the five folds, and there no cell's five-fold interval excludes zero."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    225,
+    226
+   ],
+   "text": "Toy scale throughout: ≈ 1.9 M parameters, ≤ 256-byte windows (4,096 tokens at the ladder's untrained top), synthetic corpora of tens to thousands of short documents; the real-label arc is one owner's fourteen weeks of logs; CodeTraceBench is four foreign scaffolds."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    227,
+    227
+   ],
+   "text": "Below the F6 floor (n < 10) deltas and signs are reported, not AUROC; the realism and battery results are delta-based by contract."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    228,
+    228
+   ],
+   "text": "Most LM backbones are single-init per corner; probe heads and the real-label floors are multi-seed / multi-fold."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    229,
+    231
+   ],
+   "text": "Reproduction: 3 keystones (F53/F61/F75) retrain-and-attest from committed corpora (`results/keystones.json`, TP-57); real transcript corpora, archives and checkpoints stay owner-local and gitignored; every committed frozen file (`config/tp7x_frozen.json`, `config/tp83_frozen.json`, `config/tp84_frozen.json`) records its inputs' hashes and the freeze commit."
+  },
+  {
+   "page": "limits.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    232,
+    234
+   ],
+   "text": "The owner confirmed TP-79's re-derivations 1–10 on 2026-11-11, before its work began `[edited 2026-12-07]`; one small erratum candidate surfaced here: F103's T2 line prints \"M = 0.0614\", which does not follow from its own rule (N_min 864 reproduces at M = 0.05; the HALT verdict is unchanged). The erratum is appended to F103 as a dated note (2026-12-07)."
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/lexical-floor/quickstart.py",
+   "lines": [
+    1,
+    106
+   ],
+   "text": "\"\"\"Quick start for the lexical floor. Run it from anywhere: python quickstart.py (CPU only, numpy only, a few seconds) The lexical floor is what a character bag of each row's own text, with a logistic on top, scores on a labelled set, out of fold with whole groups held out. Measure it before training a model on the same label: a model that does not beat it has not shown that it reads anything the text does not already say. A model that does beat it has beaten this bag of n-grams on these rows, and no more. The rows here are made up, so the script needs no data of yours. For your own data, write one JSON object per line with a text, a 0/1 label and a group, and run: python -m lexical_floor rows.jsonl (or the installed command: lexical-floor rows.jsonl) A group is whatever must not be split between training and test: a session, a task, a trajectory, a user. `python -m lexical_floor -h` explains the input, the output and every flag. To test your own model against the floor: write the folds with --folds-out folds.jsonl --folds-only, score every row with a model trained without that row's fold, add the score to each row, and run with --compare FIELD. \"\"\" import random import sys from pathlib import Path sys.path.insert(0, str(Path(__file__).resolve().parent)) from lexical_floor import compare, compare_lines, lexical_floor, report_lines, top_ngram_lines # ---- 40 made-up agent sessions of 16 tool calls each, fixed seed. Every session works in a project folder of its # own and every call starts with `cd <folder> &&`. A call fails more often when it reads a missing path: a signal # in the call's own text, the same in every session. Ten of the projects are broken and fail far more often: a # signal only memory of the session can use (the folder name stands for the session's own failure rate), so a # split that ignores sessions scores it and a grouped split cannot. Some failures have a cause no text shows # (a flaky disk, say). PROJECTS = (\"atlas billing cobalt dynamo ember falcon garnet harbor iris juniper kestrel lantern meadow nimbus \" \"orchid pepper quartz raven saffron tundra umbra velvet walnut xenon yonder zephyr anvil bramble cinder \" \"driftwood eclipse fjord glacier hemlock indigo jasper koala lotus mosaic nectar\").split() rng = random.Random(11) broken = set(rng.sample(PROJECTS, 10)) texts, labels, groups, flaky_calls = [], [], [], [] for project in PROJECTS: rate = 0.7 if project in broken else 0.05 for _ in range(16): missing = rng.random() < 0.3 name = f\"{'missing' if missing else 'src'}/{rng.choice(['notes', 'main', 'util', 'data'])}.py\" flaky = rng.random() < 0.3 p = rate + (0.35 if missing else 0.0) + (0.4 if flaky else 0.0) labels.append(int(rng.random() < min(0.95, p))) texts.append(f\"cd {project} && cat {name}\") groups.append(project) flaky_calls.append(flaky) # Two made-up model columns, fixed rules with no training. The first sees the flaky disk and the missing path, so # it leads the floor fairly, inside sessions as much as across them. The second LEAKS: its score is the share of # failed calls in the row's own session, counting the very row it scores. It leads on the fold mean and not # inside sessions, and the note flags it. fair = [1.5 * f + 1.0 * (\"missing/\" in t) + rng.gauss(0, 0.3) for t, f in zip(texts, flaky_calls)] share = {g: sum(y for y, h in zip(labels, groups) if h == g) / groups.count(g) for g in PROJECTS} leak = [share[g] + rng.gauss(0, 1e-3) for g in groups] # the defaults (the benchmark run below fixes --l2 1e-4); top_ngrams=3 also lists what carries the score result = lexical_floor(texts, labels, groups, top_ngrams=3) grouped, ignored = result[\"fold_mean_auroc\"], result[\"permuted_control_auroc\"] print(\"Made-up rows: 40 agent sessions of 16 tool calls, each session in a project folder of its own.\") print(f\" the floor, every session held out whole: AUROC {grouped:.3f}\") print(f\" the same fit with the sessions ignored: AUROC {ignored:.3f}\") print(f\" gap {ignored - grouped:+.3f}: memory of each project's own failure rate, which a new project cannot use\") print() for line in report_lines(result): print(line) print() print(\"Two made-up model columns, both fixed rules with no training. The first sees a cause of failure\") print(\"that no text shows (a flaky disk):\") for line in compare_lines(compare(fair, labels, groups, result)): print(line) print() print(\"The second is made up to leak: its score is the share of failed calls in the row's own session,\") print(\"that row's own outcome included:\") for line in compare_lines(compare(leak, labels, groups, result, name=\"leaky_model\")): print(line) print() # what carries the grouped score (--top-ngrams also lists what moves scores under the control) for line in top_ngram_lines(result[\"top_ngrams\"], splits=(\"grouped\",)): print(line) print() print(\"The same command on CodeTraceBench's public step labels (a 0.15 GB download,\") print(\"about 0.4 GB on disk once rendered):\") print(\" python -m lexical_floor.ctb_download\") print(\" python -m lexical_floor.ctb_adapter --render-all\") print(\" python -m lexical_floor.ctb_rows\") print(\" python -m lexical_floor data/codetracebench/lexical_rows.jsonl --l2 1e-4\") print(\"prints, in its line on the pooled AUROC, 0.7744 (95% interval 0.740 to 0.806) with the default\") print(\"numpy fit: the research record's metric at the record's fixed penalty. Its unrounded value,\") print(\"0.774352, sits so close to the rounding point that another machine may print 0.7743. The\") print(\"record's 0.7743 came from torch's fit of the same model: add --backend torch to print it (that\") print(\"needs torch). Without --l2 the penalty of each fold is chosen on inner folds, which takes\") print(\"many times longer on rows this many, and the report has no pooled line. The data goes to\") print(\"data/codetracebench under the folder you run the commands in (the three data steps take\") print(\"--data-dir). Stop if a step ends with an error: python -m lexical_floor.ctb_rows writes\") print(\"nothing when the data differs from the record's.\")"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/lexical-floor/README.md",
+   "lines": [
+    24,
+    24
+   ],
+   "text": "the floor, every session held out whole: AUROC 0.592"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/lexical-floor/README.md",
+   "lines": [
+    25,
+    25
+   ],
+   "text": "the same fit with the sessions ignored: AUROC 0.782"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/lexical-floor/README.md",
+   "lines": [
+    26,
+    26
+   ],
+   "text": "gap +0.191: memory of each project's own failure rate, which a new project cannot use"
+  },
+  {
+   "page": "modules.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    105,
+    105
+   ],
+   "text": "| **char n-gram bag of the call's own line (char₁)** | **0.805** denial-free, 0.804 within-session | the strongest zero-parameter detector; F103's 0.730 was this signal diluted over a six-event bag |"
+  },
+  {
+   "page": "modules.html",
+   "file": "docs/CLOSING_SYNTHESIS_2026-11.md",
+   "lines": [
+    108,
+    108
+   ],
+   "text": "| frozen 0.6–1.5 B LMs, hidden state → converged head | 0.774–0.782 | between the rules and the char bag (F106) |"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/agent-log-parser/quickstart.py",
+   "lines": [
+    1,
+    171
+   ],
+   "text": "\"\"\"Quick start for the agent log parser. Run it from anywhere: python quickstart.py (a few seconds, standard library only) It writes 400 made-up Claude Code session logs into a temporary folder laid out like ~/.claude and runs the one-step command on them: pin the files by digest, parse each session, write one labelled row per tool call with the text cut at the call, check the rows with the planted control, and summarise what failed. It prints that summary, one row as a model may see it, and the check in one line. The logs are made up, so the numbers it prints mean nothing about real use. For your own logs, one command does all of it and writes nothing; with --out it keeps the rows in a folder you name (your logs are only read; --floor needs the lexical-floor tool): agent-logs agent-logs --out my_labels --floor \"\"\" import json import random import sys import tempfile from pathlib import Path sys.path.insert(0, str(Path(__file__).resolve().parent)) from agent_logs import label_my_logs from agent_logs.summary import summarize_out, summary_lines N_SESSIONS = 400 FAIL_RATE = 0.03 # the share of calls that fail, on average over sessions def record(kind, content, session_id, n, **extra): rec = {\"type\": kind, \"uuid\": f\"u{n}\", \"parentUuid\": None, \"timestamp\": \"2026-01-01T00:00:00Z\", \"sessionId\": session_id, \"isSidechain\": False, \"message\": {\"role\": kind, \"content\": content}} if kind == \"assistant\": rec[\"message\"][\"id\"] = f\"msg{n}\" rec.update(extra) return rec def ordinary_call(rng, k): \"\"\"A call that works: (tool name, input, result text).\"\"\" f = f\"src/file_{rng.randint(1, 30)}.py\" roll = rng.random() if roll < 0.40: command, text = rng.choice([(\"git status\", \"On branch main\\nnothing to commit, working tree clean\"), (\"git diff --stat\", \" 2 files changed, 14 insertions(+), 3 deletions(-)\"), (\"ls src\", \"file_1.py\\nfile_2.py\\nfile_3.py\"), (\"python -m pytest -q\", \"........ 8 passed in 0.41s\"), (\"grep -rn TODO src\", f\"{f}:12: # TODO tidy\"), (f\"cat {f}\", \"def main(): ...\"), (f\"cat {f}\", \"def main(): ...\"), # three whose exit status is not their command's: recorded as working whatever # the command did (here the piped test run did fail) (\"python -m pytest -q 2>&1 | tail -3\", \"FAILED tests/test_a.py::test_x\\n1 failed, 7 passed\"), (\"git log --oneline | head -5\", \"a1b2c3d tidy\"), (\"make build; echo done\", \"done\")]) return \"Bash\", {\"command\": command}, text if roll < 0.65: return \"Read\", {\"file_path\": f}, \"def main(): ...\" if roll < 0.75: return \"Edit\", {\"file_path\": f, \"old_string\": \"x = 1\", \"new_string\": \"x = 2\"}, f\"The file {f} has been updated.\" if roll < 0.85: return \"Grep\", {\"pattern\": \"TODO\", \"path\": \"src\"}, f\"{f}:12: # TODO tidy\" if roll < 0.90: return \"Glob\", {\"pattern\": \"**/*.py\"}, \"src/file_1.py\\nsrc/file_2.py\" return \"mcp__docs__search\", {\"query\": \"tidy\"}, \"3 pages found\" def failed_call(rng, k): \"\"\"A call that fails, of one of five kinds: (tool name, input, result text, extra fields of the result record). A shell command on a missing file exits non-zero, so does a test run, a search can match nothing, a Read can be refused by the client, and now and then a permission rule denies a call (flagged as an error, with no exit code). Most of these calls look like ones that work: the file was there in other sessions, the same search matched elsewhere.\"\"\" f = f\"src/file_{rng.randint(1, 40)}.py\" roll = rng.random() if roll < 0.40: return \"Bash\", {\"command\": f\"cat {f}\"}, f\"Exit code 1\\ncat: {f}: No such file or directory\", {} if roll < 0.50: # a bare test run that fails is recorded; the piped one above never is return (\"Bash\", {\"command\": \"python -m pytest -q\"}, \"Exit code 1\\nFAILED tests/test_a.py::test_x\\n1 failed, 7 passed\", {}) if roll < 0.70: return \"Bash\", {\"command\": rng.choice([\"grep -rn TODO src\", \"grep -rn FIXME src\"])}, \"Exit code 1\", {} if roll < 0.88: return \"Read\", {\"file_path\": f}, \"<tool_use_error>File does not exist.</tool_use_error>\", {} return (\"Bash\", {\"command\": \"rm -r build\"}, \"Permission to use Bash has been denied.\", {\"toolDenialKind\": \"permission-rule\"}) def synthetic_session(rng, session_id, sidechain=False): \"\"\"A user turn, then 3 to 30 tool calls, some after a line of text. Failures are more common in some sessions than in others (each session draws its own rate, FAIL_RATE on average). Two calls issued in one message (parallel calls) are logged one after the other, each followed by its result.\"\"\" recs = [record(\"user\", \"please tidy the project\", session_id, 0, isSidechain=sidechain)] rate = min(1.0, FAIL_RATE * rng.expovariate(1.0)) n = 1 for k in range(1, rng.randint(4, 31)): if rng.random() < 0.3: recs.append(record(\"assistant\", [{\"type\": \"text\", \"text\": \"Let me look at that.\"}], session_id, n, isSidechain=sidechain)) n += 1 if rng.random() < rate: name, inp, text, extra = failed_call(rng, k) err = True else: (name, inp, text), err, extra = ordinary_call(rng, k), False, {} result = {\"type\": \"tool_result\", \"tool_use_id\": f\"t{k}\", \"content\": text, \"is_error\": err} call = record(\"assistant\", [{\"type\": \"tool_use\", \"id\": f\"t{k}\", \"name\": name, \"input\": inp}], session_id, n, isSidechain=sidechain) if recs[-1][\"type\"] == \"user\" and k > 1 and rng.random() < 0.2: # issued in the same message as the call before it call[\"message\"][\"id\"] = recs[-2][\"message\"][\"id\"] recs.append(call) recs.append(record(\"user\", [result], session_id, n + 1, isSidechain=sidechain, **extra)) n += 2 return recs print(f\"These logs are made up by this script ({N_SESSIONS} sessions): every number below means nothing about real \" f\"use.\") print() with tempfile.TemporaryDirectory() as tmp: home, rng = Path(tmp), random.Random(0) project = home / \".claude\" / \"projects\" / \"demo-project\" project.mkdir(parents=True) for k in range(N_SESSIONS): session_id = f\"00000000-0000-0000-0000-{k:012d}\" lines = [json.dumps(r) for r in synthetic_session(rng, session_id)] (project / f\"{session_id}.jsonl\").write_text(\"\\n\".join(lines) + \"\\n\", encoding=\"utf-8\", newline=\"\\n\") if k % 4 == 0: # a sub-agent this session started sub = project / session_id / \"subagents\" / \"agent-a1.jsonl\" sub.parent.mkdir(parents=True) sub_lines = [json.dumps(r) for r in synthetic_session(rng, session_id, sidechain=True)] sub.write_text(\"\\n\".join(sub_lines) + \"\\n\", encoding=\"utf-8\", newline=\"\\n\") # pin, parse, label, check and summarise: what `agent-logs --claude-root ... --out ...` does out = home / \"my_labels\" cards = label_my_logs(out, claude_root=home / \".claude\", progress=0, tail_bytes=1024, call_bytes=4096, log=lambda *_: None) # 1. what failed: the block agent-logs prints at the end, also in my_labels/summary.txt (counts only) for line in summary_lines(summarize_out(out)): print(line) # 2. one row: the text a model may see ends with the call; what it returned is not in it rows = [json.loads(line) for line in (out / \"tool_call_errors.jsonl\").read_text(encoding=\"utf-8\").splitlines()] row = next((r for r in rows if r[\"label\"] and r[\"prefix_len_events\"] >= 6), rows[0]) print() print(\"One row of my_labels/tool_call_errors.jsonl: prefix_tail, the text a model may see, ends with the call:\") for line in row[\"prefix_tail\"].splitlines()[-5:]: print(\" \" + line) print(f\" label {json.dumps(row['label'])} (the call returned an error); call_text is the call's own line; the fields\") print(\" under label_side read the result or the whole session, so they are never inputs\") # 3. the planted control: markers copied from each call's own result must be found again out of fold ck, ctl = cards[\"errors\"][\"checks\"], cards[\"errors\"][\"planted_control\"] print() if ck[\"planted_control_pass\"]: print(\"alignment check passed: a small model fitted on markers copied from each call's own result found\") print(f\"them again out of fold (AUROC {ctl['auroc']:.3f}; the ceiling of the two failure markers is \" f\"{ctl['binary_marker_auroc_ceiling']:.3f}),\") print(\"so rows, labels and folds line up\") else: print(f\"alignment check {ck['planted_control_verdict']}: {ck['planted_control_desc']}\") print() print(\"For your own logs (only read, nothing written; the summary it prints is safe to share):\") print(\" agent-logs\") print(\"To keep the rows, and to test how predictable the failures were (--floor needs the lexical-floor tool):\") print(\" agent-logs --out my_labels --floor\")"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/agent-log-parser/measured/author_logs.txt",
+   "lines": [
+    41,
+    41
+   ],
+   "text": "shell calls 29,982"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/agent-log-parser/measured/author_logs.txt",
+   "lines": [
+    42,
+    42
+   ],
+   "text": "every counted command's status reaches the call's 6,976 23.3 % failed 172 2.47 %"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/agent-log-parser/measured/author_logs.txt",
+   "lines": [
+    43,
+    43
+   ],
+   "text": "some counted commands' do, some do not 9,358 31.2 % failed 380 4.06 %"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/agent-log-parser/measured/author_logs.txt",
+   "lines": [
+    44,
+    44
+   ],
+   "text": "no counted command's does 12,609 42.1 % failed 88 0.70 %"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/agent-log-parser/measured/author_logs.txt",
+   "lines": [
+    64,
+    64
+   ],
+   "text": "status seen 6,078 calls 129 failed by exit status 2.12 %"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/agent-log-parser/measured/author_logs.txt",
+   "lines": [
+    65,
+    65
+   ],
+   "text": "status not seen 3,515 calls 10 recorded as failed by exit status; at each program's seen rate, 43 would be"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/agent-log-parser/measured/author_logs.txt",
+   "lines": [
+    85,
+    85
+   ],
+   "text": "the text, on these calls AUROC 0.761 95 % interval 0.633 to 0.889 (over the folds)"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/agent-log-parser/measured/author_logs.txt",
+   "lines": [
+    86,
+    86
+   ],
+   "text": "which program it ran, alone AUROC 0.592 95 % interval 0.479 to 0.705 (each program's failure rate in the training folds)"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/quickstart.py",
+   "lines": [
+    1,
+    660
+   ],
+   "text": "\"\"\"Quick start for the binding backbone: which attention head carries a fact across 235 bytes, and what it carries. Run it from anywhere: python quickstart.py (it finds the package beside it) CPU is enough. It needs Python 3.11 or later and torch 2.0 or later. On the desktop CPU it was built on, shared with other work, three runs took 55 to 59 seconds. The task: every document in the corpus opens with a tag, one of the letters A to D at byte 8, and ends with an answer, the same letter in lower case. Between them is random filler, so the byte before the answer sits 23, 55, 119, 167 or 235 bytes after the tag (the document's separation). The model in `binding_backbone/backbone/` (`mix/1337` in `binding_backbone/models.json`) was trained on those documents and predicts the answer almost perfectly. On the documents its training run held out, this script 0. checks the task on every document of the corpus and measures the model's size and baseline, 1. knocks out each of its 24 attention heads alone, at every separation, and finds the one that matters, 2. shows the route the tag takes to that head, with every head knocked out alone at the byte the route passes, 3. swaps what a head writes for what it writes in a document with another tag, for all twelve ordered pairs of tags, to see whether the tag's value travels that route, 4. changes only what the head the answer depends on reads at that byte, to see which writes there it reads, 5. renames that byte, to see where that head's attention goes then and when the byte's own content wins, 6. moves every document later in the model's window, to see whether the route follows the document, 7. knocks out every head of a second model, trained on one separation only, to see which head it needs, and 8. checks every number it can against \"the record\": the research project these models come from, whose own measurements on them are copied under `binding_backbone/record/` (`README.md` there explains them). Surprisal at the answer is in nats: near 0 when the model knows the answer, ln 4 = 1.386 when it is guessing among the four letters, more than that when it is confidently wrong. The tools are in `binding_backbone/heads.py`. What this is not: parts 0 to 6 are one model, trained once with one seed, on one synthetic task. Five more models are inside the package: the same recipe with two other seeds, and three trained with one separation only. In each the answer depends on other heads, so L3H5 below is this model's head, not the recipe's. Part 7 reads one of the five; `python -m binding_backbone.contrast` reads all six. \"\"\" import math import statistics import sys import textwrap from collections import Counter from pathlib import Path sys.path.insert(0, str(Path(__file__).resolve().parent)) # the package folder beside this file import torch from binding_backbone import (KnockOuts, corpus_matches_training_run, load, mean_attention, model_row, models, read_corpus, read_record, top_keys) from binding_backbone.contrast import read_gap, record_rows GUESSING = math.log(4) FAR, NEAR = 235, 55 # the separations the record's result files cover OTHER = \"one-gap-55/1337\" # the second model, read in part 7: trained on the 55 byte separation only def agrees(here, recorded): \"\"\"Within 1e-5 of the record's number, relative (or 1e-5 nats for a number below 1).\"\"\" return abs(here - recorded) <= 1e-5 * max(1.0, abs(recorded)) def name(head): return f\"L{head[0]}H{head[1]}\" def heads_of(groups): # a record set {\"layer\": [heads]} as [(layer, head)] return [(int(layer), head) for layer, heads in groups.items() for head in heads] def up(value): # rounded up to four decimals, never down return f\"{math.ceil(value * 1e4) / 1e4:.4f}\" def twelve_pairs(s, run): \"\"\"{(a document's tag, its donor's tag): [(answered with the donor's letter, the answer given), ...]} over the twelve ordered pairs of tags, which three donor rules give between them: the next letter, the previous one and two letters on. `run(donors)` returns the log-probabilities at the answer when each document gets its donor's value.\"\"\" d, pairs = documents[s], {} letters = list(d.by_tag()) for rule in (\"next\", \"previous\", {t: letters[(i + 2) % len(letters)] for i, t in enumerate(letters)}): donors = d.donors(rule) said = run(donors).argmax(dim=-1) hit = said == d.answers[donors] for i, own in enumerate(d.tags): pairs.setdefault((own, d.tags[int(donors[i])]), []).append((bool(hit[i]), chr(int(said[i])))) return pairs def spread_of(pairs): \"\"\"The share of documents that answer with the donor's letter: in the pair of tags where it is lowest, in the median pair, in the highest, and over the documents of all pairs pooled.\"\"\" share = sorted(sum(hit for hit, _ in v) / len(v) for v in pairs.values()) pooled = sum(hit for v in pairs.values() for hit, _ in v) / sum(len(v) for v in pairs.values()) return share[0], statistics.median(share), share[-1], pooled def moved(pairs): \"\"\"The pairs of tags in which at least one document answers with the donor's letter: documents that do / all.\"\"\" some = [f\"{own} given {given}'s {n}/{len(v)}\" for (own, given), v in sorted(pairs.items()) if (n := sum(hit for hit, _ in v))] return \"none\" if not some else \", \".join(some) if len(some) <= 4 else f\"{len(some)} of the twelve pairs\" # ---- the model, the documents it never trained on, the record's result files model, tokenizer, documents = load() probes = {sep: KnockOuts(model, d.ids, d.query) for sep, d in documents.items()} record = {sep: read_record(sep) for sep in (FAR, NEAR)} layers, heads = len(model.blocks), model.blocks[0].attn.n_heads TAG = documents[FAR].tag_pos # ---- 0. the task, checked on every document of the corpus; the model's size; the baseline corpus = read_corpus() seps = sorted(documents) def follows_task(doc): raw = doc[\"tokens\"].encode(\"utf-8\") tag, answer = raw[TAG:TAG + 1], raw[doc[\"ref_pos\"] + 1:doc[\"ref_pos\"] + 2] return (tag in (b\"A\", b\"B\", b\"C\", b\"D\") and answer == tag.lower() and doc[\"ref_pos\"] + 1 == len(raw) - 3 and doc[\"ref_pos\"] - TAG in seps) task_holds = all(follows_task(doc) for doc in corpus) same_corpus = corpus_matches_training_run() weights = sum(p.numel() for p in model.parameters()) - sum(p.numel() for p in model.classifier_head.parameters()) text = documents[FAR].texts[0] unused = sum(p.numel() for p in model.classifier_head.parameters()) print(\"0. The task: every document opens with a tag, a letter A to D at byte 8, and ends with the answer, the same\") print(f\" letter in lower case. The byte before the answer is {', '.join(map(str, seps[:-1]))} or {seps[-1]} bytes \" f\"after the tag.\") print(f\" Checked on all {len(corpus)} documents of the corpus: {task_holds}\") print(f\" {text[:43]} ... {text[text.rindex(',') + 1:]}\") print(f\" The model: {layers} layers of {heads} attention heads, {weights:,} weights (the input and output embedding \" f\"is one shared\") print(f\" matrix, counted once; a {unused}-weight classification layer the language model never uses is left out). \" f\"It reads\") print(\" up to the byte before the answer and predicts the next byte.\") print(\" Held-out documents, never trained on: \" + \", \".join(f\"{len(documents[s])} at {s}\" + (\" bytes\" if s == seps[0] else \"\") for s in seps) + \".\") print(f\" The corpus is the one the model's training run names: {same_corpus}\") print(\" Surprisal at the answer with nothing knocked out (the baseline), nats: \" + \", \".join(f\"{probes[s].surprisal():.4f}\" for s in seps) + \",\") print(f\" so the model knows the answer. Guessing among the four letters would read {GUESSING:.4f} (ln 4).\") print() # ---- 1. every head knocked out alone, at the byte before the answer, at every separation sweep = {s: probes[s].sweep() for s in seps} print(\"1. Each head knocked out alone at the byte before the answer: surprisal at the answer, nats\") print(\" Knocked out means: what the head writes at that byte is replaced by its average over the documents of that\") print(\" separation, and the rest of the model runs as usual. This is mean ablation; `replace=\\\"zero\\\"` in heads.py\") print(\" writes zeros instead, a zero ablation.\") for s in seps: print(f\" {s} bytes (baseline {probes[s].surprisal():.4f})\".ljust(32) + \"\".join(f\"{f'H{h}':>8s}\" for h in range(heads))) for layer in range(layers): print(f\" L{layer}\".ljust(32) + \"\".join(f\"{sweep[s][layer, h]:8.4f}\" for h in range(heads))) tops = {s: max(sweep[s], key=sweep[s].get) for s in seps} carrier = tops[FAR] rise = {s: max(abs(v - probes[s].surprisal()) for k, v in sweep[s].items() if k != carrier) for s in seps} alone = len(set(tops.values())) == 1 and all(rise[s] < 0.1 * (sweep[s][carrier] - probes[s].surprisal()) for s in seps) low, high = min(sweep[s][carrier] for s in seps), max(sweep[s][carrier] for s in seps) print(f\" {'One head matters at every separation' if alone else 'The largest'}: {name(carrier)}, {low:.4f} to \" f\"{high:.4f} nats; every other head stays\") print(f\" within {up(max(rise.values()))} of the baseline.\") picks, right = {}, {} for s in seps: logp = probes[s].log_probs(carrier) said = logp.argmax(dim=-1) right[s] = float((said == documents[s].answers).double().mean()) picks[s] = \" \".join(Counter(chr(int(said[i])) for i in idx).most_common(1)[0][0] for idx in documents[s].by_tag().values()) mixed = [s for s in seps if len(set(picks[s].split())) > 1] print(f\" With {name(carrier)} knocked out, the answer the model gives most often for documents tagged A, B, C and D \" f\"is\") print(\" \" + \", \".join(f\"{picks[s]} at {s}\" + (\" bytes\" if s == seps[0] else \"\") for s in seps) + \",\") print(\" right on \" + \", \".join(f\"{right[s]:.3f}\" for s in seps) + \" of them. So the answer stops following the tag\" + (f\" (at {', '.join(map(str, mixed))} bytes,\" if mixed else \",\")) print((\" not entirely), \" if mixed else \" \") + \"and a confident wrong letter is what puts the surprisal above ln 4.\") readers = [(r[\"layer\"], r[\"head\"]) for r in record[FAR][\"named\"][\"readers\"]] print(f\" The record named {' and '.join(name(r) for r in readers)} as readers at {FAR} bytes, from attention alone; \" f\"knocked out, {'only ' + name(carrier) if carrier in readers else name(carrier) + ', not named,'} matters.\") print() # ---- 2. the route: where the carrying head looks, and who puts the tag there q = {s: documents[s].query for s in seps} A = {s: mean_attention(model, probes[s].x) for s in (FAR, NEAR)} # (layers, heads, from, to) L, H = carrier looks = {s: top_keys(A[s], L, H, q[s], k=2) for s in (FAR, NEAR)} # where the carrier looks slot = looks[FAR][0][0] # the byte it looks at most mass = A[FAR][:L, :, slot, TAG] # from that byte, every lower head's attention to the tag copier = divmod(int(mass.flatten().argmax()), heads) # the lower head that looks at the tag most from there elsewhere = max((p for p in range(TAG + 1, q[FAR]) if p != slot), # the copier's next favourite byte for the tag key=lambda p: float(A[FAR][copier][p, TAG])) marks = {TAG: \"tag\", slot: str(slot), looks[FAR][1][0]: str(looks[FAR][1][0])} print(f\"2. The route, from attention averaged over the documents (bytes 0 to 43 of the document above)\") print((\" \" + \"\".join(f\"{p:<10d}\" for p in range(0, 44, 10))).rstrip()) print(\" \" + text[:44]) print(\" \" + \"\".join(\"^\" if p in marks else \" \" for p in range(44)).rstrip()) label_line = [\" \"] * 50 for p, word in marks.items(): label_line[p:p + len(word)] = word print(\" \" + \"\".join(label_line).rstrip()) for s in (FAR, NEAR): seen = \", \".join(f\"byte {p} {documents[s].texts[0][p]!r} {m:.3f}\" for p, m in looks[s]) print(f\" {name(carrier)} at the byte before the answer, {s} bytes: {seen}\") print(f\" {name(carrier)}'s attention on the tag itself (byte {TAG}), from the byte before the answer, \" f\"at {FAR} bytes: {float(A[FAR][L, H, q[FAR], TAG]):.6f} on average.\") print(f\" The same at {NEAR} bytes: {float(A[NEAR][L, H, q[NEAR], TAG]):.6f}.\") print(f\" At byte {slot}, the head in a layer below {name(carrier)} that looks most at the tag: {name(copier)}, \" f\"{float(mass[copier]):.3f} of its attention\") at_slot = probes[FAR].sweep(at=slot) # every head knocked out alone at the byte the route passes print(f\" Each head knocked out alone at byte {slot} instead of at the byte before the answer: surprisal at the \" f\"answer, nats\") print(\" \" * 32 + \"\".join(f\"{f'H{h}':>8s}\" for h in range(heads))) print(f\" {FAR} bytes, knocked out at byte {slot} (baseline {probes[FAR].surprisal():.4f})\") for layer in range(layers): print(f\" L{layer}\".ljust(32) + \"\".join(f\"{at_slot[layer, h]:8.4f}\" for h in range(heads))) slot_top = max(at_slot, key=at_slot.get) slot_rise = max(abs(v - probes[FAR].surprisal()) for k, v in at_slot.items() if k != slot_top) slot_alone = slot_rise < 0.1 * (at_slot[slot_top] - probes[FAR].surprisal()) print(f\" Knocked out at byte {slot}, {'only ' if slot_alone else ''}{name(slot_top)} \" f\"{'matters' if slot_alone else 'matters most'}\" + (\", the head that looks most at the tag from there\" if slot_top == copier else \"\") + \"; every other head\") print(f\" stays within {up(slot_rise)} of the baseline.\") hop = {FAR: (at_slot[copier], probes[FAR].surprisal(copier, at=elsewhere)), NEAR: (probes[NEAR].surprisal(copier, at=slot), probes[NEAR].surprisal(copier, at=elsewhere))} worse = [f\"{s} bytes\" for s in (FAR, NEAR) if hop[s][0] > GUESSING] print(f\" {name(copier)} knocked out at byte {slot}: {hop[FAR][0]:.4f} at {FAR} bytes, {hop[NEAR][0]:.4f} at {NEAR}\" + (f\" (worse than guessing at {' and '.join(worse)}).\" if worse else \".\")) print(f\" {name(copier)} knocked out at byte {elsewhere}, where it also looks at the tag \" f\"({float(A[FAR][copier][elsewhere, TAG]):.3f}): {hop[FAR][1]:.4f} and {hop[NEAR][1]:.4f}.\") print(f\" So at {FAR} bytes the tag takes two attention hops: {name(copier)} copies it into byte {slot}, the \" f\"{text[slot]} of {text[slot - 1:slot + 3]}, and {name(carrier)}\") print(f\" attends to byte {slot} from the byte before the answer. Part 3 tests how much of the tag byte {slot} \" f\"carries at each\") print(f\" distance, and part 4 what {name(carrier)} reads there.\") print(f\" The record's files hold no knock-outs at byte {slot} or {elsewhere}, so these rows are not checked against \" f\"anything.\") print() # ---- 3. the swap: give each document what a head writes in a document with another tag same_prefix = all(len({doc[\"tokens\"][:slot + 1] for doc in corpus if doc[\"tag\"] == tag}) == 1 for tag in \"ABCD\") def tag_spread(at): \"\"\"{head: how far apart the four tags' average outputs of that head lie at byte `at`}, at 235 bytes.\"\"\" outs, groups = probes[FAR].outputs(at), list(documents[FAR].by_tag().values()) spread = {} for layer, out in outs.items(): for head in range(heads): means = torch.stack([out[idx, head].mean(dim=0) for idx in groups]) spread[layer, head] = float(torch.cdist(means, means).max()) return spread # A control is the head, other than the one under test, whose output at the same byte differs most from tag to tag, # among the heads whose output there can still reach the answer (below the reader's layer, at byte 12). spread = {slot: tag_spread(slot), q[FAR]: tag_spread(q[FAR])} controls = (max((h for h in spread[slot] if h != copier and h[0] < L), key=spread[slot].get), max((h for h in spread[q[FAR]] if h != carrier), key=spread[q[FAR]].get)) rows = [(\"first hop\", copier, slot), (\"reader\", carrier, None), (\"control\", controls[0], slot), (\"control\", controls[1], None)] print(\"3. The swap. A knock-out shows the answer needs a head; it cannot show what the head carries. Here each \" \"document\") print(\" gets, at one byte, what the same head writes there in a held-out document with another tag. This is\") print(\" interchange patching (resample ablation with a chosen donor).\") print(f\" Bytes 0 to {slot} are the same in every document with the same tag (all {len(corpus)} checked: \" f\"{same_prefix}), so at byte {slot}\") print(\" the swap writes exactly the other tag's value. There are twelve ordered pairs of tags (A given B's, A given\") print(\" C's, ..., D given C's); three donor rules give them all: the next letter, the previous one, two letters on.\") print(\" Columns: the share of documents whose most likely answer is the donor's letter, in the pair of tags where\") print(\" it is lowest, in the median pair, in the highest, and over the documents of all pairs pooled.\") print(\" \" * 46 + f\"{'lowest':>8s}{'median':>8s}{'highest':>8s}{'pooled':>8s}\") partial, stats = [], {} for role, head, at in rows: where = f\"at byte {at}\" if at is not None else \"before the answer\" for s in seps: pairs = twelve_pairs(s, lambda donors: probes[s].log_probs(head, at=at, donors=donors)) stats[role, head, s] = spread_of(pairs) for (own, given), v in sorted(pairs.items()) if role != \"control\" else (): if sum(hit for hit, _ in v) < len(v): rest = Counter(a for hit, a in v if not hit).most_common() partial.append(f\"{role} {name(head)} at {s} bytes, {own} given {given}'s: {sum(hit for hit, _ in v)} \" f\"of {len(v)} answer {given.lower()}, the rest \" + \", \".join(f\"{a} {n}\" for a, n in rest)) print(f\" {role:9s} {name(head)} {where:18s}{s:>4d} bytes\" + \"\".join(f\"{v:8.3f}\" for v in stats[role, head, s])) tested = [v for (role, _, _), v in stats.items() if role != \"control\"] held = [v for (role, _, _), v in stats.items() if role == \"control\"] follows = all(median >= 0.9 for _, median, _, _ in tested) ignored = all(highest <= 0.05 for _, _, highest, _ in held) print(\" A control is the head whose output at the same byte differs most from tag to tag, after the head under test. \" \"At\") print(f\" {FAR} bytes the four tags' average outputs lie up to {spread[slot][controls[0]]:.3f} apart for \" f\"{name(controls[0])} at byte {slot} ({spread[slot][copier]:.3f} for {name(copier)}) and up to\") print(f\" {spread[q[FAR]][controls[1]]:.3f} for {name(controls[1])} before the answer \" f\"({spread[q[FAR]][carrier]:.3f} for {name(carrier)}). At byte {slot} the control comes from the layers below \" f\"{name(carrier)}'s:\") print(f\" layer {L} is the last, so what its heads write at byte {slot} cannot reach the answer.\" if L == layers - 1 else f\" the reader in layer {L} cannot see what its own layer writes at byte {slot}.\") if follows and ignored: print(f\" So {name(copier)} and {name(carrier)} carry the tag's value, which a knock-out cannot show: given another \" f\"tag's value, the model\") print(f\" answers with that tag's letter on at least {min(v[1] for v in tested):.3f} of the documents in the median \" f\"pair at every distance and on at\") print(f\" least {min(v[3] for v in tested):.3f} of all pairs pooled, while the same swap on a control does so on \" f\"at most {max(v[2] for v in held):.3f} in any pair.\") else: print(\" The answer does not follow every swap the rows above make; read the rows, not a summary.\") if partial: print(\" Not every pair follows fully:\") for line in partial: print(f\" {line}\") print(\" The result files under binding_backbone/record/ hold no swaps, so nothing here checks these rows against a\") print(\" stored number.\") print() # ---- 4. what the reading head reads at byte 12: only the value it computes there changes lower = f\"layers 0 to {L - 1}\" if L > 1 else \"layer 0\" below = [(m, h) for m in range(L) for h in range(heads)] # every attention head below the reader's layer patches = ([(f\"{name(copier)}'s own write\", {\"heads\": [copier]})] + [(f\"the MLP of layer {m} alone\", {\"mlps\": [m]}) for m in range(L)] + [(f\"the MLPs of {lower} together\", {\"mlps\": list(range(L))}), (f\"every attention head of {lower} together\", {\"heads\": below}), (f\"the whole residual stream at byte {slot}\", {\"residual\": True})]) read_pairs = {(label, s): twelve_pairs(s, lambda donors: probes[s].path_patch(carrier, slot, donors, **kw)) for label, kw in patches for s in (FAR, NEAR)} read = {key: spread_of(pairs) for key, pairs in read_pairs.items()} print(f\"4. What the reading head reads at byte {slot}. Part 3's swap of {name(copier)} changes everything computed \" f\"from what it writes\") print(f\" at byte {slot}. Here one thing changes: the value {name(carrier)} computes at byte {slot} from the residual \" f\"stream there (the\") print(f\" embedding of byte {slot} plus everything the layers below {name(carrier)}'s wrote at byte {slot}). \" f\"{name(carrier)}'s attention and every\") print(\" other head stay as they are. Each row computes that value from the document's own residual stream plus, for \" \"the\") print(\" parts listed, their write in the donor document minus their write in this one; the last row computes it \" \"from\") print(\" the donor's whole residual stream. This is path patching. Donors and columns as in part 3: the share of\") print(\" documents whose most likely answer is the donor's letter, over the twelve ordered pairs of tags.\") print((\" \" * 49 + f\"{f'{FAR} bytes':^32s}{f'{NEAR} bytes':^32s}\").rstrip()) print(\" \" * 49 + f\"{'lowest':>8s}{'median':>8s}{'highest':>8s}{'pooled':>8s}\" * 2) for label, _ in patches: print(f\" {label:46s}\" + \"\".join(f\"{v:8.3f}\" for s in (FAR, NEAR) for v in read[label, s])) direct, mlps_all, heads_all, whole = (patches[0][0], patches[L + 1][0], patches[L + 2][0], patches[L + 3][0]) def two_hops(s): \"\"\"The first head's swap moves the answer; its own write handed to the reader does not, in any pair of tags, and neither do the writes of every attention head below the reader; the MLPs' writes together do, in every pair.\"\"\" return (stats[\"first hop\", copier, s][1] >= 0.9 and read[direct, s][2] <= 0.05 and read[heads_all, s][2] <= 0.05 and read[mlps_all, s][0] >= 0.9 and read[whole, s][0] >= 0.9) if two_hops(FAR): print(f\" So at {FAR} bytes the tag takes two attention hops with the MLPs at byte {slot} between them: \" f\"{name(copier)} copies it\") print(f\" into byte {slot}, the MLPs there re-code what {name(copier)} wrote, and {name(carrier)} picks up their \" f\"writes from the byte before\") print(f\" the answer. Swapping what {name(copier)} writes moves the answer (part 3), but handing {name(carrier)} \" f\"only {name(copier)}'s write\") print(f\" from the donor gives the donor's letter on at most {read[direct, FAR][2]:.3f} of the documents in any pair \" f\"of tags, and the MLPs'\") print(f\" writes together on at least {read[mlps_all, FAR][0]:.3f} in every pair.\" + (f\" The same holds at {NEAR} bytes.\" if two_hops(NEAR) else \"\")) else: print(\" These rows do not fit one route; read the rows, not a summary.\") print(\" Which single MLP's write is enough depends on the pair of tags. The pairs in which one MLP's write alone \" \"gives\") print(\" the donor's letter in at least one document (documents that do / documents in the pair):\") for m in range(L): label = patches[1 + m][0] for s in (FAR, NEAR): print(f\" {label if s == FAR else '':28s}{s:>4d} bytes: {moved(read_pairs[label, s])}\") print(\" The result files under binding_backbone/record/ hold no path patches, so nothing here checks these rows\") print(\" against a stored number.\") print() # ---- 5. the rename: the byte the reading head reads, changed in every document was = {documents[s].texts[i][slot] for s in (FAR, NEAR) for i in range(len(documents[s]))} new, digit = chr(ord(text[slot]) + 1), \"9\" capitals = sorted(documents[FAR].by_tag()) # the letters a tag can be renamed, answers = {}, {} for s in (FAR, NEAR): d = documents[s] for ch in (new, digit, *capitals): ids = d.ids.clone() ids[:, slot] = ord(ch) with torch.no_grad(): said = model(ids[:, : d.query + 1])[0][:, -1].argmax(dim=-1) answers[s, ch] = said if ch == new: A_new = mean_attention(model, ids[:, : d.query + 1]) renamed[s, ch] = (float((said == d.answers).double().mean()), top_keys(A_new, L, H, q[s], k=1)[0], float(A_new[L, H, q[s], slot]), ids) def still_right(s, ch): return float((answers[s, ch] == documents[s].answers).double().mean()) def echo(s, ch): \"\"\"Among the documents whose tag is not `ch`: the share that answer with `ch` in lower case.\"\"\" others = torch.tensor([tag != ch for tag in documents[s].tags]) return float((answers[s, ch][others] == ord(ch.lower())).double().mean()) def given(s, ch): \"\"\"The answers the model gives most often, with the number of documents.\"\"\" if still_right(s, ch) == 1.0: return \"the document's own\" return \", \".join(f\"{chr(a)} {n}\" for a, n in Counter(answers[s, ch].tolist()).most_common(3)) print(f\"5. The rename. Byte {slot}, the {text[slot]} of {text[slot - 1:slot + 3]}, becomes {new!r} in every held-out \" f\"document at {FAR} and {NEAR} bytes;\") print(\" nothing else changes and nothing is knocked out.\") for s in (FAR, NEAR): right, (p, m), left, _ids = renamed[s, new] print(f\" {s} bytes: right on {right:.3f} of the documents; {name(carrier)}, from the byte before the answer, \" f\"puts {m:.3f} of its\") print(f\" attention on byte {p} {documents[s].texts[0][p]!r} and {left:.3f} on byte {slot} {new!r}\") moved = {renamed[s, new][1][0] for s in (FAR, NEAR)} if all(renamed[s, new][0] >= 0.99 for s in (FAR, NEAR)) and len(moved) == 1 and slot not in moved and was == {text[slot]}: p = moved.pop() before = {s: probes[s].surprisal(copier, at=p) for s in (FAR, NEAR)} after = {s: KnockOuts(model, renamed[s, new][3], documents[s].query) for s in (FAR, NEAR)} there = {s: after[s].surprisal(copier, at=p) for s in (FAR, NEAR)} here = {s: after[s].surprisal(copier, at=slot) for s in (FAR, NEAR)} plain = {s: after[s].surprisal() for s in (FAR, NEAR)} print(f\" After the rename, with nothing knocked out, the surprisal at the answer is {plain[FAR]:.4f} at {FAR} bytes \" f\"and {plain[NEAR]:.4f} at {NEAR}.\") print(f\" {name(copier)} knocked out at byte {p}: {before[FAR]:.4f} and {before[NEAR]:.4f} before the rename, \" f\"{there[FAR]:.4f} and {there[NEAR]:.4f} after it;\") print(f\" knocked out at byte {slot} after the rename: {here[FAR]:.4f} and {here[NEAR]:.4f}.\") took_over = all(there[s] > GUESSING and before[s] < probes[s].surprisal() + 0.01 and abs(here[s] - plain[s]) < 0.01 for s in (FAR, NEAR)) print(textwrap.fill( f\"So the answer does not need byte {slot} to be {text[slot]!r}: renamed to {new!r}, {name(carrier)} attends to \" f\"byte {p}, the {text[p]} of {text[p - 1:p + 3]}, and the answer stays right.\" + (f\" The copy at byte {p} has taken over: {name(copier)} is now needed there and no longer at byte {slot}.\" if took_over else \"\"), width=113, initial_indent=\" \", subsequent_indent=\" \")) else: print(\" These rows do not fit one sentence; read the rows.\") print(f\" Not every byte will do. Byte {slot} renamed to each letter a tag can be, and to a digit. Columns: the share \" f\"of\") print(\" documents still right; for a capital, the share of the documents with another tag that answer with that\") print(\" capital's own letter in lower case (echo); and the answers given most often, with the number of documents.\") print(\" \" * 16 + f\"{f'{FAR} bytes':<44s}{f'{NEAR} bytes'}\") print(f\" {f'byte {slot}':13s}\" + (f\"{'right':>5s}{'echo':>8s} {'answers given':28s}\" * 2).rstrip()) for ch in (*capitals, digit): cells = \"\" for s in (FAR, NEAR): cells += f\"{still_right(s, ch):5.3f}\" + (f\"{echo(s, ch):8.3f}\" if ch in capitals else \" \" * 8) cells += f\" {given(s, ch):28s}\" print(f\" {ch!r:13s}{cells}\".rstrip()) echoes = {ch: [echo(s, ch) for s in (FAR, NEAR)] for ch in capitals} wins = [ch for ch in capitals if min(echoes[ch]) >= 0.9] loses = [ch for ch in capitals if max(echoes[ch]) <= 0.1] partly = [ch for ch in capitals if ch not in wins and ch not in loses] most = {s: Counter(answers[s, digit].tolist()).most_common(1)[0] for s in (FAR, NEAR)} # (byte, documents) one_letter = (most[FAR][0] == most[NEAR][0] and all(most[s][1] >= 0.9 * len(documents[s]) for s in (FAR, NEAR))) if wins and all(statistics.median(echoes[ch][i] for ch in capitals) >= 0.5 for i in range(2)): clauses = ([f\"{' and '.join(loses)} there changes nothing\"] if loses else []) \\ + ([f\"{' and '.join(partly)} is echoed by {min(min(echoes[ch]) for ch in partly):.3f} to \" f\"{max(max(echoes[ch]) for ch in partly):.3f} of them\"] if partly else []) \\ + ([f\"the digit {digit} makes {chr(most[FAR][0])} the answer of nearly every document\"] if one_letter else []) said = (f\"So what byte {slot} holds can win over the tag copied into it: with {' or '.join(wins)} there, at least \" f\"{min(min(echoes[ch]) for ch in wins):.3f} of the documents with another tag answer with that letter.\") if clauses: said += (\" It is not a plain echo of the byte: \" + \", \".join(clauses[:-1]) + (\", and \" if len(clauses) > 1 else \"\") + clauses[-1] + \".\") print(textwrap.fill(said, width=113, initial_indent=\" \", subsequent_indent=\" \")) else: print(\" These rows do not fit one sentence; read the rows.\") print(\" The result files under binding_backbone/record/ hold no renamed documents, so nothing here checks these rows\") print(\" against a stored number.\") print() # ---- 6. the shift: every document moved k bytes later in the model's window window = model.config[\"seq_len\"] MOVES = [(NEAR, 1), (NEAR, window - 1 - q[NEAR]), (FAR, window - 1 - q[FAR])] # the last two: the longest that fit def necessary(probe, costs): \"\"\"The heads whose knock-out alone costs at least half of what the model has learned (ln 4 minus the baseline).\"\"\" baseline = probe.surprisal() return [head for head, s in costs.items() if s - baseline >= 0.5 * (GUESSING - baseline)] def right_on(d): \"\"\"The share of the documents `d` whose most likely next byte, read up to the byte before the answer, is right.\"\"\" with torch.no_grad(): said = model(d.ids[:, : d.query + 1])[0][:, -1].argmax(dim=-1) return float((said == d.answers).double().mean()) print(\"6. The shift. Every document above starts at byte 0 of what the model reads. In training it could start\") print(\" anywhere: the corpus was read as one stream, its documents joined by a blank line, in windows of \" f\"{window} bytes.\") print(\" Here every held-out document is moved k bytes later, by putting in front of it the end of the five held-out\") print(\" documents that follow it, joined the same way; it is cut after its answer. The tag is then at byte \" f\"{TAG} + k and\") print(f\" byte {slot} at {slot} + k. Columns: the share of documents right; the baseline; {name(carrier)} knocked out \" f\"alone; the heads\") print(\" whose knock-out alone costs at least half of ln 4 minus the baseline; \" + name(carrier) + \"'s attention, from \" \"the byte before\") print(f\" the answer, on byte {slot} + k; and the share right with k spaces in front instead, which training never \" f\"showed.\") print(\" \" * 22 + f\"{'right':>7s}{'baseline':>10s}{f'{name(carrier)} out':>10s} {'necessary alone':17s}\" f\"{f'on {slot} + k':>9s}{'right, spaces':>15s}\") shift_rows = [] for s, k in [(NEAR, 0), (FAR, 0)] + MOVES: d = documents[s].shifted(k) probe = probes[s] if k == 0 else KnockOuts(model, d.ids, d.query) costs = sweep[s] if k == 0 else probe.sweep() looks_at = float(mean_attention(model, probe.x)[L, H, d.query, slot + k]) if k else float(A[s][L, H, q[s], slot]) behind_spaces = right_on(documents[s].shifted(k, fill=\"spaces\")) if k else None shift_rows.append((s, k, right_on(d), necessary(probe, costs), looks_at, behind_spaces)) print(f\" {f'{s} bytes, k = {k}':19s}{shift_rows[-1][2]:7.3f}{probe.surprisal():10.4f}{costs[carrier]:10.4f} \" f\"{' '.join(name(h) for h in shift_rows[-1][3]) or 'none':17s}{looks_at:9.3f}\" + (f\"{behind_spaces:15.3f}\" if k else \"\")) longest = {s: max(k for s_, k in MOVES if s_ == s) for s in (FAR, NEAR)} print(f\" k = {longest[NEAR]} at {NEAR} bytes and k = {longest[FAR]} at {FAR} are the longest moves that fit the \" f\"{window} bytes.\") if all(right >= 0.99 and heads_ == [carrier] for _, _, right, heads_, _, _ in shift_rows): behind = [r[5] for r in shift_rows if r[1]] print(f\" So at these moves the route follows the document, not the place in the window: the model is right on at \" f\"least\") print(f\" {min(r[2] for r in shift_rows):.3f} of the documents, {name(carrier)} is the one head necessary alone, and \" f\"it looks at byte {slot} + k (at least\") print(f\" {min(r[4] for r in shift_rows):.3f} of its attention).\" + (f\" Behind spaces the same documents are right on as few as {min(behind):.3f}, so what stands in front\" if min(behind) < 0.9 else \"\")) if min(behind) < 0.9: print(\" of a document matters to this model, and not only the document.\") else: print(\" These rows do not fit one sentence; read the rows.\") print(\" The result files under binding_backbone/record/ hold no moved documents, so nothing here checks these rows\") print(\" against a stored number.\") print() # ---- 7. the same task in a model trained on one separation only this_row, other_row = model_row(), model_row(OTHER) model_one, _, documents_one = load(OTHER) one = read_gap(model_one, documents_one[NEAR]) # every head alone, and where each looks on_tag = float(A[NEAR][L, H, q[NEAR], TAG]) # the head of parts 1 to 6: its attention on the tag def trained(row): t = row[\"training\"] return f\"{t['trained_on_documents']:,} documents, {t['steps']:,} steps\" def distances(row): gaps = row[\"gaps\"] return f\"{gaps[0]} bytes only\" if len(gaps) == 1 else \", \".join(map(str, gaps[:-1])) + f\" and {gaps[-1]} bytes\" print(f\"7. Another recipe. The model above was trained on documents of five separations. `{OTHER}`, also inside\") print(f\" the package, learned the same task with the same seed from documents with always {NEAR} bytes between the\") print(f\" tag and the answer. Each of its heads knocked out alone at the byte before the answer, on the \" f\"{one['n_docs']} documents its\") print(\" training run held out: surprisal at the answer, nats.\") print(f\" {OTHER} at {NEAR} bytes (baseline {one['baseline']:.4f})\") print(\" \" * 32 + \"\".join(f\"{f'H{h}':>8s}\" for h in range(heads))) for layer in range(layers): print(f\" L{layer}\".ljust(32) + \"\".join(f\"{one['baseline'] + one['rise'][layer, h]:8.4f}\" for h in range(heads))) direct = one[\"necessary\"][0] if len(one[\"necessary\"]) == 1 else None if (direct is not None and direct[0] == 0 and one[\"most\"][direct][0] == TAG and L >= 2 and one[\"tag\"][direct] > 10 * on_tag): others = max(abs(v) for head, v in one[\"rise\"].items() if head != direct) print(f\" Its answer needs {name(direct)}, a head of layer {direct[0]}: {one['baseline'] + one['rise'][direct]:.4f} \" f\"nats with it knocked out, every other head within\") print(f\" {up(others)} of the baseline. From the byte before the answer {name(direct)} looks at the tag itself more \" f\"than at any\") print(f\" other byte: {one['tag'][direct]:.3f} of its attention. The model above, read at the same {NEAR} bytes \" f\"(part 1), needs\") print(f\" {name(carrier)}, a head of layer {L}, which puts {on_tag:.6f} of its attention on the tag and \" f\"{looks[NEAR][0][1]:.3f} on byte {looks[NEAR][0][0]}.\") print(\" So the same task at the same distance is done two ways: this model looks straight back at the tag, and the\") print(f\" one above relays it through byte {slot}. The two were trained differently in more than one way: \" f\"{distances(other_row)}\") print(f\" ({trained(other_row)}) against {distances(this_row)}\") print(f\" ({trained(this_row)}). Nothing here says which of those differences decides the route.\") else: print(\" These rows do not fit one sentence; read the rows.\") inside = models(in_package=True) by_recipe = {} for row in inside: need = row[\"claim\"][\"every_head_alone\"][str(NEAR)][\"necessary_alone\"] by_recipe.setdefault(row[\"recipe\"], []).append(f\"{row['name']} {' and '.join(need) or 'none'}\") print(f\" The package's list of models, `models()`, names the heads necessary alone at {NEAR} bytes in each of the \" f\"{len(inside)} models\") print(\" inside it:\") for found in by_recipe.values(): print(f\" {', '.join(found)}\") print(\" `python -m binding_backbone.contrast` measures all of them and checks that list.\") print() # ---- 8. every knock-out the record's files hold for the model of parts 0 to 6, measured here and compared verdicts = [same_corpus] + [probes[s].n_docs == record[s][\"n_docs\"] for s in (FAR, NEAR)] def check(label, here, recorded): verdicts.append(agrees(here, recorded)) print(f\" {label:47s}{here:8.4f}{recorded:9.4f}{here - recorded:+10.1e}\") def listed(group): return \" + \".join(name(h) for h in group) if len(group) <= 3 else f\"{len(group)} heads\" print(\"8. Against the record (binding_backbone/record/c235_s1337.json and c55_s1337.json; for part 7, \" \"a55_s1337.json)\") print(f\" {'':49s}{'here':>8s}{'record':>9s}{'gap':>10s}\") for s in (FAR, NEAR): iv = record[s][\"interventions\"] singles = {tuple(map(int, key.split(\":\"))): row[\"s\"] for key, row in iv[\"members\"].items()} others = {head: v for head, v in singles.items() if head != carrier} print(f\" {s} bytes\") check(\"nothing knocked out\", probes[s].surprisal(), record[s][\"with\"][\"s\"]) check(f\"{name(carrier)} alone, the head the sweep found\", sweep[s][carrier], singles[carrier]) if len(others) <= 2: for head, v in others.items(): check(f\"{name(head)} alone, the other named reader\", sweep[s][head], v) for key, what in ((\"direct\", \"named as looking straight at the tag\"), (\"R\", \"the named readers\"), (\"U\", \"every named head\"), (\"control\", \"the record's control\")): if key in iv and not (key == \"U\" and iv[\"U\"][\"groups\"] == iv[\"R\"][\"groups\"]): group = heads_of(iv[key][\"groups\"]) check(f\"{what}: {listed(group)}\", probes[s].surprisal(*group), iv[key][\"s\"]) if len(others) > 2: ok = [agrees(sweep[s][head], v) for head, v in others.items()] verdicts.extend(ok) print(f\" each of the other {len(others)} named heads alone: {sum(ok)} of {len(ok)} agree, largest gap \" f\"{max(abs(sweep[s][head] - v) for head, v in others.items()):.1e}\") stored, compared = record_rows(OTHER, NEAR, one[\"probe\"]) ok = [agrees(here, there) for _, here, there in compared] verdicts.extend(ok + [stored[\"n_docs\"] == one[\"n_docs\"]]) print(f\" {OTHER}, {NEAR} bytes\") print(f\" every knock-out the file holds ({len(compared)}: nothing, each named head alone, each set): {sum(ok)} of \" f\"{len(ok)} agree,\") print(f\" largest gap {max(abs(here - there) for _, here, there in compared):.1e}\") full = probes[FAR].surprisal(carrier, shortcut=False) verdicts.append(agrees(full, sweep[FAR][carrier])) print(f\" The hooks recompute attention as the model does: largest difference \" f\"{max(probes[s].recompute_gap for s in seps):.1e} (the record's\") print(f\" faithfulness field: {record[FAR]['faithfulness']}). The sweep computes the byte before the answer alone; \" f\"rerunning the whole\") print(f\" model for {name(carrier)} moves its number by {full - sweep[FAR][carrier]:+.1e}.\") print(\" A control is, for each layer of the named heads that has a head not named, the head there that the record\") print(\" found paying the least attention to the tag and to the bytes holding its copies: knocking it out shows what\") print(\" removing heads chosen to play no part does.\") print(\" Parts 0 to 6 are one model, trained once with one seed, on one synthetic task, and part 7 is one more.\") print(\" `python -m binding_backbone.contrast` reads all six models inside the package and checks all nine of the\") print(\" record's result files.\") agree = all(verdicts) print(f\"every comparison with the record's files above holds (within 1e-5 nats, or 1e-5 relative above one nat): {agree}\") sys.exit(0 if agree else 1)"
+  },
+  {
+   "page": "modules.html",
+   "file": "findings/json_validator/F124_resample_ablation_13_of_15_agree_stricter_where_not.md",
+   "lines": [
+    33,
+    55
+   ],
+   "text": "**Observation, the units.** Mean = the stored mean-ablation cost; resample = the mean ANY rise over the five draws, with its range; follow = the share of documents answered with the OTHER donor's letter, mean over the draws. Nats; n = held-out documents. | model, gap | n | B | head | mean | resample (range) | follow | mean / resample reading | |---|---|---|---|---|---|---|---| | mix/1337, 235 | 241 | 1.376 | L3H5 | 1.956 | 4.770 (4.431–5.008) | 1.000 | NECESSARY / NECESSARY | | mix/1337, 55 | 259 | 1.378 | L3H5 | 2.588 | 5.032 (4.757–5.209) | 1.000 | NECESSARY / NECESSARY | | mix/1338, 235 | 241 | 1.368 | L3H1 | 1.885 | 4.474 (4.218–4.676) | 1.000 | NECESSARY / NECESSARY | | mix/1338, 55 | 259 | 1.372 | L3H1 | 0.914 | 4.134 (3.866–4.285) | 1.000 | NECESSARY / NECESSARY | | mix/1339, 235 | 241 | 1.371 | L2H0 | 1.031 | 3.480 (3.207–3.775) | 0.906 | NECESSARY / NECESSARY | | mix/1339, 55 | 259 | 1.375 | L2H0 | 0.726 | 3.243 (3.033–3.348) | 0.945 | NECESSARY / NECESSARY | | mix/1340, 235 | 241 | 1.355 | L0H4 | 0.240 | 0.850 (0.767–1.000) | 0.401 | PARTIAL / **NECESSARY** | | mix/1340, 235 | 241 | 1.355 | L3H4 | 0.346 | 0.787 (0.729–0.847) | 0.277 | PARTIAL / **NECESSARY** | | mix/1340, 55 | 259 | 1.376 | L0H4 | 1.650 | 2.845 (2.732–2.928) | 0.923 | NECESSARY / NECESSARY | | mix/1341, 235 | 241 | 1.370 | L3H3 | 1.057 | 3.111 (2.852–3.353) | 0.927 | NECESSARY / NECESSARY | | mix/1341, 55 | 259 | 1.378 | L3H3 | 0.478 | 3.159 (2.973–3.347) | 0.980 | PARTIAL / **NECESSARY** | | one-gap-55/1337, 55 | 600 | 1.372 | L0H1 | 4.303 | 5.201 (4.954–5.366) | 1.000 | NECESSARY / NECESSARY | | one-gap-55/1338, 55 | 600 | 1.340 | L0H1 | 2.037 | 3.230 (3.145–3.316) | 0.658 | NECESSARY / NECESSARY | | one-gap-55/1338, 55 | 600 | 1.340 | L0H2 | 2.090 | 2.374 (2.323–2.495) | 0.427 | NECESSARY / NECESSARY | | one-gap-55/1339, 55 | 600 | 1.373 | L0H5 | 3.891 | 5.046 (4.801–5.193) | 0.998 | NECESSARY / NECESSARY | | one-gap-55/1340, 55 | 600 | 1.366 | L0H4 | 4.709 | 4.980 (4.739–5.141) | 1.000 | NECESSARY / NECESSARY | | one-gap-55/1341, 55 | 600 | 1.373 | L0H0 | 2.778 | 4.752 (4.528–4.888) | 0.818 | NECESSARY / NECESSARY | | one-gap-55/1341, 55 | 600 | 1.373 | L3H0 | 0.013 | 0.265 (0.239–0.281) | 0.095 | not / PARTIAL |"
+  },
+  {
+   "page": "modules.html",
+   "file": "findings/json_validator/F124_resample_ablation_13_of_15_agree_stricter_where_not.md",
+   "lines": [
+    61,
+    67
+   ],
+   "text": "Agreement: 13 of 15 units. The two that do not agree are both stricter under resampling: `mix/1340` at 235 B (mean: none necessary, L0H4 and L3H4 partial; resample: both necessary) and `mix/1341` at 55 B (mean: none, L3H3 partial; resample: L3H3). - Control: 14 of 14 mean-necessary heads; the largest SAME-donor rise of any head in any unit is 0.013 nats. - Follow at least one half: 13 of 14. The exception is `one-gap-55/1338`'s L0H2 (0.427); its other head L0H1 moves 0.658. F122 found these two carry the tag jointly (alone, each moves the answer for some tag pairs and never for others). - Ratio of the resample cost to the mean cost, over the 14 mean-necessary heads: 1.06 to 1.72 for the first-layer heads (seven heads), 1.94 to 4.52 for the layer-2 and layer-3 readers (seven heads)."
+  },
+  {
+   "page": "modules.html",
+   "file": "findings/json_validator/F126_recipe_separation_route_follows_gaps_at_matched_budget.md",
+   "lines": [
+    105,
+    106
+   ],
+   "text": "The saved step is not matched, and it differs in the same direction in both pairs: pair A one-gap side 1,600 to 2,600, mix side 3,200 to 3,800; pair B one-gap side 3,000 to 4,600, mix side 5,000 to 5,600."
+  },
+  {
+   "page": "modules.html",
+   "file": "docs/backbone_checks_2026-12-03/README.md",
+   "lines": [
+    48,
+    59
+   ],
+   "text": "| System | Python | with NumPy: tests under `-W error` | with NumPy: quick start, contrast under `-W error` | bare: the same runs without `-W error` | quick start's lines that differ from the stored ones | |---|---|---|---|---|---| | Windows 11 | 3.11.9 (the anchor) | 254 passed | exit 0, exit 0 | 254 passed; exit 0, exit 0 | 12, each in e-notation numbers only | | Windows 11 | 3.12.14 | 254 passed | exit 0, exit 0 | 254 passed; exit 0, exit 0 | 12, the same | | Windows 11 | 3.13.15 | 254 passed | exit 0, exit 0 | 254 passed; exit 0, exit 0 | 12, the same | | Windows 11 | 3.14.7 | 254 passed | exit 0, exit 0 | 254 passed; exit 0, exit 0 | 12, the same | | Windows 11 | 3.15.2 | 254 passed | exit 0, exit 0 | 254 passed; exit 0, exit 0 | 12, the same | | Ubuntu 24.04 (WSL) | 3.11.18 | 254 passed | exit 0, exit 0 | 254 passed; exit 0, exit 0 | 14, each in e-notation numbers only | | Ubuntu 24.04 (WSL) | 3.12.3 (the system's own) | 254 passed | exit 0, exit 0 | 254 passed; exit 0, exit 0 | 14, the same | | Ubuntu 24.04 (WSL) | 3.13.18 | 254 passed | exit 0, exit 0 | 254 passed; exit 0, exit 0 | 14, the same | | Ubuntu 24.04 (WSL) | 3.14.10 | 254 passed | exit 0, exit 0 | 254 passed; exit 0, exit 0 | 14, the same | | Ubuntu 24.04 (WSL) | 3.15.2 | 254 passed | exit 0, exit 0 | 254 passed; exit 0, exit 0 | 14, the same |"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    274,
+    274
+   ],
+   "text": "L0 0.0146 4.3170 0.0140 0.0142 0.0140 0.0142"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    275,
+    275
+   ],
+   "text": "L1 0.0141 0.0139 0.0156 0.0145 0.0139 0.0140"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    276,
+    276
+   ],
+   "text": "L2 0.0143 0.0142 0.0145 0.0140 0.0144 0.0141"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    277,
+    277
+   ],
+   "text": "L3 0.0141 0.0144 0.0148 0.0261 0.0141 0.0146"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    272,
+    272
+   ],
+   "text": "one-gap-55/1337 at 55 bytes (baseline 0.0141)"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    91,
+    91
+   ],
+   "text": "L0 0.0087 0.0092 0.0085 0.0087 0.0087 0.0087"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    92,
+    92
+   ],
+   "text": "L1 0.0087 0.0086 0.0089 0.0089 0.0086 0.0088"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    93,
+    93
+   ],
+   "text": "L2 0.0086 0.0086 0.0086 0.0085 0.0086 0.0086"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    94,
+    94
+   ],
+   "text": "L3 0.0084 0.0086 0.0087 0.0087 0.0084 2.5971"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    90,
+    90
+   ],
+   "text": "55 bytes (baseline 0.0086) H0 H1 H2 H3 H4 H5"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    106,
+    106
+   ],
+   "text": "L0 0.0098 0.0098 0.0098 0.0098 0.0099 0.0099"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    107,
+    107
+   ],
+   "text": "L1 0.0098 0.0098 0.0099 0.0098 0.0098 0.0098"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    108,
+    108
+   ],
+   "text": "L2 0.0098 0.0098 0.0098 0.0098 0.0098 0.0098"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    109,
+    109
+   ],
+   "text": "L3 0.0098 0.0102 0.0099 0.0099 0.0099 1.9659"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    105,
+    105
+   ],
+   "text": "235 bytes (baseline 0.0098) H0 H1 H2 H3 H4 H5"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    131,
+    131
+   ],
+   "text": "L0 0.0108 2.0287 0.0105 0.0099 0.0099 0.0099"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    132,
+    132
+   ],
+   "text": "L1 0.0098 0.0096 0.0097 0.0093 0.0095 0.0094"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    133,
+    133
+   ],
+   "text": "L2 0.0102 0.0095 0.0100 0.0096 0.0097 0.0097"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    134,
+    134
+   ],
+   "text": "L3 0.0098 0.0098 0.0098 0.0098 0.0098 0.0098"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    130,
+    130
+   ],
+   "text": "235 bytes, knocked out at byte 12 (baseline 0.0098)"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    120,
+    120
+   ],
+   "text": "{\"tag\":\"D\",\"f0\":\"pytujbzd\",\"f1\":\"krmmwewj\",\""
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    123,
+    123
+   ],
+   "text": "L3H5 at the byte before the answer, 235 bytes: byte 12 'f' 0.909, byte 28 'f' 0.086"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    127,
+    127
+   ],
+   "text": "At byte 12, the head in a layer below L3H5 that looks most at the tag: L0H1, 0.581 of its attention"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    282,
+    282
+   ],
+   "text": "So the same task at the same distance is done two ways: this model looks straight back at the tag, and the"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    283,
+    283
+   ],
+   "text": "one above relays it through byte 12. The two were trained differently in more than one way: 55 bytes only"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    284,
+    284
+   ],
+   "text": "(2,400 documents, 2,000 steps) against 23, 55, 119, 167 and 235 bytes"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    285,
+    285
+   ],
+   "text": "(4,800 documents, 6,000 steps). Nothing here says which of those differences decides the route."
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    288,
+    288
+   ],
+   "text": "mix/1337 L3H5, mix/1338 L3H1, mix/1339 L2H0"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    289,
+    289
+   ],
+   "text": "one-gap-55/1337 L0H1, one-gap-55/1338 L0H1 and L0H2, one-gap-55/1339 L0H5"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    157,
+    157
+   ],
+   "text": "first hop L0H1 at byte 12 235 bytes 1.000 1.000 1.000 1.000"
+  },
+  {
+   "page": "modules.html",
+   "file": "modules/binding-backbone/NOTES.md",
+   "lines": [
+    167,
+    167
+   ],
+   "text": "control L2H2 at byte 12 235 bytes 0.000 0.000 0.000 0.000"
+  }
+ ]
+}

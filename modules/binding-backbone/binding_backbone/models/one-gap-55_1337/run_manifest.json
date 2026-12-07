@@ -1,0 +1,39 @@
+{
+  "config": {
+    "d_model": 192,
+    "dropout": 0.0,
+    "n_heads": 6,
+    "n_layers": 4,
+    "num_classes": 1,
+    "seq_len": 256,
+    "vocab_size": 257
+  },
+  "data": [
+    {
+      "path": "data/binding_rigid_v1.jsonl",
+      "sha256": "826c9d40f92a49084792c04cd8cd766ce9507bb334abb1f87d8ce7fbcf763c23"
+    }
+  ],
+  "git": {
+    "dirty": true,
+    "sha": "95e3154e546dd2e7532d9b763af5359cc5a74ac8"
+  },
+  "python_version": "3.11.9",
+  "seeds": {
+    "args_seed": 1337,
+    "args_seed_role": "torch.manual_seed: weight init + batch-shuffle order. NOT the train/val split determinant.",
+    "split_seed": 42,
+    "split_seed_role": "TrajectoryDataset train/val split determinant (the held-out set). train.py omits seed= so this is the dataset DEFAULT, NOT args_seed \u2014 record THIS to reproduce the held-out split."
+  },
+  "timestamp": "2026-06-30T20:35:04.642289+00:00",
+  "torch_version": "2.6.0+cu124",
+  "training": {
+    "batch_size": 16,
+    "grad_clip": 1.0,
+    "is_overfit": false,
+    "lr": 0.0003,
+    "steps": 2000,
+    "tokenizer": "byte",
+    "val_fraction": 0.2
+  }
+}

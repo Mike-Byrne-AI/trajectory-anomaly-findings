@@ -1,0 +1,258 @@
+{
+  "id": "agent-log-parser",
+  "record": "trajectory-anomaly (a private repository)",
+  "record_commit": "d830e7b881f65f61e55f2aab5ebeda60253d2d91",
+  "copied": "code from modules/source, a fork of the record's files maintained as tools (each code row says whether it still matches the record); artifacts copied from the record; text with LF line endings, binary byte for byte",
+  "forked_from_commit": "d7b0eb0be0d09e70be974f4456e3bc1a70f439fa",
+  "files": [
+    {
+      "path": "agent_logs/__init__.py",
+      "from": "modules/source/agent-log-parser/agent_logs/__init__.py",
+      "role": "ship",
+      "bytes": 2086,
+      "sha256": "23f35c85a84ae2cb276c92df078c7fc798301201bb189bb9ec1f5b36be593753",
+      "record": "new"
+    },
+    {
+      "path": "agent_logs/__main__.py",
+      "from": "modules/source/agent-log-parser/agent_logs/__main__.py",
+      "role": "ship",
+      "bytes": 177,
+      "sha256": "a29d12a94cd9471f19973885962dc45378b143ce2e8728bdc189a06c90e4e9cb",
+      "record": "new"
+    },
+    {
+      "path": "agent_logs/archive_snapshot.py",
+      "from": "modules/source/agent-log-parser/agent_logs/archive_snapshot.py",
+      "role": "ship",
+      "bytes": 51821,
+      "sha256": "0ae8c108d02f00e6f96f9c66d98f7074104b75877fe42a471054b207192b8a27",
+      "record": "changed",
+      "renamed_from": "tools/archive_snapshot.py"
+    },
+    {
+      "path": "agent_logs/cc_events.py",
+      "from": "modules/source/agent-log-parser/agent_logs/cc_events.py",
+      "role": "ship",
+      "bytes": 27781,
+      "sha256": "8a7eb72205360d611edc05d8022d0a542617e58e22a8c5e6bec2d3bfe59e57d8",
+      "record": "changed",
+      "renamed_from": "tools/cc_events.py"
+    },
+    {
+      "path": "agent_logs/codex_events.py",
+      "from": "modules/source/agent-log-parser/agent_logs/codex_events.py",
+      "role": "ship",
+      "bytes": 20663,
+      "sha256": "ea85794aed0ca531a505174dea4b3d0cbcf654afa17c9d825629c633d09b3b9d",
+      "record": "changed",
+      "renamed_from": "tools/codex_events.py"
+    },
+    {
+      "path": "agent_logs/derive_labels.py",
+      "from": "modules/source/agent-log-parser/agent_logs/derive_labels.py",
+      "role": "ship",
+      "bytes": 99304,
+      "sha256": "4df94e7656a05ce8c5fedc5bb40489c276168bb232fafc88175407c983634e5a",
+      "record": "changed",
+      "renamed_from": "tools/derive_labels.py"
+    },
+    {
+      "path": "agent_logs/floor_check.py",
+      "from": "modules/source/agent-log-parser/agent_logs/floor_check.py",
+      "role": "ship",
+      "bytes": 29668,
+      "sha256": "791cf17d59f9e8be191488a6a068dc6a8efd8cfaa7ed4bbbbd53bf38f8ad43ed",
+      "record": "new"
+    },
+    {
+      "path": "agent_logs/label.py",
+      "from": "modules/source/agent-log-parser/agent_logs/label.py",
+      "role": "ship",
+      "bytes": 31804,
+      "sha256": "0e83a1eaafe4ab7ad86c9c5bb120f37e66c9115708ba3d86b5bfc7d877b6f1da",
+      "record": "new"
+    },
+    {
+      "path": "agent_logs/shell_status.py",
+      "from": "modules/source/agent-log-parser/agent_logs/shell_status.py",
+      "role": "ship",
+      "bytes": 70741,
+      "sha256": "46191021e4719922d2b692ee3209b3184d25db071b16867414e6e7d59d84c873",
+      "record": "new"
+    },
+    {
+      "path": "agent_logs/summary.py",
+      "from": "modules/source/agent-log-parser/agent_logs/summary.py",
+      "role": "ship",
+      "bytes": 39405,
+      "sha256": "bc9d6831b4bfdefad979b7499a988c13d712ca73c3dfd4e0df149d2fb1ac8d6c",
+      "record": "new"
+    },
+    {
+      "path": "agent_logs/convert_real_traces.py",
+      "from": "modules/source/agent-log-parser/agent_logs/convert_real_traces.py",
+      "role": "support",
+      "bytes": 9541,
+      "sha256": "0d537af777a85a9c72b37b62333e4d076e7e6aa1469056d17056b176f42c0cea",
+      "why": "a smaller, separate renderer to a plain trace file; the tests use it as an independent check of the parser's text",
+      "record": "changed",
+      "renamed_from": "tools/convert_real_traces.py"
+    },
+    {
+      "path": "agent_logs/grouped_folds.py",
+      "from": "modules/source/agent-log-parser/agent_logs/grouped_folds.py",
+      "role": "support",
+      "bytes": 5458,
+      "sha256": "955cae4e97c227c11f59674ae5c10dc56bd1f22022ad6e08969cae98b757a594",
+      "why": "the session-grouped folds the planted control uses",
+      "record": "changed",
+      "renamed_from": "src/grouped_folds.py"
+    },
+    {
+      "path": "config/archives.local.json.example",
+      "from": "modules/source/agent-log-parser/config/archives.local.json.example",
+      "role": "support",
+      "bytes": 71,
+      "sha256": "84c6a62b9caea60aee0c68a4591ce010c519bcad57ecb36e291a1d57ada05fdd",
+      "why": "an example roots file for the command lines' --config option",
+      "record": "changed"
+    },
+    {
+      "path": "tests/__init__.py",
+      "from": "modules/source/agent-log-parser/tests/__init__.py",
+      "role": "package",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "record": "as in the record"
+    },
+    {
+      "path": "quickstart.py",
+      "from": "modules/quickstart/agent-log-parser.py",
+      "role": "example",
+      "bytes": 9409,
+      "sha256": "ebdb6206ff16f79a40d71027021502f62e94c02b45709928a5f29b69cae73910"
+    },
+    {
+      "path": "measured/author_logs.txt",
+      "from": "modules/source/agent-log-parser/measured/author_logs.txt",
+      "role": "measured",
+      "bytes": 7548,
+      "sha256": "ef01f90481aaa937ddc4dfeb630171a7139e9625773a13cf164263d09178a97a",
+      "why": "what the command printed on its author's own Claude Code logs: counts and scores only"
+    },
+    {
+      "path": "tests/test_archive_snapshot.py",
+      "from": "modules/source/agent-log-parser/tests/test_archive_snapshot.py",
+      "role": "test",
+      "bytes": 28241,
+      "sha256": "a41430653a960bc120b518010bb9ec1f1d141d1a8cd1d69fa3d34273b1821709",
+      "record": "changed"
+    },
+    {
+      "path": "tests/test_cc_events.py",
+      "from": "modules/source/agent-log-parser/tests/test_cc_events.py",
+      "role": "test",
+      "bytes": 16225,
+      "sha256": "f54729eaa1da7cec5cf08d7e6e5c3baa1d43474a54263a741b09c87c6ed4276f",
+      "record": "changed"
+    },
+    {
+      "path": "tests/test_codex_events.py",
+      "from": "modules/source/agent-log-parser/tests/test_codex_events.py",
+      "role": "test",
+      "bytes": 14671,
+      "sha256": "08db0138aeba4ee8aa9a203bf270aa8bde2065fa77f5bdae5eb4e71fd4f25b11",
+      "record": "changed"
+    },
+    {
+      "path": "tests/test_derive_labels.py",
+      "from": "modules/source/agent-log-parser/tests/test_derive_labels.py",
+      "role": "test",
+      "bytes": 36511,
+      "sha256": "64075e910734da3b1d47c79f4373cbb0e1454ab6b0d299faeb6868ec676bb2e6",
+      "record": "changed"
+    },
+    {
+      "path": "tests/test_exit_status_report.py",
+      "from": "modules/source/agent-log-parser/tests/test_exit_status_report.py",
+      "role": "test",
+      "bytes": 26136,
+      "sha256": "f274d2f55889c8575d5344078256ec962e34b3cbf94713a9684e4b0842a34a69",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_floor_check.py",
+      "from": "modules/source/agent-log-parser/tests/test_floor_check.py",
+      "role": "test",
+      "bytes": 41298,
+      "sha256": "904f48f1c8b939dd70866bd2a5c630705660f449ad521c814aa0bbb6ba7a2be0",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_label_my_logs.py",
+      "from": "modules/source/agent-log-parser/tests/test_label_my_logs.py",
+      "role": "test",
+      "bytes": 26022,
+      "sha256": "792df9a0d32d4409b19f0e192c5254c1ffaec1adde0c064e87590b6daf53431b",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_limit_pin.py",
+      "from": "modules/source/agent-log-parser/tests/test_limit_pin.py",
+      "role": "test",
+      "bytes": 6768,
+      "sha256": "b61c55d4fc564aa6999cf28a1a5bb1b4f43b86507b3978a5fcaf0ece5513dd15",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_measured.py",
+      "from": "modules/source/agent-log-parser/tests/test_measured.py",
+      "role": "test",
+      "bytes": 10355,
+      "sha256": "ce43c1cae296ce34f61c94542a9dae561f96ad04a674c3f4f68ed2aba0131b43",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_robustness_logs.py",
+      "from": "modules/source/agent-log-parser/tests/test_robustness_logs.py",
+      "role": "test",
+      "bytes": 80401,
+      "sha256": "3f7d3dedcb1ba99e1ec2ef17e2c3205a6e10b5b81be180182233a0c4c55d0720",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_shell_status.py",
+      "from": "modules/source/agent-log-parser/tests/test_shell_status.py",
+      "role": "test",
+      "bytes": 47803,
+      "sha256": "025f1e9c7049c66ded8767654ad95ef1bc5ef1a0f9e52251966b006fb986b374",
+      "record": "new"
+    },
+    {
+      "path": "tests/test_summary.py",
+      "from": "modules/source/agent-log-parser/tests/test_summary.py",
+      "role": "test",
+      "bytes": 16325,
+      "sha256": "472ef1ec263cca9705de80e89ae74f4757c3d7f952a5ecadd95bce792ed3d305",
+      "record": "new"
+    },
+    {
+      "path": "LICENSE",
+      "from": "release/public/LICENSE",
+      "role": "licence",
+      "bytes": 908,
+      "sha256": "80d8594e2cbbf757fbdbe4eda239366aee74984ca05d3dbde17aaa2d7b08d4f5"
+    }
+  ],
+  "generated": [
+    "MANIFEST.json",
+    "README.md",
+    "pytest.ini",
+    "pyproject.toml",
+    "CHANGES.md",
+    "NOTES.md"
+  ],
+  "package": "agent_logs",
+  "pyproject_sha256": "47a763aee8a97d93d5676eb2123f6c2d2460b532caabcb7e1d20257b3a1545db"
+}

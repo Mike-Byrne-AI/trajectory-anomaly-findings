@@ -1,0 +1,53 @@
+# Written by the module builder; the folder's MANIFEST.json pins this file's digest.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lexical-floor"
+dynamic = ["version"]
+description = "A character n-gram baseline for labelled text with whole groups held out, and how much a careless split inflates it"
+readme = "README.md"
+authors = [{name = "Michael Byrne"}, {name = "Claude (AI collaborator)"}]
+license = "MIT-0"
+license-files = ["LICENSE", "lexical_floor/NOTICE"]
+keywords = ["baseline", "text classification", "grouped cross-validation", "data leakage", "AUROC", "character n-grams", "evaluation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.23.2"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+benchmark = ["huggingface_hub", "pandas", "pyarrow", "zstandard"]
+torch = ["torch"]
+
+[project.urls]
+Homepage = "https://mike-byrne-ai.github.io/trajectory-anomaly-findings"
+Repository = "https://github.com/Mike-Byrne-AI/trajectory-anomaly-findings"
+
+[project.scripts]
+lexical-floor = "lexical_floor.floor:main"
+
+[tool.setuptools]
+packages = ["lexical_floor"]
+
+[tool.setuptools.dynamic]
+version = {attr = "lexical_floor.__version__"}
+
+[tool.setuptools.package-data]
+lexical_floor = ["NOTICE", "calibration.json"]

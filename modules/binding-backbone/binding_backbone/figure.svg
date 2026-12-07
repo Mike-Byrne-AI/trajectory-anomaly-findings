@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="Helvetica, Arial, sans-serif">
+<title>One task, two training recipes: which head the answer needs 55 bytes after the tag</title>
+<defs>
+<marker id="head-c0392b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c0392b"/></marker>
+<marker id="head-2980b9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2980b9"/></marker>
+</defs>
+<rect width="880" height="440" fill="#ffffff"/>
+<text x="24" y="28" font-size="14" text-anchor="start" font-weight="bold" fill="#222222">one-gap-55/1337: trained on 55 bytes only</text>
+<text x="24" y="46" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">600 held-out documents at 55 bytes, baseline 0.0141, B 1.3722 nats</text>
+<text x="87" y="64" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">H0</text>
+<text x="145" y="64" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">H1</text>
+<text x="203" y="64" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">H2</text>
+<text x="261" y="64" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">H3</text>
+<text x="319" y="64" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">H4</text>
+<text x="377" y="64" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">H5</text>
+<text x="28" y="89" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">L0</text>
+<text x="28" y="119" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">L1</text>
+<text x="28" y="149" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">L2</text>
+<text x="28" y="179" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">L3</text>
+<rect x="59" y="71" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="87" y="89" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0004</text>
+<rect x="117" y="71" width="56" height="28" fill="#08306b" stroke="#c0392b" stroke-width="2.5"/>
+<text x="145" y="89" font-size="11" text-anchor="middle" font-weight="normal" fill="#ffffff">4.3029</text>
+<rect x="175" y="71" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="203" y="89" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0001</text>
+<rect x="233" y="71" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="261" y="89" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0000</text>
+<rect x="291" y="71" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="319" y="89" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0001</text>
+<rect x="349" y="71" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="377" y="89" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0000</text>
+<rect x="59" y="101" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="87" y="119" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0001</text>
+<rect x="117" y="101" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="145" y="119" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0002</text>
+<rect x="175" y="101" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="203" y="119" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0015</text>
+<rect x="233" y="101" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="261" y="119" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0004</text>
+<rect x="291" y="101" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="319" y="119" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0002</text>
+<rect x="349" y="101" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="377" y="119" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0001</text>
+<rect x="59" y="131" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="87" y="149" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0001</text>
+<rect x="117" y="131" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="145" y="149" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0001</text>
+<rect x="175" y="131" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="203" y="149" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0004</text>
+<rect x="233" y="131" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="261" y="149" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0001</text>
+<rect x="291" y="131" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="319" y="149" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0003</text>
+<rect x="349" y="131" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="377" y="149" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0001</text>
+<rect x="59" y="161" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="87" y="179" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0000</text>
+<rect x="117" y="161" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="145" y="179" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0003</text>
+<rect x="175" y="161" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="203" y="179" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0007</text>
+<rect x="233" y="161" width="56" height="28" fill="#fefeff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="261" y="179" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0119</text>
+<rect x="291" y="161" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="319" y="179" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0000</text>
+<rect x="349" y="161" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="377" y="179" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0005</text>
+<rect x="32" y="330" width="380" height="14" fill="#ececec" stroke="#bbbbbb" stroke-width="0.5"/>
+<rect x="78.6923" y="328" width="6" height="18" fill="#e67e22"/>
+<text x="81.6923" y="362" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">the tag</text>
+<text x="81.6923" y="376" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">byte 8</text>
+<rect x="400.231" y="328" width="6" height="18" fill="#222222"/>
+<text x="406.231" y="362" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">byte 63</text>
+<text x="406.231" y="376" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">before the answer</text>
+<path d="M 403.231 326 Q 242.462 216 81.6923 326" fill="none" stroke="#c0392b" stroke-width="1.8" marker-end="url(#head-c0392b)"/>
+<text x="222" y="252" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">L0H1, in layer 0, looks from the byte before the answer</text>
+<text x="222" y="266" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">straight at the tag: 0.4248 of its attention</text>
+<text x="454" y="28" font-size="14" text-anchor="start" font-weight="bold" fill="#222222">mix/1337: trained on 23, 55, 119, 167 and 235 bytes</text>
+<text x="454" y="46" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">259 held-out documents at 55 bytes, baseline 0.0086, B 1.3776 nats</text>
+<text x="517" y="64" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">H0</text>
+<text x="575" y="64" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">H1</text>
+<text x="633" y="64" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">H2</text>
+<text x="691" y="64" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">H3</text>
+<text x="749" y="64" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">H4</text>
+<text x="807" y="64" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">H5</text>
+<text x="458" y="89" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">L0</text>
+<text x="458" y="119" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">L1</text>
+<text x="458" y="149" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">L2</text>
+<text x="458" y="179" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">L3</text>
+<rect x="489" y="71" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="517" y="89" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0001</text>
+<rect x="547" y="71" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="575" y="89" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0005</text>
+<rect x="605" y="71" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="633" y="89" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0002</text>
+<rect x="663" y="71" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="691" y="89" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0000</text>
+<rect x="721" y="71" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="749" y="89" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0001</text>
+<rect x="779" y="71" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="807" y="89" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0001</text>
+<rect x="489" y="101" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="517" y="119" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0000</text>
+<rect x="547" y="101" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="575" y="119" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0000</text>
+<rect x="605" y="101" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="633" y="119" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0003</text>
+<rect x="663" y="101" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="691" y="119" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0003</text>
+<rect x="721" y="101" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="749" y="119" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0000</text>
+<rect x="779" y="101" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="807" y="119" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0002</text>
+<rect x="489" y="131" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="517" y="149" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0000</text>
+<rect x="547" y="131" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="575" y="149" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0001</text>
+<rect x="605" y="131" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="633" y="149" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0001</text>
+<rect x="663" y="131" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="691" y="149" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0001</text>
+<rect x="721" y="131" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="749" y="149" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0000</text>
+<rect x="779" y="131" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="807" y="149" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0001</text>
+<rect x="489" y="161" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="517" y="179" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0002</text>
+<rect x="547" y="161" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="575" y="179" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0000</text>
+<rect x="605" y="161" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="633" y="179" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0001</text>
+<rect x="663" y="161" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="691" y="179" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">0.0001</text>
+<rect x="721" y="161" width="56" height="28" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.5"/>
+<text x="749" y="179" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">-0.0003</text>
+<rect x="779" y="161" width="56" height="28" fill="#6a82a6" stroke="#c0392b" stroke-width="2.5"/>
+<text x="807" y="179" font-size="11" text-anchor="middle" font-weight="normal" fill="#ffffff">2.5885</text>
+<rect x="462" y="330" width="380" height="14" fill="#ececec" stroke="#bbbbbb" stroke-width="0.5"/>
+<rect x="508.692" y="328" width="6" height="18" fill="#e67e22"/>
+<text x="514.692" y="362" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">the tag</text>
+<text x="514.692" y="376" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">byte 8</text>
+<rect x="532.077" y="328" width="6" height="18" fill="#2980b9"/>
+<text x="532.077" y="362" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">byte 12</text>
+<text x="532.077" y="376" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">a copy of the tag</text>
+<rect x="830.231" y="328" width="6" height="18" fill="#222222"/>
+<text x="836.231" y="362" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">byte 63</text>
+<text x="836.231" y="376" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">before the answer</text>
+<path d="M 833.231 326 Q 684.154 216 535.077 326" fill="none" stroke="#c0392b" stroke-width="1.8" marker-end="url(#head-c0392b)"/>
+<path d="M 535.077 326 Q 523.385 300 511.692 326" fill="none" stroke="#2980b9" stroke-width="1.8" marker-end="url(#head-2980b9)"/>
+<text x="652" y="252" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">L3H5, in layer 3, looks from the byte before the answer</text>
+<text x="652" y="266" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">at byte 12: 0.785 of its attention, and 0.0001 on the tag</text>
+<text x="549.077" y="310" font-size="11" text-anchor="start" font-weight="normal" fill="#2980b9">a head of layer 0 copies the tag there</text>
+<text x="440" y="212" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">Each head knocked out alone at the byte before the answer: the rise in surprisal at the answer, in nats.</text>
+<text x="440" y="226" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">Outlined in red: necessary alone (the rise is at least half of B, what the model knows).</text>
+<text x="440" y="420" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">The strip under each table is one document, byte 0 on the left and the answer on the right; the byte before the answer is 55 bytes after the tag.</text>
+</svg>

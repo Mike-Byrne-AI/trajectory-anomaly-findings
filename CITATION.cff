@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: >-
+  If you use this repository, cite it as below.
+title: "Can a small model's surprise flag an agent going wrong?"
+version: "1.0.0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/Mike-Byrne-AI/trajectory-anomaly-findings"
+license: MIT-0
+authors:
+  - name: "Michael Byrne"
+  - name: "Claude (AI collaborator)"
+keywords:
+  - agent monitoring
+  - lexical baseline
+  - surprisal
+  - byte-level language model
+  - mechanistic interpretability
+  - negative results
+abstract: >-
+  A small research record on whether surprisal from a tiny byte model can flag an AI coding agent's session going wrong. The answer was no: on real logs a simple classifier over counts of character patterns in a tool call's own line predicted which calls were recorded as failed better than the language models tried against it, none of them fine tuned on the label. With a study of how a small transformer carries a long range link.

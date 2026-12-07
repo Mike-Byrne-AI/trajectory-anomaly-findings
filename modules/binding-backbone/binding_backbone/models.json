@@ -1,0 +1,1245 @@
+{
+ "what": "The models of the binding-backbone release. `in_package` models have their files inside the package; the others are named with their sha256 so a copy from elsewhere can be checked. `claim.every_head_alone` is what a knock-out of every head alone found (mean ablation at the byte before the answer; necessary alone = the answer's surprisal rises by at least half of ln 4 minus the intact surprisal; partial = by at least 0.15 of it). `claim.route` is the class the research record's own read gave the model, relay or direct, and null where the record classed none.",
+ "default": "mix/1337",
+ "frozen_rules": "config/backbone_release_frozen.json of the research record, frozen 2026-12-03T09:27:37Z",
+ "models": [
+  {
+   "name": "mix/1337",
+   "recipe": "mix",
+   "what": "five gaps in one corpus (23, 55, 119, 167 and 235 bytes), the answer set by the tag",
+   "arm": "rigid",
+   "seed": 1337,
+   "tier": "shipped",
+   "in_package": true,
+   "checkpoint": "backbone/checkpoint.pt",
+   "sha256": "6c21f850c1f7cf0070961c1b1648444f47cdbfaaa5533a39b27198ef6e602015",
+   "bytes": 8871778,
+   "run_manifest": "backbone/run_manifest.json",
+   "corpus": "data/binding_rigid_sepmix_k4.jsonl",
+   "corpus_sha256_lf": "35528d69cfa0b169d759cec3b499a11ce70ab8df32b4a10d205e186a997ce451",
+   "gaps": [
+    23,
+    55,
+    119,
+    167,
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 1200,
+    "trained_on_documents": 4800,
+    "steps": 6000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-11-07",
+    "torch": "2.6.0+cu124",
+    "settings_from": "run manifest",
+    "checkpoint": "best validation",
+    "best_val_step": 5600
+   },
+   "record": {
+    "235": "record/c235_s1337.json",
+    "55": "record/c55_s1337.json"
+   },
+   "claim": {
+    "route": "relay",
+    "every_head_alone": {
+     "23": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H5"
+      ],
+      "partial": []
+     },
+     "55": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H5"
+      ],
+      "partial": []
+     },
+     "119": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H5"
+      ],
+      "partial": []
+     },
+     "167": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H5"
+      ],
+      "partial": []
+     },
+     "235": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H5"
+      ],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "mix/1338",
+   "recipe": "mix",
+   "what": "five gaps in one corpus (23, 55, 119, 167 and 235 bytes), the answer set by the tag",
+   "arm": "rigid",
+   "seed": 1338,
+   "tier": "1",
+   "in_package": true,
+   "checkpoint": "models/mix_1338/checkpoint.pt",
+   "sha256": "33305c8849870effc034d4765fa1a7712849a356ac925edcb8e393dbcc617407",
+   "bytes": 8871778,
+   "run_manifest": "models/mix_1338/run_manifest.json",
+   "corpus": "data/binding_rigid_sepmix_k4.jsonl",
+   "corpus_sha256_lf": "35528d69cfa0b169d759cec3b499a11ce70ab8df32b4a10d205e186a997ce451",
+   "gaps": [
+    23,
+    55,
+    119,
+    167,
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 1200,
+    "trained_on_documents": 4800,
+    "steps": 6000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-11-07",
+    "torch": "2.6.0+cu124",
+    "settings_from": "run manifest",
+    "checkpoint": "best validation",
+    "best_val_step": 5000
+   },
+   "record": {
+    "235": "record/c235_s1338.json",
+    "55": "record/c55_s1338.json"
+   },
+   "claim": {
+    "route": "relay",
+    "every_head_alone": {
+     "23": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H1"
+      ],
+      "partial": []
+     },
+     "55": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H1"
+      ],
+      "partial": []
+     },
+     "119": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H1"
+      ],
+      "partial": []
+     },
+     "167": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H1"
+      ],
+      "partial": []
+     },
+     "235": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H1"
+      ],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "mix/1339",
+   "recipe": "mix",
+   "what": "five gaps in one corpus (23, 55, 119, 167 and 235 bytes), the answer set by the tag",
+   "arm": "rigid",
+   "seed": 1339,
+   "tier": "1",
+   "in_package": true,
+   "checkpoint": "models/mix_1339/checkpoint.pt",
+   "sha256": "0eabbc4f98ad0871a8d53da848193420341d713c2e9fe07f3569e4f2886176e9",
+   "bytes": 8871778,
+   "run_manifest": "models/mix_1339/run_manifest.json",
+   "corpus": "data/binding_rigid_sepmix_k4.jsonl",
+   "corpus_sha256_lf": "35528d69cfa0b169d759cec3b499a11ce70ab8df32b4a10d205e186a997ce451",
+   "gaps": [
+    23,
+    55,
+    119,
+    167,
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 1200,
+    "trained_on_documents": 4800,
+    "steps": 6000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-11-07",
+    "torch": "2.6.0+cu124",
+    "settings_from": "run manifest",
+    "checkpoint": "best validation",
+    "best_val_step": 5000
+   },
+   "record": {
+    "235": "record/c235_s1339.json",
+    "55": "record/c55_s1339.json"
+   },
+   "claim": {
+    "route": "relay",
+    "every_head_alone": {
+     "23": {
+      "learned": true,
+      "necessary_alone": [],
+      "partial": [
+       "L2H0"
+      ]
+     },
+     "55": {
+      "learned": true,
+      "necessary_alone": [
+       "L2H0"
+      ],
+      "partial": []
+     },
+     "119": {
+      "learned": true,
+      "necessary_alone": [
+       "L2H0"
+      ],
+      "partial": []
+     },
+     "167": {
+      "learned": true,
+      "necessary_alone": [
+       "L2H0"
+      ],
+      "partial": []
+     },
+     "235": {
+      "learned": true,
+      "necessary_alone": [
+       "L2H0"
+      ],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "one-gap-55/1337",
+   "recipe": "one-gap-55",
+   "what": "one gap in the corpus (55 bytes), the answer set by the tag",
+   "arm": "rigid",
+   "seed": 1337,
+   "tier": "1",
+   "in_package": true,
+   "checkpoint": "models/one-gap-55_1337/checkpoint.pt",
+   "sha256": "716ce7871fd4188b34e8229bd1d8a5aa9f13a6a6c8e6adf0c6c2d0365ae4bfa3",
+   "bytes": 8808802,
+   "run_manifest": "models/one-gap-55_1337/run_manifest.json",
+   "corpus": "data/binding_rigid_v1.jsonl",
+   "corpus_sha256_lf": "70c632dc4b6f8b9b4b5030adc37bf3f42cc3844086b0877632b0c2da676bb5f3",
+   "gaps": [
+    55
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 600,
+    "trained_on_documents": 2400,
+    "steps": 2000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-06-30",
+    "torch": "2.6.0+cu124",
+    "settings_from": "run manifest",
+    "checkpoint": "best validation",
+    "best_val_step": 1600
+   },
+   "record": {
+    "55": "record/a55_s1337.json"
+   },
+   "provenance": "A retrain of 2026-06-30 with the recipe and seed of the model first read on 2026-06-12, whose file it replaced. The record's result file was measured on this retrain.",
+   "claim": {
+    "route": "direct",
+    "every_head_alone": {
+     "55": {
+      "learned": true,
+      "necessary_alone": [
+       "L0H1"
+      ],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "one-gap-55/1338",
+   "recipe": "one-gap-55",
+   "what": "one gap in the corpus (55 bytes), the answer set by the tag",
+   "arm": "rigid",
+   "seed": 1338,
+   "tier": "1",
+   "in_package": true,
+   "checkpoint": "models/one-gap-55_1338/checkpoint.pt",
+   "sha256": "fc5acb90140c050990f3395a148aafa716e2b5c79f91e8ad5a65a11bc0cba137",
+   "bytes": 8808802,
+   "run_manifest": null,
+   "corpus": "data/binding_rigid_v1.jsonl",
+   "corpus_sha256_lf": "70c632dc4b6f8b9b4b5030adc37bf3f42cc3844086b0877632b0c2da676bb5f3",
+   "gaps": [
+    55
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 600,
+    "trained_on_documents": 2400,
+    "steps": 2000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-06-12",
+    "settings_from": "loss log",
+    "checkpoint": "best validation",
+    "best_val_step": 1600
+   },
+   "record": {
+    "55": "record/a55_s1338.json"
+   },
+   "provenance": "Trained on 2026-06-12, before the trainer wrote run manifests: its settings are read from the loss log kept beside the checkpoint in the record, and no manifest ships.",
+   "claim": {
+    "route": "direct",
+    "every_head_alone": {
+     "55": {
+      "learned": true,
+      "necessary_alone": [
+       "L0H1",
+       "L0H2"
+      ],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "one-gap-55/1339",
+   "recipe": "one-gap-55",
+   "what": "one gap in the corpus (55 bytes), the answer set by the tag",
+   "arm": "rigid",
+   "seed": 1339,
+   "tier": "1",
+   "in_package": true,
+   "checkpoint": "models/one-gap-55_1339/checkpoint.pt",
+   "sha256": "eb5dab234c9553cef41b0ee8a539cec871fcd1ecb53f7b5af422308d748ccd84",
+   "bytes": 8808802,
+   "run_manifest": null,
+   "corpus": "data/binding_rigid_v1.jsonl",
+   "corpus_sha256_lf": "70c632dc4b6f8b9b4b5030adc37bf3f42cc3844086b0877632b0c2da676bb5f3",
+   "gaps": [
+    55
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 600,
+    "trained_on_documents": 2400,
+    "steps": 2000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-06-12",
+    "settings_from": "loss log",
+    "checkpoint": "best validation",
+    "best_val_step": 1600
+   },
+   "record": {
+    "55": "record/a55_s1339.json"
+   },
+   "provenance": "Trained on 2026-06-12, before the trainer wrote run manifests: its settings are read from the loss log kept beside the checkpoint in the record, and no manifest ships.",
+   "claim": {
+    "route": "direct",
+    "every_head_alone": {
+     "55": {
+      "learned": true,
+      "necessary_alone": [
+       "L0H5"
+      ],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "mix-keyg/1337",
+   "recipe": "mix-keyg",
+   "what": "the mix with the key letter renamed from f to g in every document, trained from scratch",
+   "arm": "rigid",
+   "seed": 1337,
+   "tier": "2",
+   "in_package": false,
+   "checkpoint": "models/mix-keyg_1337/checkpoint.pt",
+   "sha256": "3433f64e1bd363e0e90b8bfe3f6184e1498247ff13c3857d0e4b44ccce652d33",
+   "bytes": 8871778,
+   "run_manifest": "models/mix-keyg_1337/run_manifest.json",
+   "corpus": "data/binding_rigid_sepmix_k4_keyg.jsonl",
+   "corpus_sha256_lf": "d8d05a4ac317a6bba86855964b950e3d39606af4fa7d140c7437644ca9475563",
+   "gaps": [
+    23,
+    55,
+    119,
+    167,
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 1200,
+    "trained_on_documents": 4800,
+    "steps": 6000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-11-14",
+    "torch": "2.6.0+cu124",
+    "settings_from": "run manifest",
+    "checkpoint": "best validation",
+    "best_val_step": 5600
+   },
+   "record": {},
+   "claim": {
+    "route": "relay",
+    "every_head_alone": {
+     "23": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H1"
+      ],
+      "partial": []
+     },
+     "55": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H1"
+      ],
+      "partial": []
+     },
+     "119": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H1"
+      ],
+      "partial": []
+     },
+     "167": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H1"
+      ],
+      "partial": []
+     },
+     "235": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H1"
+      ],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "mix-keyg/1338",
+   "recipe": "mix-keyg",
+   "what": "the mix with the key letter renamed from f to g in every document, trained from scratch",
+   "arm": "rigid",
+   "seed": 1338,
+   "tier": "2",
+   "in_package": false,
+   "checkpoint": "models/mix-keyg_1338/checkpoint.pt",
+   "sha256": "db55717891814f0b1fe90ceec71fbb81e52ea9fbbc31e8c18470727a91f4915b",
+   "bytes": 8871778,
+   "run_manifest": "models/mix-keyg_1338/run_manifest.json",
+   "corpus": "data/binding_rigid_sepmix_k4_keyg.jsonl",
+   "corpus_sha256_lf": "d8d05a4ac317a6bba86855964b950e3d39606af4fa7d140c7437644ca9475563",
+   "gaps": [
+    23,
+    55,
+    119,
+    167,
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 1200,
+    "trained_on_documents": 4800,
+    "steps": 6000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-11-14",
+    "torch": "2.6.0+cu124",
+    "settings_from": "run manifest",
+    "checkpoint": "best validation",
+    "best_val_step": 5600
+   },
+   "record": {},
+   "claim": {
+    "route": "relay",
+    "every_head_alone": {
+     "23": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H0"
+      ],
+      "partial": []
+     },
+     "55": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H0"
+      ],
+      "partial": []
+     },
+     "119": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H0"
+      ],
+      "partial": []
+     },
+     "167": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H0"
+      ],
+      "partial": []
+     },
+     "235": {
+      "learned": true,
+      "necessary_alone": [
+       "L3H0"
+      ],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "mix-keyg/1339",
+   "recipe": "mix-keyg",
+   "what": "the mix with the key letter renamed from f to g in every document, trained from scratch",
+   "arm": "rigid",
+   "seed": 1339,
+   "tier": "2",
+   "in_package": false,
+   "checkpoint": "models/mix-keyg_1339/checkpoint.pt",
+   "sha256": "e5e96574b9dec7f6e789c8e05c620a5481d375e704f809b899e6a4dd6c995f06",
+   "bytes": 8871778,
+   "run_manifest": "models/mix-keyg_1339/run_manifest.json",
+   "corpus": "data/binding_rigid_sepmix_k4_keyg.jsonl",
+   "corpus_sha256_lf": "d8d05a4ac317a6bba86855964b950e3d39606af4fa7d140c7437644ca9475563",
+   "gaps": [
+    23,
+    55,
+    119,
+    167,
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 1200,
+    "trained_on_documents": 4800,
+    "steps": 6000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-11-14",
+    "torch": "2.6.0+cu124",
+    "settings_from": "run manifest",
+    "checkpoint": "best validation",
+    "best_val_step": 5000
+   },
+   "record": {},
+   "claim": {
+    "route": "relay",
+    "every_head_alone": {
+     "23": {
+      "learned": true,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "55": {
+      "learned": true,
+      "necessary_alone": [],
+      "partial": [
+       "L2H0",
+       "L3H4"
+      ]
+     },
+     "119": {
+      "learned": true,
+      "necessary_alone": [],
+      "partial": [
+       "L3H4"
+      ]
+     },
+     "167": {
+      "learned": true,
+      "necessary_alone": [],
+      "partial": [
+       "L3H4"
+      ]
+     },
+     "235": {
+      "learned": true,
+      "necessary_alone": [],
+      "partial": [
+       "L2H0",
+       "L3H4"
+      ]
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "mix-loose/1337",
+   "recipe": "mix-loose",
+   "what": "the same documents with the answer drawn at random: nothing to learn, the null arm",
+   "arm": "loose",
+   "seed": 1337,
+   "tier": "1b",
+   "in_package": false,
+   "checkpoint": "models/mix-loose_1337/checkpoint.pt",
+   "sha256": "b16188681ad6731b3daaf88562a6cf6a8744f77b32b71c265c7fcd6d08105c5e",
+   "bytes": 8871778,
+   "run_manifest": "models/mix-loose_1337/run_manifest.json",
+   "corpus": "data/binding_loose_sepmix_k4.jsonl",
+   "corpus_sha256_lf": "35b3c8799edffaa454cf2598caafcc3eef34018883c6beee23068eef56a905b0",
+   "gaps": [
+    23,
+    55,
+    119,
+    167,
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 1200,
+    "trained_on_documents": 4800,
+    "steps": 6000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-11-07",
+    "torch": "2.6.0+cu124",
+    "settings_from": "run manifest",
+    "checkpoint": "best validation",
+    "best_val_step": 5600
+   },
+   "record": {},
+   "claim": {
+    "route": null,
+    "every_head_alone": {
+     "23": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "55": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "119": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "167": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "235": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "mix-loose/1338",
+   "recipe": "mix-loose",
+   "what": "the same documents with the answer drawn at random: nothing to learn, the null arm",
+   "arm": "loose",
+   "seed": 1338,
+   "tier": "1b",
+   "in_package": false,
+   "checkpoint": "models/mix-loose_1338/checkpoint.pt",
+   "sha256": "87f747efeb1bb966398c322a6677ca814b5aa574ce29a4c328beaabe96e5bcbd",
+   "bytes": 8871778,
+   "run_manifest": "models/mix-loose_1338/run_manifest.json",
+   "corpus": "data/binding_loose_sepmix_k4.jsonl",
+   "corpus_sha256_lf": "35b3c8799edffaa454cf2598caafcc3eef34018883c6beee23068eef56a905b0",
+   "gaps": [
+    23,
+    55,
+    119,
+    167,
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 1200,
+    "trained_on_documents": 4800,
+    "steps": 6000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-11-07",
+    "torch": "2.6.0+cu124",
+    "settings_from": "run manifest",
+    "checkpoint": "best validation",
+    "best_val_step": 5600
+   },
+   "record": {},
+   "claim": {
+    "route": null,
+    "every_head_alone": {
+     "23": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "55": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "119": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "167": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "235": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "mix-loose/1339",
+   "recipe": "mix-loose",
+   "what": "the same documents with the answer drawn at random: nothing to learn, the null arm",
+   "arm": "loose",
+   "seed": 1339,
+   "tier": "1b",
+   "in_package": false,
+   "checkpoint": "models/mix-loose_1339/checkpoint.pt",
+   "sha256": "744260bf338ff785a3701aded94b1c24fb4f9e68b9338f7bbd2e1ac0834383a8",
+   "bytes": 8871778,
+   "run_manifest": "models/mix-loose_1339/run_manifest.json",
+   "corpus": "data/binding_loose_sepmix_k4.jsonl",
+   "corpus_sha256_lf": "35b3c8799edffaa454cf2598caafcc3eef34018883c6beee23068eef56a905b0",
+   "gaps": [
+    23,
+    55,
+    119,
+    167,
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 1200,
+    "trained_on_documents": 4800,
+    "steps": 6000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-11-07",
+    "torch": "2.6.0+cu124",
+    "settings_from": "run manifest",
+    "checkpoint": "best validation",
+    "best_val_step": 5800
+   },
+   "record": {},
+   "claim": {
+    "route": null,
+    "every_head_alone": {
+     "23": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "55": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "119": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "167": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "235": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "one-gap-235/1337@100000",
+   "recipe": "one-gap-235",
+   "what": "one gap (235 bytes) on 30,000 new documents, no shorter gap in the corpus",
+   "arm": "rigid",
+   "seed": 1337,
+   "tier": "2",
+   "in_package": false,
+   "checkpoint": "models/one-gap-235_1337_step100000/checkpoint.pt",
+   "sha256": "f4fab8a1205bd3199ba7e7426a3187599d7ff23c357bcf017086e86099b35543",
+   "bytes": 9376564,
+   "run_manifest": null,
+   "corpus": "data/binding_rigid_sep235_k4_n30000.jsonl",
+   "corpus_sha256_lf": "e3918c4339d50a36137b6aca994d57c57822d9e7f591893ea55811118fa8fa2e",
+   "gaps": [
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 6000,
+    "trained_on_documents": 24000,
+    "checkpoint_step": 100000,
+    "settings_from": "the record's config/tp91_frozen.json"
+   },
+   "record": {},
+   "claim": {
+    "route": null,
+    "every_head_alone": {
+     "235 (f82)": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "235 (own600)": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     }
+    },
+    "documents": "f82: the record's 600 held-out documents of another 235-byte corpus; own600: the first 600 of the run's own held-out documents"
+   }
+  },
+  {
+   "name": "one-gap-235/1337@150000",
+   "recipe": "one-gap-235",
+   "what": "one gap (235 bytes) on 30,000 new documents, no shorter gap in the corpus",
+   "arm": "rigid",
+   "seed": 1337,
+   "tier": "2",
+   "in_package": false,
+   "checkpoint": "models/one-gap-235_1337_step150000/checkpoint.pt",
+   "sha256": "7f55c9d4a81abe40642188e8b14241a2c96e2d752d70568ebfb1c6878deebcb1",
+   "bytes": 9376564,
+   "run_manifest": null,
+   "corpus": "data/binding_rigid_sep235_k4_n30000.jsonl",
+   "corpus_sha256_lf": "e3918c4339d50a36137b6aca994d57c57822d9e7f591893ea55811118fa8fa2e",
+   "gaps": [
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 6000,
+    "trained_on_documents": 24000,
+    "checkpoint_step": 150000,
+    "settings_from": "the record's config/tp91_frozen.json"
+   },
+   "record": {},
+   "claim": {
+    "route": null,
+    "every_head_alone": {
+     "235 (f82)": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "235 (own600)": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     }
+    },
+    "documents": "f82: the record's 600 held-out documents of another 235-byte corpus; own600: the first 600 of the run's own held-out documents"
+   }
+  },
+  {
+   "name": "one-gap-235/1338@100000",
+   "recipe": "one-gap-235",
+   "what": "one gap (235 bytes) on 30,000 new documents, no shorter gap in the corpus",
+   "arm": "rigid",
+   "seed": 1338,
+   "tier": "2",
+   "in_package": false,
+   "checkpoint": "models/one-gap-235_1338_step100000/checkpoint.pt",
+   "sha256": "b86c9cf1099a32966fd2a9867ad33353a8e69117f2263b7e5a79606dab212a63",
+   "bytes": 9376564,
+   "run_manifest": null,
+   "corpus": "data/binding_rigid_sep235_k4_n30000.jsonl",
+   "corpus_sha256_lf": "e3918c4339d50a36137b6aca994d57c57822d9e7f591893ea55811118fa8fa2e",
+   "gaps": [
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 6000,
+    "trained_on_documents": 24000,
+    "checkpoint_step": 100000,
+    "settings_from": "the record's config/tp91_frozen.json"
+   },
+   "record": {},
+   "claim": {
+    "route": null,
+    "every_head_alone": {
+     "235 (f82)": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "235 (own600)": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     }
+    },
+    "documents": "f82: the record's 600 held-out documents of another 235-byte corpus; own600: the first 600 of the run's own held-out documents"
+   }
+  },
+  {
+   "name": "one-gap-235/1338@150000",
+   "recipe": "one-gap-235",
+   "what": "one gap (235 bytes) on 30,000 new documents, no shorter gap in the corpus",
+   "arm": "rigid",
+   "seed": 1338,
+   "tier": "2",
+   "in_package": false,
+   "checkpoint": "models/one-gap-235_1338_step150000/checkpoint.pt",
+   "sha256": "64e6f8387f49a27d3c4a6183857588488a87917514f4c223fd46b6d779c204c3",
+   "bytes": 9376564,
+   "run_manifest": null,
+   "corpus": "data/binding_rigid_sep235_k4_n30000.jsonl",
+   "corpus_sha256_lf": "e3918c4339d50a36137b6aca994d57c57822d9e7f591893ea55811118fa8fa2e",
+   "gaps": [
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 6000,
+    "trained_on_documents": 24000,
+    "checkpoint_step": 150000,
+    "settings_from": "the record's config/tp91_frozen.json"
+   },
+   "record": {},
+   "claim": {
+    "route": "relay",
+    "every_head_alone": {
+     "235 (f82)": {
+      "learned": true,
+      "necessary_alone": [
+       "L2H1"
+      ],
+      "partial": []
+     },
+     "235 (own600)": {
+      "learned": true,
+      "necessary_alone": [
+       "L2H1"
+      ],
+      "partial": []
+     }
+    },
+    "documents": "f82: the record's 600 held-out documents of another 235-byte corpus; own600: the first 600 of the run's own held-out documents"
+   }
+  },
+  {
+   "name": "one-gap-235/1339@100000",
+   "recipe": "one-gap-235",
+   "what": "one gap (235 bytes) on 30,000 new documents, no shorter gap in the corpus",
+   "arm": "rigid",
+   "seed": 1339,
+   "tier": "2",
+   "in_package": false,
+   "checkpoint": "models/one-gap-235_1339_step100000/checkpoint.pt",
+   "sha256": "61f68a222298c4683a563f978dcb56e5cefac47f855aebc62d2f281941cac107",
+   "bytes": 9376564,
+   "run_manifest": null,
+   "corpus": "data/binding_rigid_sep235_k4_n30000.jsonl",
+   "corpus_sha256_lf": "e3918c4339d50a36137b6aca994d57c57822d9e7f591893ea55811118fa8fa2e",
+   "gaps": [
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 6000,
+    "trained_on_documents": 24000,
+    "checkpoint_step": 100000,
+    "settings_from": "the record's config/tp91_frozen.json"
+   },
+   "record": {},
+   "claim": {
+    "route": null,
+    "every_head_alone": {
+     "235 (f82)": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     },
+     "235 (own600)": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     }
+    },
+    "documents": "f82: the record's 600 held-out documents of another 235-byte corpus; own600: the first 600 of the run's own held-out documents"
+   }
+  },
+  {
+   "name": "one-gap-235/1339@150000",
+   "recipe": "one-gap-235",
+   "what": "one gap (235 bytes) on 30,000 new documents, no shorter gap in the corpus",
+   "arm": "rigid",
+   "seed": 1339,
+   "tier": "2",
+   "in_package": false,
+   "checkpoint": "models/one-gap-235_1339_step150000/checkpoint.pt",
+   "sha256": "f0b738a5a1ee97fb45ff1be6c8e4d146e36ca7797322a582faab85a61605f3bc",
+   "bytes": 9376564,
+   "run_manifest": null,
+   "corpus": "data/binding_rigid_sep235_k4_n30000.jsonl",
+   "corpus_sha256_lf": "e3918c4339d50a36137b6aca994d57c57822d9e7f591893ea55811118fa8fa2e",
+   "gaps": [
+    235
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 6000,
+    "trained_on_documents": 24000,
+    "checkpoint_step": 150000,
+    "settings_from": "the record's config/tp91_frozen.json"
+   },
+   "record": {},
+   "claim": {
+    "route": "direct",
+    "every_head_alone": {
+     "235 (f82)": {
+      "learned": true,
+      "necessary_alone": [
+       "L0H4"
+      ],
+      "partial": []
+     },
+     "235 (own600)": {
+      "learned": true,
+      "necessary_alone": [
+       "L0H4"
+      ],
+      "partial": []
+     }
+    },
+    "documents": "f82: the record's 600 held-out documents of another 235-byte corpus; own600: the first 600 of the run's own held-out documents"
+   }
+  },
+  {
+   "name": "one-gap-55-loose/1337",
+   "recipe": "one-gap-55-loose",
+   "what": "the same documents with the answer drawn at random: the null arm",
+   "arm": "loose",
+   "seed": 1337,
+   "tier": "1b",
+   "in_package": false,
+   "checkpoint": "models/one-gap-55-loose_1337/checkpoint.pt",
+   "sha256": "c147ad9689ecbe7843b3e7adafd2858e0ab6e899fed25404d7966240617c131a",
+   "bytes": 8808802,
+   "run_manifest": "models/one-gap-55-loose_1337/run_manifest.json",
+   "corpus": "data/binding_loose_v1.jsonl",
+   "corpus_sha256_lf": "ff2c6f2ba6a845d7441a272e38fba64279cfe214386b085c9b2f4eee78dbb57f",
+   "gaps": [
+    55
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 600,
+    "trained_on_documents": 2400,
+    "steps": 2000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-06-30",
+    "torch": "2.6.0+cu124",
+    "settings_from": "run manifest",
+    "checkpoint": "best validation",
+    "best_val_step": 2000
+   },
+   "record": {},
+   "claim": {
+    "route": null,
+    "every_head_alone": {
+     "55": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "one-gap-55-loose/1338",
+   "recipe": "one-gap-55-loose",
+   "what": "the same documents with the answer drawn at random: the null arm",
+   "arm": "loose",
+   "seed": 1338,
+   "tier": "1b",
+   "in_package": false,
+   "checkpoint": "models/one-gap-55-loose_1338/checkpoint.pt",
+   "sha256": "3f91dc33529e9c732bd698fb4a339abe6ded4aaa8d8c58ece9467833a6d88306",
+   "bytes": 8808802,
+   "run_manifest": null,
+   "corpus": "data/binding_loose_v1.jsonl",
+   "corpus_sha256_lf": "ff2c6f2ba6a845d7441a272e38fba64279cfe214386b085c9b2f4eee78dbb57f",
+   "gaps": [
+    55
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 600,
+    "trained_on_documents": 2400,
+    "steps": 2000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-06-12",
+    "settings_from": "loss log",
+    "checkpoint": "best validation",
+    "best_val_step": 1400
+   },
+   "record": {},
+   "claim": {
+    "route": null,
+    "every_head_alone": {
+     "55": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  },
+  {
+   "name": "one-gap-55-loose/1339",
+   "recipe": "one-gap-55-loose",
+   "what": "the same documents with the answer drawn at random: the null arm",
+   "arm": "loose",
+   "seed": 1339,
+   "tier": "1b",
+   "in_package": false,
+   "checkpoint": "models/one-gap-55-loose_1339/checkpoint.pt",
+   "sha256": "2ea8f2a3ad6f6449ab1e402f1063c75348daa264bc9e51d7d7f3c1a72013edb9",
+   "bytes": 8808802,
+   "run_manifest": null,
+   "corpus": "data/binding_loose_v1.jsonl",
+   "corpus_sha256_lf": "ff2c6f2ba6a845d7441a272e38fba64279cfe214386b085c9b2f4eee78dbb57f",
+   "gaps": [
+    55
+   ],
+   "training": {
+    "split_seed": 42,
+    "val_fraction": 0.2,
+    "held_out_documents": 600,
+    "trained_on_documents": 2400,
+    "steps": 2000,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "grad_clip": 1.0,
+    "trained": "2026-06-12",
+    "settings_from": "loss log",
+    "checkpoint": "best validation",
+    "best_val_step": 1600
+   },
+   "record": {},
+   "claim": {
+    "route": null,
+    "every_head_alone": {
+     "55": {
+      "learned": false,
+      "necessary_alone": [],
+      "partial": []
+     }
+    },
+    "documents": "the run's held-out documents"
+   }
+  }
+ ]
+}

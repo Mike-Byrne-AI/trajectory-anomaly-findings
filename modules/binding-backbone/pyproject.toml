@@ -1,0 +1,46 @@
+# Written by the module builder; the folder's MANIFEST.json pins this file's digest.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "binding-backbone"
+dynamic = ["version"]
+description = "Six small trained transformers that carry one letter across a document by two different routes, with tools to knock out a head or an MLP, patch in another document's value and see what a head reads"
+readme = "README.md"
+authors = [{name = "Michael Byrne"}, {name = "Claude (AI collaborator)"}]
+license = "MIT-0"
+license-files = ["LICENSE"]
+keywords = ["mechanistic interpretability", "transformer", "attention heads", "ablation", "activation patching", "path patching", "circuits"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.23.2", "torch>=2.0"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://mike-byrne-ai.github.io/trajectory-anomaly-findings"
+Repository = "https://github.com/Mike-Byrne-AI/trajectory-anomaly-findings"
+
+[tool.setuptools]
+packages = ["binding_backbone"]
+
+[tool.setuptools.dynamic]
+version = {attr = "binding_backbone.__version__"}
+
+[tool.setuptools.package-data]
+binding_backbone = ["backbone/*", "data/*", "figure.svg", "models.json", "models/mix_1338/*", "models/mix_1339/*", "models/one-gap-55_1337/*", "models/one-gap-55_1338/*", "models/one-gap-55_1339/*", "record/*"]
