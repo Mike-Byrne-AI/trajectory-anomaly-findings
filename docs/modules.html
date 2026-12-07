@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="style.css">
 <script src="site.js"></script>
 </head>
-<body data-commit="39d12a1ddff2" data-page="modules.html">
+<body data-commit="af916d503419" data-page="modules.html">
 <a class="skip-link" href="#main">Skip to content</a>
 <nav class="rail" aria-label="Pages">
  <ul><li><a href="index.html">Overview</a></li><li><a href="findings.html">Findings</a></li><li><a href="limits.html">Limits</a></li><li><a href="modules.html" aria-current="page">Modules</a></li><li><a href="glossary.html">Glossary</a></li></ul>
@@ -69,12 +69,14 @@ cd lexical-floor
 python -m pip install &quot;.[test]&quot;
 python -m pytest
 python quickstart.py</pre><details class="cmd"><summary>Or fetch it with one command</summary><p class="getlead fetchlead">One command makes the folder <code>lexical-floor</code> inside the folder your terminal is in. It downloads the zip, checks it against the digest above, and writes nothing unless the digest matches and the folder is new. Paste it into bash or Windows PowerShell; it has not been run in zsh.</p><p class="copyrow"><button class="copy" type="button" data-copy="fetch-lexical-floor" hidden>Copy the command</button></p><pre class="cite code" id="fetch-lexical-floor">python -c &quot;
-import hashlib, io, pathlib, sys, urllib.request, zipfile
+import hashlib, io, pathlib, ssl, sys, urllib.request, zipfile
 url = &#x27;https://mike-byrne-ai.github.io/trajectory-anomaly-findings/modules/lexical-floor.zip&#x27;
 want = &#x27;48dbaebcf87734c8bf9759bc84b947342cfc4a64c2bd3e53cfd67024e97fa746&#x27;
 out = pathlib.Path(&#x27;lexical-floor&#x27;)
 if out.exists(): sys.exit(str(out) + &#x27; already exists here; nothing written&#x27;)
-data = urllib.request.urlopen(url).read()
+tls = ssl.create_default_context()
+tls.verify_flags |= ssl.VERIFY_X509_PARTIAL_CHAIN
+data = urllib.request.urlopen(url, context=tls).read()
 got = hashlib.sha256(data).hexdigest()
 if not got == want: sys.exit(&#x27;digest mismatch, nothing written: &#x27; + got)
 zipfile.ZipFile(io.BytesIO(data)).extractall(&#x27;.&#x27;)
@@ -285,12 +287,14 @@ cd agent-log-parser
 python -m pip install &quot;.[test]&quot;
 python -m pytest
 python quickstart.py</pre><details class="cmd"><summary>Or fetch it with one command</summary><p class="getlead fetchlead">One command makes the folder <code>agent-log-parser</code> inside the folder your terminal is in. It downloads the zip, checks it against the digest above, and writes nothing unless the digest matches and the folder is new. Paste it into bash or Windows PowerShell; it has not been run in zsh.</p><p class="copyrow"><button class="copy" type="button" data-copy="fetch-agent-log-parser" hidden>Copy the command</button></p><pre class="cite code" id="fetch-agent-log-parser">python -c &quot;
-import hashlib, io, pathlib, sys, urllib.request, zipfile
+import hashlib, io, pathlib, ssl, sys, urllib.request, zipfile
 url = &#x27;https://mike-byrne-ai.github.io/trajectory-anomaly-findings/modules/agent-log-parser.zip&#x27;
 want = &#x27;db4f9190f2fde6df58791acdf702868400c10eac344055c81c3ebab14e1ac9b7&#x27;
 out = pathlib.Path(&#x27;agent-log-parser&#x27;)
 if out.exists(): sys.exit(str(out) + &#x27; already exists here; nothing written&#x27;)
-data = urllib.request.urlopen(url).read()
+tls = ssl.create_default_context()
+tls.verify_flags |= ssl.VERIFY_X509_PARTIAL_CHAIN
+data = urllib.request.urlopen(url, context=tls).read()
 got = hashlib.sha256(data).hexdigest()
 if not got == want: sys.exit(&#x27;digest mismatch, nothing written: &#x27; + got)
 zipfile.ZipFile(io.BytesIO(data)).extractall(&#x27;.&#x27;)
@@ -565,12 +569,14 @@ cd binding-backbone
 python -m pip install &quot;.[test]&quot;
 python -m pytest
 python quickstart.py</pre><details class="cmd"><summary>Or fetch it with one command</summary><p class="getlead fetchlead">One command makes the folder <code>binding-backbone</code> inside the folder your terminal is in. It downloads the zip, checks it against the digest above, and writes nothing unless the digest matches and the folder is new. Paste it into bash or Windows PowerShell; it has not been run in zsh.</p><p class="copyrow"><button class="copy" type="button" data-copy="fetch-binding-backbone" hidden>Copy the command</button></p><pre class="cite code" id="fetch-binding-backbone">python -c &quot;
-import hashlib, io, pathlib, sys, urllib.request, zipfile
+import hashlib, io, pathlib, ssl, sys, urllib.request, zipfile
 url = &#x27;https://github.com/Mike-Byrne-AI/trajectory-anomaly-findings/releases/download/v1.0.0/binding-backbone.zip&#x27;
 want = &#x27;17c5015e8ace1811ac30d2c0726a4a0aa3c9f08f646ce21a7e635053d4b8bdc9&#x27;
 out = pathlib.Path(&#x27;binding-backbone&#x27;)
 if out.exists(): sys.exit(str(out) + &#x27; already exists here; nothing written&#x27;)
-data = urllib.request.urlopen(url).read()
+tls = ssl.create_default_context()
+tls.verify_flags |= ssl.VERIFY_X509_PARTIAL_CHAIN
+data = urllib.request.urlopen(url, context=tls).read()
 got = hashlib.sha256(data).hexdigest()
 if not got == want: sys.exit(&#x27;digest mismatch, nothing written: &#x27; + got)
 zipfile.ZipFile(io.BytesIO(data)).extractall(&#x27;.&#x27;)
@@ -1543,7 +1549,7 @@ follow = the share of documents answered with the OTHER donor&#x27;s letter, mea
 </div></section>
 </main>
 <footer class="wide" id="foot">
-<p class="cite-line">Built from the private record at commit 39d12a1ddff2.</p>
+<p class="cite-line">Built from the private record at commit af916d503419.</p>
 <p style="margin-top:10px">The plain words, the section intros and the reading guide are these pages&#x27; own wording, not the record&#x27;s; they add no measurement and carry no chip. The look is the one chosen for the specdec findings site. Built with the help of Claude.</p>
 </footer>
 <p class="sr-only" id="copy-status" aria-live="polite"></p>

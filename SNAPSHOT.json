@@ -1,7 +1,7 @@
 {
  "name": "trajectory-anomaly-findings",
  "record": "trajectory-anomaly (a private repository)",
- "record_commit": "39d12a1ddff26d0bda0245deea4b36bed2f7bda1",
+ "record_commit": "af916d503419c9666ad6e105ab9fdf0d5af4ec91",
  "made_on": "2026-12-07",
  "files": [
   {
@@ -27,7 +27,7 @@
   {
    "path": "README.md",
    "bytes": 10672,
-   "sha256": "3a2e8630ac04aa4095bd36fb9c3302e189c2a47b0e15c8f32ef2f680fcf7e76f"
+   "sha256": "50fe8817cd1f245b6a02930a1831c1a1460fb5ca7ab16f8a0558ef66af494cff"
   },
   {
    "path": "docs/.nojekyll",
@@ -47,12 +47,12 @@
   {
    "path": "docs/findings.html",
    "bytes": 108860,
-   "sha256": "0ad2469e3b2d5219abbb3372d160b7aa2819eb26b9d8299444e8c3b189b81b75"
+   "sha256": "239872d0bddbbd015caccac9e94f09b9f2706082ec774ed83633004c10acddac"
   },
   {
    "path": "docs/findings.json",
    "bytes": 49123,
-   "sha256": "445b071a07252616fb979b478f7f246575ae3f859937b712c490c0aba10faaba"
+   "sha256": "3055fa200c6ca18b161575551ffa858c5beb09cbd46b9a3e5408e44bb4223af3"
   },
   {
    "path": "docs/fonts/STIXTwoText-OFL.txt",
@@ -82,22 +82,22 @@
   {
    "path": "docs/glossary.html",
    "bytes": 12942,
-   "sha256": "75cf508d0965fe246080b02279d4be4ee31ed8b35343e3b589f1f036389e0567"
+   "sha256": "661361dc2fa3aa60048406a0f49f5ee427694b9e4ea62be18fe159a3bbe3b33e"
   },
   {
    "path": "docs/index.html",
    "bytes": 99636,
-   "sha256": "fa69f24f4de6fc51beaa32fd522c02aa042b9980a22156e5764a38f6f603ca68"
+   "sha256": "9bd7024b04fc11c5169b31b26ebdfb246116f7212956d06ec5fd5f97ceb29131"
   },
   {
    "path": "docs/limits.html",
    "bytes": 28426,
-   "sha256": "924961f86b411a2af0389f37d9836cdaabd7cde1f5d93c3feb0a8e738c5af1c2"
+   "sha256": "d9d2cd072448b27f179f2aac511b17a1cde71f9041941938c8da959106e71e9a"
   },
   {
    "path": "docs/modules.html",
-   "bytes": 355778,
-   "sha256": "68f08ad87d63e0c5e13ce33f308821bb6c3892f303e182a4075785d092f8de57"
+   "bytes": 356087,
+   "sha256": "8e1fa59320917c393da4ee09c63a191b12e695e84bb077d51715ba14accab508"
   },
   {
    "path": "docs/modules/agent-log-parser.zip",
@@ -112,7 +112,7 @@
   {
    "path": "docs/quotes.json",
    "bytes": 169694,
-   "sha256": "31cf43212fa8766f25393d067f7b30cc5744be5c92c31937e8c779c1e77c388d"
+   "sha256": "3941917fb8487b9eb95ec3b011c231969b25aff90e2c34196a621c4b6062de54"
   },
   {
    "path": "docs/site.js",

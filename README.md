@@ -14,7 +14,7 @@ not quote and the real agent session logs it measured are not in this repository
 Read them at https://mike-byrne-ai.github.io/trajectory-anomaly-findings/, or open `docs/index.html` in a browser. 37 of the record's 126 findings are on the pages, in the record's own
 words, with the addenda filed under them. Each quoted passage carries a label with the file it was copied from,
 the line, and the first twelve hex digits of that file's sha256. Every file a label names is in `record/`, at
-the same path, as the record's git stores it at commit `39d12a1ddff2`, so a label can be followed to the line.
+the same path, as the record's git stores it at commit `af916d503419`, so a label can be followed to the line.
 `docs/quotes.json` lists every quote with its file, its lines and its text, and `verify.py` checks each one.
 A file named inside quoted text that is not in `record/` is a file of the private record. In `FINDINGS.md`, which no label names, a link to a file that is not in `record/` is reduced to its text; nothing else in it differs from the record.
 
@@ -92,7 +92,7 @@ A script in the private record builds the pages, copies the quoted files and the
 `SNAPSHOT.json`, and runs `verify.py` on the result. This repository is that script's output and is not
 edited by hand: a correction is made in the record and the repository is cut again.
 
-Made on 2026-12-07 from record commit `39d12a1ddff2`. Built with the help of Claude.
+Made on 2026-12-07 from record commit `af916d503419`. Built with the help of Claude.
 
 Michael Byrne's website: https://michaelbyrne.dev
 
