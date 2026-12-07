@@ -6,6 +6,7 @@ version: "1.0.0"
 date-released: "2026-12-07"
 repository-code: "https://github.com/Mike-Byrne-AI/trajectory-anomaly-findings"
 license: MIT-0
+doi: "10.5281/zenodo.24928601"
 authors:
   - name: "Michael Byrne"
   - name: "Claude (AI collaborator)"

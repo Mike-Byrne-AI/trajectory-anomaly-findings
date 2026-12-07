@@ -1,7 +1,7 @@
 {
  "name": "trajectory-anomaly-findings",
  "record": "trajectory-anomaly (a private repository)",
- "record_commit": "af916d503419c9666ad6e105ab9fdf0d5af4ec91",
+ "record_commit": "45d04c2c379c4bda220d374913ef39423e7f048e",
  "made_on": "2026-12-07",
  "files": [
   {
@@ -16,8 +16,8 @@
   },
   {
    "path": "CITATION.cff",
-   "bytes": 953,
-   "sha256": "89e3df892cbb07d28d6351c622dded8c608983a02b07a0552b901ddd686993d7"
+   "bytes": 984,
+   "sha256": "650debe44fdb7faac6bcbf37590b2ced609856c0414070da2b9bb6a39b17ac50"
   },
   {
    "path": "LICENSE",
@@ -26,8 +26,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 10672,
-   "sha256": "50fe8817cd1f245b6a02930a1831c1a1460fb5ca7ab16f8a0558ef66af494cff"
+   "bytes": 10702,
+   "sha256": "60a0ccca384941c4afb081159c664b35d6b30a39d64fdc66ce2145dcf54f99f9"
   },
   {
    "path": "docs/.nojekyll",
@@ -47,12 +47,12 @@
   {
    "path": "docs/findings.html",
    "bytes": 108860,
-   "sha256": "239872d0bddbbd015caccac9e94f09b9f2706082ec774ed83633004c10acddac"
+   "sha256": "75b42d433fdc0cb277230497a093b52648e9a17986f03b9fcfe0c7a26fbda0f3"
   },
   {
    "path": "docs/findings.json",
    "bytes": 49123,
-   "sha256": "3055fa200c6ca18b161575551ffa858c5beb09cbd46b9a3e5408e44bb4223af3"
+   "sha256": "7b260eb472723c75bf1c65cd0ecc0fb65a2bf0e1de4254e99dc06260c1b8cde6"
   },
   {
    "path": "docs/fonts/STIXTwoText-OFL.txt",
@@ -82,22 +82,22 @@
   {
    "path": "docs/glossary.html",
    "bytes": 12942,
-   "sha256": "661361dc2fa3aa60048406a0f49f5ee427694b9e4ea62be18fe159a3bbe3b33e"
+   "sha256": "47fb076711ac51dc658cf37fefb3feda42288a11d2600ba57bfc0d4a5c66d281"
   },
   {
    "path": "docs/index.html",
-   "bytes": 99636,
-   "sha256": "9bd7024b04fc11c5169b31b26ebdfb246116f7212956d06ec5fd5f97ceb29131"
+   "bytes": 99688,
+   "sha256": "34677888de0814828d089d9fe0b2ef3bcd71ffa6416bd6ad2b0ec35fdc6019cf"
   },
   {
    "path": "docs/limits.html",
    "bytes": 28426,
-   "sha256": "d9d2cd072448b27f179f2aac511b17a1cde71f9041941938c8da959106e71e9a"
+   "sha256": "7e47c50d9b66543a3cbe812f774578e70fd249cacc7d62a93bb629f096b3d9ca"
   },
   {
    "path": "docs/modules.html",
-   "bytes": 356087,
-   "sha256": "8e1fa59320917c393da4ee09c63a191b12e695e84bb077d51715ba14accab508"
+   "bytes": 356792,
+   "sha256": "12885b8deae051b9a926528843f90377228624f0a65301af11aca97b40db5a38"
   },
   {
    "path": "docs/modules/agent-log-parser.zip",
@@ -112,7 +112,7 @@
   {
    "path": "docs/quotes.json",
    "bytes": 169694,
-   "sha256": "3941917fb8487b9eb95ec3b011c231969b25aff90e2c34196a621c4b6062de54"
+   "sha256": "7907b425e8a5312b355bf9d0d2429f403eb3d5c310bee6e5c5b5aebfb44fd718"
   },
   {
    "path": "docs/site.js",
