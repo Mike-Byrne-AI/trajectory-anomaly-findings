@@ -1,8 +1,8 @@
 {
  "name": "trajectory-anomaly-findings",
  "record": "trajectory-anomaly (a private repository)",
- "record_commit": "161e8cb25c68a796915715c59e8e991aa9421743",
- "made_on": "2026-12-07",
+ "record_commit": "6146ae91fd004d60871f5948e5383dcffd58d69d",
+ "made_on": "2026-12-13",
  "files": [
   {
    "path": ".gitattributes",
@@ -17,7 +17,7 @@
   {
    "path": "CITATION.cff",
    "bytes": 984,
-   "sha256": "650debe44fdb7faac6bcbf37590b2ced609856c0414070da2b9bb6a39b17ac50"
+   "sha256": "9a57ff6bd6229fe654da958cb14d2d3aba68761b64541ec1632402a8c1ec3a1f"
   },
   {
    "path": "LICENSE",
@@ -27,7 +27,7 @@
   {
    "path": "README.md",
    "bytes": 10702,
-   "sha256": "ad1d62c0a491a59532149e13131d80e56879ab97a8bf6577aee495d7ca94f0c6"
+   "sha256": "779f4996ed88d405a88c775ad5e4bd4267849def81c001bb3dfc3d6104df004a"
   },
   {
    "path": "docs/.nojekyll",
@@ -35,9 +35,29 @@
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "path": "docs/card-findings.png",
+   "bytes": 795621,
+   "sha256": "c143bd773b6d279fa180fea7a5ab5b04f5b6fba64343a4fb89d1b7cbe0f21333"
+  },
+  {
+   "path": "docs/card-glossary.png",
+   "bytes": 789156,
+   "sha256": "c21f629ee2500bf6db2c8db287a453572912820d5182db3d381d20e43f82be79"
+  },
+  {
+   "path": "docs/card-limits.png",
+   "bytes": 813810,
+   "sha256": "550552f97c3562f243e7a812ab37f90339f62aee8dcea60d2aed9e0d0b077897"
+  },
+  {
+   "path": "docs/card-modules.png",
+   "bytes": 805167,
+   "sha256": "26ca056dc3a571477ca1f48dd0cc2a03b60248c6e160e99b187bdf301f5864d2"
+  },
+  {
    "path": "docs/card.png",
-   "bytes": 88957,
-   "sha256": "a35583cac77f673eec4260640b2d8704c0d30a41e1c634a2f3a6c9ccfd16b8cd"
+   "bytes": 831908,
+   "sha256": "23ee7ffb7a3bacb5d1f7ec9f492ef296ace9504ba11c2be5fd4e05df0a333ad2"
   },
   {
    "path": "docs/favicon.svg",
@@ -46,13 +66,13 @@
   },
   {
    "path": "docs/findings.html",
-   "bytes": 108860,
-   "sha256": "8df3e638050a92384dd2b015227e906320fd9d74ee1ed29a7c349d3f4149e323"
+   "bytes": 108460,
+   "sha256": "63e90b703463c2b48946d8c454e9b9794a9cd902eacaf56b2486404db6cdfa38"
   },
   {
    "path": "docs/findings.json",
    "bytes": 49123,
-   "sha256": "8af33d78ed1274b31f6470ecf3b855ac81ae175695ce8c9038e7e150dfaeb29e"
+   "sha256": "adadaad0ada0cc461d6ed4ed7ae8610c659e1927087cb543efe4ecf0a316f3ea"
   },
   {
    "path": "docs/fonts/STIXTwoText-OFL.txt",
@@ -81,23 +101,23 @@
   },
   {
    "path": "docs/glossary.html",
-   "bytes": 12942,
-   "sha256": "26aef5be619ecddbbda0aabca0b92f47013e4838e29cb6e0070fc1f335f539a6"
+   "bytes": 12436,
+   "sha256": "7f59c4769605e1cdbd769e14696b63f09cf77448f55da6bf591a0f3665491eb2"
   },
   {
    "path": "docs/index.html",
-   "bytes": 99688,
-   "sha256": "fa2512bb0c7e3602cc64011130573faaf67beba70a9bbec9eb1a8694caf90ad6"
+   "bytes": 99684,
+   "sha256": "c1c32bbc3c06e510af958ff8d8de0059d80c07294bae8a3f41b441e6bc7e4f13"
   },
   {
    "path": "docs/limits.html",
-   "bytes": 28426,
-   "sha256": "a1aa136f4ee48e19d8e0a3291378718580891a0ddc7f0ac2ec77fe143f2d4668"
+   "bytes": 28208,
+   "sha256": "5c2dd7179a8fbfdc03805394fbc57780e8a7d0ce38da18890d1dc57d2acfeecc"
   },
   {
    "path": "docs/modules.html",
-   "bytes": 357598,
-   "sha256": "048936421dac468d84b6fadc09c6ae53f8fa951c7d51c7f8361aabc6561a2df5"
+   "bytes": 357284,
+   "sha256": "46856b9b003c6fdee4a8759b843ba8502d94e1f88fe6ee96cf0a54b2b31c6f67"
   },
   {
    "path": "docs/modules/agent-log-parser.zip",
@@ -112,7 +132,7 @@
   {
    "path": "docs/quotes.json",
    "bytes": 169694,
-   "sha256": "42fa72caade37faf53b08cf94c4b439cc4b1e5d89236b9aec1ab9c00d1135f20"
+   "sha256": "b5ecedb5164e790b25b3a7e5748e22cace2080bf94d81f998a08b3e8bb5e03e4"
   },
   {
    "path": "docs/site.js",

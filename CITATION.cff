@@ -3,7 +3,7 @@ message: >-
   If you use this repository, cite it as below.
 title: "Can a small model's surprise flag an agent going wrong?"
 version: "1.0.0"
-date-released: "2026-12-07"
+date-released: "2026-12-13"
 repository-code: "https://github.com/Mike-Byrne-AI/trajectory-anomaly-findings"
 license: MIT-0
 doi: "10.5281/zenodo.24928601"
