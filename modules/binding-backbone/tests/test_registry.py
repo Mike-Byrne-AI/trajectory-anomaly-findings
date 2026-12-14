@@ -27,6 +27,10 @@ def test_the_registry_lists_every_model_once_with_the_default_first():
         assert {"name", "recipe", "what", "arm", "seed", "in_package", "checkpoint", "sha256", "bytes", "corpus",
                 "corpus_sha256_lf", "gaps", "training", "record", "claim"} <= set(r)
         assert len(r["sha256"]) == 64 and r["name"].startswith(r["recipe"] + "/" + str(r["seed"]))
+        if r["run_manifest"]:
+            assert len(r["run_manifest_sha256_lf"]) == 64
+        else:
+            assert r["run_manifest_sha256_lf"] is None
     rows[0]["name"] = "changed"                          # a caller gets copies
     assert models()[0]["name"] == "mix/1337"
 
@@ -68,7 +72,7 @@ def test_a_file_from_elsewhere_is_checked_against_the_row(tmp_path, monkeypatch)
     row = OUTSIDE[0]
     with pytest.raises(FileNotFoundError, match="no file at"):
         model_file(row["name"], folder=tmp_path)
-    for part in ("checkpoint", "corpus"):
+    for part in ("checkpoint", "corpus", "run_manifest"):
         target = tmp_path / row[part]
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(b"not the file\r\n")
@@ -76,13 +80,17 @@ def test_a_file_from_elsewhere_is_checked_against_the_row(tmp_path, monkeypatch)
             model_file(row["name"], part, folder=tmp_path)
     # a file with the right bytes is taken, from folder= or from the environment variable
     good = b"line one\nline two\n"
-    fake = dict(row, sha256=hashlib.sha256(good).hexdigest(), corpus_sha256_lf=hashlib.sha256(good).hexdigest())
+    digest = hashlib.sha256(good).hexdigest()
+    fake = dict(row, sha256=digest, corpus_sha256_lf=digest, run_manifest_sha256_lf=digest)
     monkeypatch.setattr(registry, "model_row", lambda name=None: dict(fake))
     (tmp_path / row["checkpoint"]).write_bytes(good)
     (tmp_path / row["corpus"]).write_bytes(good.replace(b"\n", b"\r\n"))       # a Windows checkout of the corpus
     assert model_file(row["name"], folder=tmp_path) == tmp_path / row["checkpoint"]
     monkeypatch.setenv(registry.ENV, str(tmp_path))
     assert model_file(row["name"], "corpus") == tmp_path / row["corpus"]
+    manifest = tmp_path / row["run_manifest"]
+    manifest.write_bytes(good.replace(b"\n", b"\r\n"))
+    assert model_file(row["name"], "run_manifest") == manifest
 
 
 def test_sha256_with_lf_endings_is_the_same_for_both_checkouts(tmp_path):
@@ -111,6 +119,7 @@ def test_a_model_inside_the_package_is_the_file_its_row_names(row):
             model_file(name, "run_manifest")
         return
     manifest = json.loads(model_file(name, "run_manifest").read_text(encoding="utf-8"))
+    assert sha256_of(model_file(name, "run_manifest"), lf=True) == row["run_manifest_sha256_lf"]
     assert manifest["seeds"]["args_seed"] == row["seed"] and manifest["seeds"]["split_seed"] == training["split_seed"]
     assert {k: manifest["training"][k] for k in ("steps", "batch_size", "lr", "grad_clip", "val_fraction")} == \
            {k: training[k] for k in ("steps", "batch_size", "lr", "grad_clip", "val_fraction")}

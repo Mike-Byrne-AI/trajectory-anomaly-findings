@@ -14,7 +14,7 @@ not quote and the real agent session logs it measured are not in this repository
 Read them at https://mike-byrne-ai.github.io/trajectory-anomaly-findings/, or open `docs/index.html` in a browser. 37 of the record's 126 findings are on the pages, in the record's own
 words, with the addenda filed under them. Each quoted passage carries a label with the file it was copied from,
 the line, and the first twelve hex digits of that file's sha256. Every file a label names is in `record/`, at
-the same path, as the record's git stores it at commit `6146ae91fd00`, so a label can be followed to the line.
+the same path, as the record's git stores it at commit `55a3086f86b3`, so a label can be followed to the line.
 `docs/quotes.json` lists every quote with its file, its lines and its text, and `verify.py` checks each one.
 A file named inside quoted text that is not in `record/` is a file of the private record. In `FINDINGS.md`, which no label names, a link to a file that is not in `record/` is reduced to its text; nothing else in it differs from the record.
 
@@ -47,9 +47,9 @@ The project is closed: an open question in a finding stays open unless a later f
 
 | Folder | What it is | Needs | Tests, folder alone |
 |---|---|---|---|
-| [`lexical-floor`](modules/lexical-floor/README.md) | Lexical floor: a grouped text baseline, and how much a careless split inflates it | `python>=3.11` and `numpy>=1.23.2`, the oldest numpy with a wheel for Python 3.11 (the folder's tests pass on it, with warnings as errors). The benchmark steps also need pandas with pyarrow, zstandard and huggingface_hub, which `python -m pip install ".[benchmark]"` adds. torch is optional: `--backend torch` runs the fit the record's numbers came from, and `python -m pip install ".[torch]"` adds it | 244 passed |
-| [`agent-log-parser`](modules/agent-log-parser/README.md) | Agent log parser: what your agent's tool calls failed at, and what the logs could not record | `python>=3.11` and the standard library. zstandard is optional and reads Codex rollouts kept as `.jsonl.zst` (without it they are counted and skipped, which fails `--check`); `--floor` needs the lexical floor tool, which needs numpy | 663 passed |
-| [`binding-backbone`](modules/binding-backbone/README.md) | Binding backbone: one copying task, two routes, in six small transformers to knock out and patch | `python>=3.11`, `torch>=2.0` and NumPy: the model's optional fused attention, which the shipped model does not use and the tests exercise, calls `torch.nn.functional.scaled_dot_product_attention`, and torch warns at import when NumPy is missing, which the CPU build of torch does not bring. The CPU build is enough: `python -m pip install torch --index-url https://download.pytorch.org/whl/cpu` first | 254 passed |
+| [`lexical-floor`](modules/lexical-floor/README.md) | Lexical floor: a grouped text baseline, and how much a careless split inflates it | `python>=3.11` and `numpy>=1.23.2`, the oldest numpy with a wheel for Python 3.11 (the folder's tests pass on it, with warnings as errors). The benchmark steps also need pandas with pyarrow, zstandard and huggingface_hub, which `python -m pip install ".[benchmark]"` adds. torch is optional: `--backend torch` runs the fit the record's numbers came from, and `python -m pip install ".[torch]"` adds it | 281 passed, 1 skipped |
+| [`agent-log-parser`](modules/agent-log-parser/README.md) | Agent log parser: what your agent's tool calls failed at, and what the logs could not record | `python>=3.11` and the standard library. zstandard is optional and reads Codex rollouts kept as `.jsonl.zst` (without it they are counted and skipped, which fails `--check`); `--floor` needs the lexical floor tool, which needs numpy | 699 passed |
+| [`binding-backbone`](modules/binding-backbone/README.md) | Binding backbone: one copying task, two routes, in six small transformers to knock out and patch | `python>=3.11`, `torch>=2.0` and NumPy: the model's optional fused attention, which the shipped model does not use and the tests exercise, calls `torch.nn.functional.scaled_dot_product_attention`, and torch warns at import when NumPy is missing, which the CPU build of torch does not bring. The CPU build is enough: `python -m pip install torch --index-url https://download.pytorch.org/whl/cpu` first | 255 passed |
 
 Each folder is a Python package that installs with pip or runs from the folder as it is. It needs
 Python 3.11 or later (each zip was installed and its tests run on Python 3.11 to 3.15, on Windows and on Ubuntu).
@@ -62,7 +62,7 @@ From inside one:
 The first line installs the package with what it needs and pytest, and puts the module's command on the path
 where it has one (the binding backbone has none). Each folder's `README.md` is short: what the tool shows, how
 to install it and use it, and a part of what its quick start prints. Its `NOTES.md` has the rest, among it what
-to know before relying on the tool. The folders of `lexical-floor` and `agent-log-parser` are also in `docs/modules/` as zips, which is what the pages link. The zip of `binding-backbone` is a file of this repository's release `v1.0.0`, not of this tree, so its model files are stored here once, in its folder; the pages link that file. pip installs a zip directly.
+to know before relying on the tool. The folders of `lexical-floor` and `agent-log-parser` are also in `docs/modules/` as zips, which is what the pages link. The zip of `binding-backbone` is a file of this repository's release `v1.0.1`, not of this tree, so its model files are stored here once, in its folder; the pages link that file. pip installs a zip directly.
 
 Each module has a package name of its own, so they can be used together (for example
 `from lexical_floor import lexical_floor`). The modules are maintained as tools: each folder's `MANIFEST.json` gives every code
@@ -92,13 +92,13 @@ A script in the private record builds the pages, copies the quoted files and the
 `SNAPSHOT.json`, and runs `verify.py` on the result. This repository is that script's output and is not
 edited by hand: a correction is made in the record and the repository is cut again.
 
-Made on 2026-12-13 from record commit `6146ae91fd00`. Built with the help of Claude.
+Made on 2026-12-14 from record commit `55a3086f86b3`. Built with the help of Claude.
 
 Michael Byrne's website: https://michaelbyrne.dev
 
 ## Cite
 
-`CITATION.cff` holds the citation; GitHub shows it under Cite this repository. DOI: 10.5281/zenodo.24928601.
+`CITATION.cff` holds the citation; GitHub shows it under Cite this repository.
 
 ## Licence
 

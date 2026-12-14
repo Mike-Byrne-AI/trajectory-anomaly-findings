@@ -1,5 +1,5 @@
 {
- "record_commit": "6146ae91fd00",
+ "record_commit": "55a3086f86b3",
  "findings_in_record": 126,
  "findings": [
   {
@@ -341,7 +341,7 @@
    "labels": [
     "DATA-BOUND"
    ],
-   "plain_words": "The frozen models' scores were still rising with more training rows. Reaching the baseline would take, by extrapolation, more labelled calls than the archive holds.",
+   "plain_words": "The prediction heads on the frozen models improved as training rows increased. Extending the trend per doubling of rows, at the same mix of failed and successful calls, would require more failures than the archive holds to reach the baseline. That projection looks optimistic for two of the three models. None reached the baseline in the measured range.",
    "file": "findings/realism_transfer/F106-addendum_2026_11_11_learning_curve_data_bound_complement_not_site_or_penalty_limited.md",
    "sha256": "a126a11ec2f5981956cac0eac8d5c339ccccbcbe968588c68b969e36f6d1bc8d",
    "corrected_by": [],

@@ -180,13 +180,20 @@ def command_head(command: str) -> str:
 
 
 def no_match_substratum(tool_name, command, result_text) -> bool:
-    """A Bash or PowerShell search/listing command (grep, rg, ls, find, findstr, dir, Select-String, Get-ChildItem,
-    ...) whose result's first line is exactly ``Exit code 1``: usually "nothing matched", not a real failure.
-    Reads the result, so it is for splitting results, never an input."""
+    """A standalone search/listing command with a first line of ``Exit code 1``, a possible no-match result.
+
+    Leave out command chains, pipelines and redirections: the status could come from something other than the
+    search. PowerShell is not parsed by the Bash reader, so accept only lines without its shell metacharacters.
+    Reads the result, so it is for splitting results, never an input.
+    """
     if tool_name not in _NOMATCH_TOOLS or not command:
         return False
     m = _EXIT_FIRST.match(first_line(result_text or ""))
-    return bool(m) and m.group(1) == "1" and command_head(command) in _NOMATCH_HEADS
+    if not m or m.group(1) != "1" or command_head(command) not in _NOMATCH_HEADS:
+        return False
+    if tool_name == "Bash":
+        return shell_status.is_standalone_command(command)
+    return not re.search(r"[;&|\r\n(){}<>`]", command)
 
 
 # ---------------------------------------------------------------- span-map helpers

@@ -542,3 +542,55 @@ figure figcaption .quote { margin-top: 8px; }
 ul.trust { margin: 0; padding-left: 1.1em; max-width: 68ch; }
 ul.trust li { margin: 8px 0; }
 #guide-section .guide { margin-top: 0; }
+
+/* Project theme: the same palette and marble as the sharing cards. */
+:root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
+  --bg: #0c1a33; --raised: #122440; --surface: rgba(12,26,51,.94);
+  --ink: #f3efe6; --ink-2: #d3ddec; --muted: #a9c1e6;
+  --line: rgba(214,226,245,.22); --line-strong: rgba(214,226,245,.42);
+  --grid: rgba(214,226,245,.12); --wash: rgba(214,226,245,.06);
+  --accent: #b8d6ff; --accent-soft: rgba(169,193,230,.10);
+  --brass: #a9c1e6; --brass-text: #a9c1e6;
+  --good: #a1d6be; --critical: #ffaeac; --warning: #f0ce8c;
+  --part-side: #bad2ff; --part-amber: #f0ce8c; --part-lock: #a1d6be;
+  --tip-bg: #e7effa; --tip-ink: #0c1a33;
+  --card-stock: var(--raised); --card-edge: var(--line-strong);
+  --card-rule: var(--accent); --card-ink: var(--ink); --card-ink-2: var(--ink-2);
+  --card-call: var(--brass-text); --card-shadow: rgba(4,12,26,.3);
+  --paper-grain: none;
+  --marble-veil: rgba(8,19,41,.38);
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  --bg: #e6eef8; --raised: #f2f6fc; --surface: rgba(242,246,252,.96);
+  --ink: #142845; --ink-2: #294464; --muted: #415b7b;
+  --line: rgba(20,40,69,.20); --line-strong: rgba(20,40,69,.40);
+  --grid: rgba(20,40,69,.12); --wash: rgba(20,40,69,.05);
+  --accent: #174c89; --accent-soft: rgba(23,76,137,.08);
+  --brass: #365c8b; --brass-text: #365c8b;
+  --good: #246047; --critical: #922e38; --warning: #755014;
+  --part-side: #254f91; --part-amber: #755014; --part-lock: #246047;
+  --tip-bg: #142845; --tip-ink: #f2f6fc;
+  --marble-veil: rgba(230,238,248,.95);
+  color-scheme: light;
+}
+@media screen {
+  body, .catcard {
+    background: linear-gradient(var(--marble-veil), var(--marble-veil)),
+      url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%271200%27%20height%3D%27630%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23152b52%27%2F%3E%3Cstop%20offset%3D%270.55%27%20stop-color%3D%27%230b1a36%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%2311264d%27%2F%3E%3C%2FlinearGradient%3E%3Cpattern%20id%3D%27st%27%20width%3D%271400%27%20height%3D%27260%27%20patternUnits%3D%27userSpaceOnUse%27%20patternTransform%3D%27rotate%28-24%29%27%3E%3Crect%20x%3D%270%27%20y%3D%2710%27%20width%3D%271400%27%20height%3D%272.2%27%20fill%3D%27%23e4ecf8%27%20fill-opacity%3D%270.85%27%2F%3E%3Crect%20x%3D%270%27%20y%3D%2716%27%20width%3D%271400%27%20height%3D%270.8%27%20fill%3D%27%23e4ecf8%27%20fill-opacity%3D%270.5%27%2F%3E%3Crect%20x%3D%270%27%20y%3D%2763%27%20width%3D%271400%27%20height%3D%271.2%27%20fill%3D%27%23e4ecf8%27%20fill-opacity%3D%270.6%27%2F%3E%3Crect%20x%3D%270%27%20y%3D%27118%27%20width%3D%271400%27%20height%3D%273.0%27%20fill%3D%27%23e4ecf8%27%20fill-opacity%3D%270.9%27%2F%3E%3Crect%20x%3D%270%27%20y%3D%27124%27%20width%3D%271400%27%20height%3D%271.0%27%20fill%3D%27%23e4ecf8%27%20fill-opacity%3D%270.45%27%2F%3E%3Crect%20x%3D%270%27%20y%3D%27171%27%20width%3D%271400%27%20height%3D%270.8%27%20fill%3D%27%23e4ecf8%27%20fill-opacity%3D%270.4%27%2F%3E%3Crect%20x%3D%270%27%20y%3D%27214%27%20width%3D%271400%27%20height%3D%271.6%27%20fill%3D%27%23e4ecf8%27%20fill-opacity%3D%270.7%27%2F%3E%3C%2Fpattern%3E%3ClinearGradient%20id%3D%27calm%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%270%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23081329%27%20stop-opacity%3D%270.55%27%2F%3E%3Cstop%20offset%3D%270.55%27%20stop-color%3D%27%23081329%27%20stop-opacity%3D%270.30%27%2F%3E%3Cstop%20offset%3D%270.85%27%20stop-color%3D%27%23081329%27%20stop-opacity%3D%270%27%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%27gloss%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270.6%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23ffffff%27%20stop-opacity%3D%270.06%27%2F%3E%3Cstop%20offset%3D%270.5%27%20stop-color%3D%27%23ffffff%27%20stop-opacity%3D%270%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cfilter%20id%3D%27cloud%27%20x%3D%270%27%20y%3D%270%27%20width%3D%27100%25%27%20height%3D%27100%25%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%270.003%200.006%27%20numOctaves%3D%274%27%20seed%3D%274%27%2F%3E%3CfeColorMatrix%20values%3D%270%200%200%200%200.22%200%200%200%200%200.38%200%200%200%200%200.64%200.8%200%200%200%20-0.26%27%2F%3E%3C%2Ffilter%3E%3Cfilter%20id%3D%27wh%27%20x%3D%27-20%25%27%20y%3D%27-20%25%27%20width%3D%27140%25%27%20height%3D%27140%25%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%270.0035%200.006%27%20numOctaves%3D%275%27%20seed%3D%2713%27%20result%3D%27n%27%2F%3E%3CfeDisplacementMap%20in%3D%27SourceGraphic%27%20in2%3D%27n%27%20scale%3D%27230%27%20xChannelSelector%3D%27R%27%20yChannelSelector%3D%27G%27%2F%3E%3CfeGaussianBlur%20stdDeviation%3D%275%27%2F%3E%3C%2Ffilter%3E%3Cfilter%20id%3D%27wt%27%20x%3D%27-20%25%27%20y%3D%27-20%25%27%20width%3D%27140%25%27%20height%3D%27140%25%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%270.0035%200.006%27%20numOctaves%3D%275%27%20seed%3D%2713%27%20result%3D%27n%27%2F%3E%3CfeDisplacementMap%20in%3D%27SourceGraphic%27%20in2%3D%27n%27%20scale%3D%27230%27%20xChannelSelector%3D%27R%27%20yChannelSelector%3D%27G%27%2F%3E%3CfeGaussianBlur%20stdDeviation%3D%270.6%27%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23cloud%29%27%2F%3E%3Cg%20opacity%3D%270.35%27%20filter%3D%27url%28%23wh%29%27%3E%3Crect%20x%3D%27-200%27%20y%3D%27-200%27%20width%3D%271600%27%20height%3D%271030%27%20fill%3D%27url%28%23st%29%27%2F%3E%3C%2Fg%3E%3Cg%20opacity%3D%270.75%27%20filter%3D%27url%28%23wt%29%27%3E%3Crect%20x%3D%27-200%27%20y%3D%27-200%27%20width%3D%271600%27%20height%3D%271030%27%20fill%3D%27url%28%23st%29%27%2F%3E%3C%2Fg%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20fill%3D%27url%28%23calm%29%27%2F%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20fill%3D%27url%28%23gloss%29%27%2F%3E%3C%2Fsvg%3E") center top / 1200px 630px repeat,
+      var(--bg);
+  }
+}
+@media print {
+  :root, :root:not([data-theme="light"]), :root[data-theme="dark"], :root[data-theme="light"] {
+    --bg: #fff; --raised: #fff; --surface: #fff;
+    --ink: #142845; --ink-2: #294464; --muted: #415b7b;
+    --accent: #174c89; --brass: #365c8b; --brass-text: #365c8b;
+    --line: #b5c4d6; --line-strong: #6a819d; --grid: #d3deea; --wash: #f2f6fc;
+    --good: #246047; --critical: #922e38; --warning: #755014;
+    --part-side: #254f91; --part-amber: #755014; --part-lock: #246047;
+    color-scheme: light;
+  }
+  html, body { background: #fff; }
+  .catshadow { filter: none; }
+}

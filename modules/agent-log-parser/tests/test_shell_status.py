@@ -666,6 +666,92 @@ def test_bash_agrees_about_the_lines_that_end_with_zero():
     assert statuses(FILTER_STATUS, "set -o pipefail;") == [3] * len(FILTER_STATUS)   # with pipefail, make's own
 
 
+@pytest.mark.parametrize("options, expected", [
+    ("fold -w 0", False),
+    ("fold -w0", False),
+    ("fold -w +000", False),
+    ("fold -w 0\u0661", False),
+    ("fold '-w1\"'", False),
+    ("fold -w 0001", True),
+    ("fold -w1", True),
+    ("sort -nh", False),
+    ("sort -n -h", False),
+    ("sort -dn", False),
+    ("sort -d -g", False),
+    ("sort -dh", False),
+    ("sort -M -d", False),
+    ("sort -du", True),
+    ("sort -nu", True),
+    ("head -5 -2", False),
+    ("head -c4 -2", False),
+    ("head -n 4 -2", False),
+    ("tail -5 -2", False),
+    ("tail -c4 -2", False),
+    ("tail -n 4 -2", False),
+    ("tail -5 -n 0", False),
+    ("tail -5", True),
+])
+def test_filter_control_requires_operands_and_flag_combinations_the_filter_accepts(options, expected):
+    assert read_command(f"make | {options}")["filter_status"] is expected
+
+
+def _filter_status_in_bash(bash, command, pipefail=False):
+    mode = "-o" if pipefail else "+o"
+    script = f"set +e; set {mode} pipefail; make() {{ return 3; }}; {command}"
+    return subprocess.run([bash, "--noprofile", "--norc", "-c", script],
+                          capture_output=True, timeout=30).returncode
+
+
+def test_default_options_control_against_real_filters():
+    bash = find_bash()
+    if bash is None:
+        pytest.skip("no bash of version 5 or later that runs was found (set AGENT_LOGS_BASH to name one)")
+    invalid = "make | fold -w 0"
+    valid = "make | fold -w 1"
+    assert _filter_status_in_bash(bash, invalid) != 0
+    assert read_command(invalid)["filter_status"] is False
+    assert _filter_status_in_bash(bash, valid) == 0
+    assert _filter_status_in_bash(bash, valid, pipefail=True) == 3
+    assert read_command(valid)["filter_status"] is True
+
+
+def test_default_options_control_against_gnu_option_errors():
+    bash = find_bash()
+    if bash is None:
+        pytest.skip("no bash of version 5 or later that runs was found (set AGENT_LOGS_BASH to name one)")
+    versions = subprocess.run([bash, "--noprofile", "--norc", "-c",
+                               "sort --version && head --version && tail --version"],
+                              capture_output=True, timeout=30)
+    if versions.returncode != 0 or versions.stdout.count(b"GNU coreutils") < 3:
+        pytest.skip("GNU sort, head and tail are required for the option-error oracle")
+
+    for invalid, valid in [
+        ("make | sort -dn", "make | sort -du"),
+        ("make | sort -d -n", "make | sort -n -u"),
+        ("make | head -n 4 -2", "make | head -2"),
+        ("make | tail -5 -n 0", "make | tail -5"),
+    ]:
+        assert _filter_status_in_bash(bash, invalid) != 0
+        assert read_command(invalid)["filter_status"] is False
+        assert _filter_status_in_bash(bash, valid) == 0
+        assert _filter_status_in_bash(bash, valid, pipefail=True) == 3
+        assert read_command(valid)["filter_status"] is True
+
+
+def test_grep_chain_does_not_turn_a_later_bash_failure_into_no_match(tmp_path):
+    from agent_logs.derive_labels import no_match_substratum
+
+    bash = find_bash()
+    if bash is None:
+        pytest.skip("no bash of version 5 or later that runs was found (set AGENT_LOGS_BASH to name one)")
+    (tmp_path / "input.txt").write_text("x\n", encoding="utf-8")
+    for command, expected in (("grep -q z input.txt", True), ("grep -q x input.txt && false", False)):
+        done = subprocess.run([bash, "--noprofile", "--norc", "-c", command],
+                              cwd=tmp_path, capture_output=True, timeout=30)
+        assert done.returncode == 1
+        assert no_match_substratum("Bash", command, f"Exit code {done.returncode}") is expected
+
+
 # lines an outside tester found the reader wrong on (2026-11-29), with stubs for the commands
 ONCE_WRONG = [
     "if ! w0; then echo failed; exit 1; fi", "if w0; then echo ok; else echo failed; exit 1; fi",

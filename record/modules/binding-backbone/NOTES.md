@@ -1,6 +1,6 @@
 # Binding backbone: notes
 
-More than `README.md` holds, under these headings: What else the two recipes differ in; The models; More calls; Train one yourself; What it does; Install and test; What the quick start prints; Good to know; What is in the folder; Where this comes from; Tests, as run on 2026-12-06. `README.md` has what the tool is, how to install and use it, and how to read what it prints.
+More than `README.md` holds, under these headings: What else the two recipes differ in; The models; More calls; Train one yourself; What it does; Install and test; What the quick start prints; Good to know; What is in the folder; Where this comes from; Tests, as run on 2026-12-14. `README.md` has what the tool is, how to install and use it, and how to read what it prints.
 
 ## What else the two recipes differ in
 
@@ -44,7 +44,7 @@ The swap gives every document, at byte `12`, what layer `0` head `1` writes ther
     python -m binding_backbone.train mix --seed 1340 --out runs/mix_1340
     python -c "from binding_backbone import load_run; print(load_run('runs/mix_1340').documents.keys())"
 
-The first line makes every corpus of the record's release again from its seed and holds each to the sha256 the list of models records. The other two train a model from scratch with the recipe of the shipped ones: the corpus split once, a fifth of it held out; 16 windows of 256 bytes a step from the training documents joined into one stream; AdamW at a learning rate of 3e-4; the loss on the held-out stream every 200 steps, and the saved model the one at its lowest. `--seed` sets the first weights and the order of the windows, and nothing else. A run's folder is read back as a shipped model is: `model, tokenizer, documents = load_run("runs/mix_1340")` gives the model and the documents the run held out. A test in the research record holds this loop equal to the record's own trainer, weight for weight, on short CPU runs of a small model. A full run of `mix` with seed `1337`, made with this loop on the machine the shipped models were trained on, gave the default model again: all `43` tensors equal, and every loss of the two runs equal. That run was made before `train.py` took the two changes this version's list names, the refusal of a negative `--steps` and a count in its opening text; with the two undone the file is the one that made the run. Whether another machine or another build of PyTorch gives the same weights was not tried. On that machine's GPU, which was doing other work at the time, five runs of the five-distance recipes took `28` to `32` minutes each and four runs of the one-distance recipes `3.5` to `6.2` minutes each, most of it the validation. No run on a CPU has been timed.
+The first line makes every corpus of the record's release again from its seed and holds each to the sha256 the list of models records. The other two train a model from scratch with the recipe of the shipped ones: the corpus split once, a fifth of it held out; 16 windows of 256 bytes a step from the training documents joined into one stream; AdamW at a learning rate of 3e-4; the loss on the held-out stream every 200 steps, and the saved model the one at its lowest. `--seed` sets the first weights and the order of the windows, and nothing else. A run's folder is read back as a shipped model is: `model, tokenizer, documents = load_run("runs/mix_1340")` gives the model and the documents the run held out. A test in the research record holds this loop equal to the record's own trainer, weight for weight, on short CPU runs of a small model. A full run of `mix` with seed `1337`, made with the trainer used during development of `0.4.0` on the machine the shipped models were trained on, gave the default model again: all `43` tensors equal, and every loss of the two runs equal. The released `0.4.0` trainer differed from that file in its refusal of a negative `--steps` and a count in its opening text. Version `0.4.1` also changes the checkpoint and manifest written after training. The full training replay measured the earlier trainer. Whether another machine or another build of PyTorch gives the same weights was not tried. On that machine's GPU, which was doing other work at the time, five runs of the five-distance recipes took `28` to `32` minutes each and four runs of the one-distance recipes `3.5` to `6.2` minutes each, most of it the validation. No run on a CPU has been timed.
 
 ## What it does
 
@@ -293,24 +293,24 @@ The first line installs the package `binding_backbone` with what it needs and py
                                                             here   record       gap
        235 bytes
          nothing knocked out                              0.0098   0.0098  +9.7e-09
-         L3H5 alone, the head the sweep found             1.9659   1.9659  -4.1e-08
+         L3H5 alone, the head the sweep found             1.9659   1.9659  +1.8e-08
          L3H1 alone, the other named reader               0.0102   0.0102  +1.2e-08
-         the named readers: L3H1 + L3H5                   1.9678   1.9678  +1.4e-07
-         the record's control: L3H0                       0.0098   0.0098  +4.2e-09
+         the named readers: L3H1 + L3H5                   1.9678   1.9678  +1.6e-07
+         the record's control: L3H0                       0.0098   0.0098  +4.4e-09
        55 bytes
-         nothing knocked out                              0.0086   0.0086  +8.1e-09
-         L3H5 alone, the head the sweep found             2.5971   2.5971  +3.8e-07
-         named as looking straight at the tag: L0H1       0.0092   0.0092  -1.2e-08
-         the named readers: 16 heads                      2.0829   2.0829  +3.8e-07
-         every named head: 17 heads                       2.7313   2.7313  +3.4e-07
+         nothing knocked out                              0.0086   0.0086  +8.3e-09
+         L3H5 alone, the head the sweep found             2.5971   2.5971  +4.0e-07
+         named as looking straight at the tag: L0H1       0.0092   0.0092  -1.3e-08
+         the named readers: 16 heads                      2.0829   2.0829  +3.9e-07
+         every named head: 17 heads                       2.7313   2.7313  +4.1e-07
          the record's control: L0H3 + L1H2 + L3H0         0.0087   0.0087  -1.4e-08
-         each of the other 16 named heads alone: 16 of 16 agree, largest gap 2.1e-08
+         each of the other 16 named heads alone: 16 of 16 agree, largest gap 2.2e-08
        one-gap-55/1337, 55 bytes
          every knock-out the file holds (25: nothing, each named head alone, each set): 25 of 25 agree,
-         largest gap 6.6e-07
+         largest gap 7.7e-07
        The hooks recompute attention as the model does: largest difference 0.0e+00 (the record's
        faithfulness field: 0.0). The sweep computes the byte before the answer alone; rerunning the whole
-       model for L3H5 moves its number by +5.7e-08.
+       model for L3H5 moves its number by -8.9e-10.
        A control is, for each layer of the named heads that has a head not named, the head there that the record
        found paying the least attention to the tag and to the bytes holding its copies: knocking it out shows what
        removing heads chosen to play no part does.
@@ -319,7 +319,7 @@ The first line installs the package `binding_backbone` with what it needs and py
        record's result files.
     every comparison with the record's files above holds (within 1e-5 nats, or 1e-5 relative above one nat): True
 
-As printed on the build box on 2026-12-06. The last digits may differ on another machine.
+As printed on the build box on 2026-12-14. The last digits may differ on another machine.
 
 ## Good to know
 
@@ -331,7 +331,7 @@ As printed on the build box on 2026-12-06. The last digits may differ on another
 - The swap of the first head at byte `12` does not follow for every pair of tags. At `23`, `167` and `235` bytes all twelve ordered pairs follow in every document. At `55` and `119` bytes, A and C documents given a D document's value follow only in part: at `55` bytes, `31` of `82` A documents. The reading head's swap follows in every pair at every distance. The quick start prints those rows.
 - The reading head does not take the first head's write directly. Handed only the first head's own write at byte `12` from the donor document, it gives the donor's letter in no document of any pair of tags, at `235` and at `55` bytes; handed the writes of the MLPs of layers `0` to `2` there, in every document of every pair. One MLP's write alone is enough only for some pairs: the MLP of layer `0` moves `0.214` of the documents at `235` bytes and `0.115` at `55`: every document of one or two pairs, some of one more, and none of the rest. `KnockOuts.path_patch` is the call. Knocked out, the MLPs agree with that only by the average. With the writes of the MLPs of layers `0` to `2` at byte `12` replaced by their average over the documents, the surprisal at the answer rises by more than all the model knows at every distance (`1.07` to `1.68` of B), and the MLP of layer `0` alone does the same. With the same writes set to zero, `0.894` to `1.000` of the documents stay right from `55` bytes on. So the MLPs' writes there are enough for the reading head, and with them set to zero the letter still arrives in most documents; that second way was not traced. `probe.surprisal(mlps=[0, 1, 2], at=12)` and `replace="zero"` give both.
 - A control for a swap at byte `12` has to sit below the reading head's layer: what a head of the last layer writes at byte `12` cannot reach the answer. The quick start picks its controls by how much a head's output differs from tag to tag, and prints the rule.
-- The CPU build of torch is enough. On Linux it is much smaller than the default build, which also installs the CUDA libraries: `python -m pip install torch --index-url https://download.pytorch.org/whl/cpu` before the install line. The tests need `torch>=2.0`; this version's were run with torch `2.6` on Windows. The third build of `0.4.0`, which differs from this one in its requirements and its texts, was also installed from its zip on Windows with Python `3.11.9` to `3.15.2` and on Ubuntu with `3.11.18` to `3.15.2`, each with torch `2.15.0` (the CPU build): its `254` tests, the quick start and the contrast passed on every one.
+- The CPU build of torch is enough. On Linux it is much smaller than the default build, which also installs the CUDA libraries: `python -m pip install torch --index-url https://download.pytorch.org/whl/cpu` before the install line. The tests need `torch>=2.0`. The tests of `0.4.0` ran with torch `2.6` on Windows. The third build of `0.4.0` was also installed from its zip on Windows with Python `3.11.9` to `3.15.2` and on Ubuntu with `3.11.18` to `3.15.2`, each with torch `2.15.0` (the CPU build): its `254` tests, the quick start and the contrast passed on every one.
 - `load` reads a checkpoint with `weights_only=True`: it holds tensors, numbers and strings, and nothing that runs. `TinyTransformer.load_pretrained` in `binding_backbone/model.py` defaults to `weights_only=False`, as the record's loader did, which can run code stored in a file: pass `weights_only=True` for a checkpoint you did not make yourself.
 - `binding_backbone/heads.py` holds the knock-out and the attention readout, written for this folder: a short version of the record's own tool, which could not be copied without the record's training and evaluation code. Whether it agrees with the record's result files is what the quick start and the contrast check, within `1e-5` nats, or `1e-5` relative above one nat.
 - A replacement at one byte cannot change any earlier byte, so `KnockOuts` recomputes only the bytes from there to the one before the answer, from inputs it stored once. It checks the shortcut once, when it is made, at the byte before the answer with nothing replaced, against the model's own forward pass, and reruns the whole model for any model laid out differently; `shortcut=False` forces a full rerun. Everything in `binding_backbone/heads.py` also runs on a GPU: move the model and the token ids there.
@@ -382,6 +382,6 @@ The code was forked on 2026-11-22 from the research record `trajectory-anomaly`,
 
 19 of the files are run outputs, which the record keeps in its working folder and git does not track: `binding_backbone/backbone/checkpoint.pt`, `binding_backbone/models/mix_1338/checkpoint.pt`, `binding_backbone/models/mix_1339/checkpoint.pt`, `binding_backbone/models/one-gap-55_1337/checkpoint.pt`, `binding_backbone/models/one-gap-55_1338/checkpoint.pt`, `binding_backbone/models/one-gap-55_1339/checkpoint.pt`, `binding_backbone/backbone/run_manifest.json`, `binding_backbone/models/mix_1338/run_manifest.json`, `binding_backbone/models/mix_1339/run_manifest.json`, `binding_backbone/models/one-gap-55_1337/run_manifest.json`, `binding_backbone/record/a55_s1337.json`, `binding_backbone/record/a55_s1338.json`, `binding_backbone/record/a55_s1339.json`, `binding_backbone/record/c235_s1337.json`, `binding_backbone/record/c235_s1338.json`, `binding_backbone/record/c235_s1339.json`, `binding_backbone/record/c55_s1337.json`, `binding_backbone/record/c55_s1338.json` and `binding_backbone/record/c55_s1339.json`. They are copied as they stand there, binary files byte for byte and text files with LF line endings, and `MANIFEST.json` marks them.
 
-## Tests, as run on 2026-12-06
+## Tests, as run on 2026-12-14
 
-This folder was unpacked from its zip into an empty temporary folder and run there with `python -I -B`, so nothing of the record outside the folder could be imported; the packages named below came from the build box: **254 passed** (pytest exit 0); the quick start exited 0. Import proof, taken inside the same run: 10 of 10 module files resolved inside the unpacked folder. Files left behind by the run: 0. The same zip was then installed with pip into an empty folder, with no package index and none of its dependencies, built by setuptools 84.2.1, kept on the build box for this (pip's build isolation off), and `binding_backbone` 0.4.0 was imported from there with its dependencies taken from the build box. The install records its licence as `MIT-0` and holds `LICENSE` as its licence file. Environment: CPython 3.11.9, numpy 2.3.5, torch 2.6.0+cu124, pytest 8.4.2 (the packages this folder names; the box's Python holds others), Windows 10.0.26300; one run on one box.
+This folder was unpacked from its zip into an empty temporary folder and run there with `python -I -B`, so nothing of the record outside the folder could be imported; the packages named below came from the build box: **255 passed** (pytest exit 0); the quick start exited 0. Import proof, taken inside the same run: 10 of 10 module files resolved inside the unpacked folder. Files left behind by the run: 0. The same zip was then installed with pip into an empty folder, with no package index and none of its dependencies, built by setuptools 84.2.1, kept on the build box for this (pip's build isolation off), and `binding_backbone` 0.4.1 was imported from there with its dependencies taken from the build box. The install records its licence as `MIT-0` and holds `LICENSE` as its licence file. Environment: CPython 3.11.9, numpy 2.3.5, torch 2.6.0+cu124, pytest 8.4.2 (the packages this folder names; the box's Python holds others), Windows 10.0.26300; one run on one box.

@@ -150,11 +150,30 @@ def test_label_side_helpers():
     assert dl.no_match_substratum("Read", "grep x", "Exit code 1") is False
     assert dl.no_match_substratum("Bash", "ls nope", "Exit code 1\nline\nline\nline") is True
     assert dl.no_match_substratum("PowerShell", "Select-String -Pattern x", "Exit code 1") is True
-    assert dl.no_match_substratum("Bash", 'cd "C:/some dir" && grep -n foo *.py', "Exit code 1") is True
+    assert dl.no_match_substratum("Bash", 'cd "C:/some dir" && grep -n foo *.py', "Exit code 1") is False
     assert dl.no_match_substratum("Bash", "python x.py | grep foo", "Exit code 1") is False
     assert dl.no_match_substratum("Bash", "/usr/bin/find . -name x", "Exit code 1") is True
     assert dl.command_head("cd src && ls -la") == "ls" and dl.command_head("  C:\\tools\\rg.exe foo") == "rg.exe"
     assert dl.command_head("") == "" and dl.command_head("python -c 'x'") == "python"
+
+
+@pytest.mark.parametrize("tool, command", [
+    ("Bash", "grep -q x <<< x && false"),
+    ("Bash", "grep x missing; false"),
+    ("Bash", "grep x missing\nfalse"),
+    ("Bash", "grep x missing | false"),
+    ("Bash", "grep x missing || false"),
+    ("Bash", "grep x missing &"),
+    ("Bash", "grep x < missing"),
+    ("PowerShell", "Select-String -Pattern x; exit 1"),
+    ("PowerShell", "Select-String -Pattern x | Exit-Other"),
+])
+def test_no_match_leaves_out_lines_with_another_possible_source_of_status(tool, command):
+    assert dl.no_match_substratum(tool, command, "Exit code 1") is False
+
+
+def test_no_match_keeps_a_quoted_separator_in_a_standalone_bash_search():
+    assert dl.no_match_substratum("Bash", "grep 'foo;bar' *.txt", "Exit code 1") is True
 
 
 # ---------------------------------------------------------------- the planted control and its pieces

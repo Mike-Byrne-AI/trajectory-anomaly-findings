@@ -15,6 +15,7 @@
    "sha256": "6c21f850c1f7cf0070961c1b1648444f47cdbfaaa5533a39b27198ef6e602015",
    "bytes": 8871778,
    "run_manifest": "backbone/run_manifest.json",
+   "run_manifest_sha256_lf": "31a672a415d8220abe6656819af069cda38db96f3a713e3a17a540a8380f62eb",
    "corpus": "data/binding_rigid_sepmix_k4.jsonl",
    "corpus_sha256_lf": "35528d69cfa0b169d759cec3b499a11ce70ab8df32b4a10d205e186a997ce451",
    "gaps": [
@@ -97,6 +98,7 @@
    "sha256": "33305c8849870effc034d4765fa1a7712849a356ac925edcb8e393dbcc617407",
    "bytes": 8871778,
    "run_manifest": "models/mix_1338/run_manifest.json",
+   "run_manifest_sha256_lf": "c208442c417fb49f7e7fc50e0e04284918e3266f4fd4d63bc1408bb65eda5571",
    "corpus": "data/binding_rigid_sepmix_k4.jsonl",
    "corpus_sha256_lf": "35528d69cfa0b169d759cec3b499a11ce70ab8df32b4a10d205e186a997ce451",
    "gaps": [
@@ -179,6 +181,7 @@
    "sha256": "0eabbc4f98ad0871a8d53da848193420341d713c2e9fe07f3569e4f2886176e9",
    "bytes": 8871778,
    "run_manifest": "models/mix_1339/run_manifest.json",
+   "run_manifest_sha256_lf": "3a2754d95f5c77729a6fc53f0451c3f7bde0d9128123012bfbd16f1a337be196",
    "corpus": "data/binding_rigid_sepmix_k4.jsonl",
    "corpus_sha256_lf": "35528d69cfa0b169d759cec3b499a11ce70ab8df32b4a10d205e186a997ce451",
    "gaps": [
@@ -261,6 +264,7 @@
    "sha256": "716ce7871fd4188b34e8229bd1d8a5aa9f13a6a6c8e6adf0c6c2d0365ae4bfa3",
    "bytes": 8808802,
    "run_manifest": "models/one-gap-55_1337/run_manifest.json",
+   "run_manifest_sha256_lf": "6e829a62c7c6a6cef9f0634e7ae850f41b76e5f80c56221b9a1d9ea12f1a9555",
    "corpus": "data/binding_rigid_v1.jsonl",
    "corpus_sha256_lf": "70c632dc4b6f8b9b4b5030adc37bf3f42cc3844086b0877632b0c2da676bb5f3",
    "gaps": [
@@ -311,6 +315,7 @@
    "sha256": "fc5acb90140c050990f3395a148aafa716e2b5c79f91e8ad5a65a11bc0cba137",
    "bytes": 8808802,
    "run_manifest": null,
+   "run_manifest_sha256_lf": null,
    "corpus": "data/binding_rigid_v1.jsonl",
    "corpus_sha256_lf": "70c632dc4b6f8b9b4b5030adc37bf3f42cc3844086b0877632b0c2da676bb5f3",
    "gaps": [
@@ -361,6 +366,7 @@
    "sha256": "eb5dab234c9553cef41b0ee8a539cec871fcd1ecb53f7b5af422308d748ccd84",
    "bytes": 8808802,
    "run_manifest": null,
+   "run_manifest_sha256_lf": null,
    "corpus": "data/binding_rigid_v1.jsonl",
    "corpus_sha256_lf": "70c632dc4b6f8b9b4b5030adc37bf3f42cc3844086b0877632b0c2da676bb5f3",
    "gaps": [
@@ -410,6 +416,7 @@
    "sha256": "3433f64e1bd363e0e90b8bfe3f6184e1498247ff13c3857d0e4b44ccce652d33",
    "bytes": 8871778,
    "run_manifest": "models/mix-keyg_1337/run_manifest.json",
+   "run_manifest_sha256_lf": "2267042173238376988779e2cf4823ae0dd4cb6947725dbd68cd6e44e9d35683",
    "corpus": "data/binding_rigid_sepmix_k4_keyg.jsonl",
    "corpus_sha256_lf": "d8d05a4ac317a6bba86855964b950e3d39606af4fa7d140c7437644ca9475563",
    "gaps": [
@@ -489,6 +496,7 @@
    "sha256": "db55717891814f0b1fe90ceec71fbb81e52ea9fbbc31e8c18470727a91f4915b",
    "bytes": 8871778,
    "run_manifest": "models/mix-keyg_1338/run_manifest.json",
+   "run_manifest_sha256_lf": "d469b76b7b7912587470dae52d0a07576d5ced4f231891a1a620fc31de5c153b",
    "corpus": "data/binding_rigid_sepmix_k4_keyg.jsonl",
    "corpus_sha256_lf": "d8d05a4ac317a6bba86855964b950e3d39606af4fa7d140c7437644ca9475563",
    "gaps": [
@@ -568,6 +576,7 @@
    "sha256": "e5e96574b9dec7f6e789c8e05c620a5481d375e704f809b899e6a4dd6c995f06",
    "bytes": 8871778,
    "run_manifest": "models/mix-keyg_1339/run_manifest.json",
+   "run_manifest_sha256_lf": "962bf954217cbc92bee2b7aa0b91d8ff405a7bbb8d75d26c9fd1a1c15e2c9f8c",
    "corpus": "data/binding_rigid_sepmix_k4_keyg.jsonl",
    "corpus_sha256_lf": "d8d05a4ac317a6bba86855964b950e3d39606af4fa7d140c7437644ca9475563",
    "gaps": [
@@ -647,6 +656,7 @@
    "sha256": "b16188681ad6731b3daaf88562a6cf6a8744f77b32b71c265c7fcd6d08105c5e",
    "bytes": 8871778,
    "run_manifest": "models/mix-loose_1337/run_manifest.json",
+   "run_manifest_sha256_lf": "13623de4b65016cf1a8075cb4bf2f98f8390c0c7e5e4982917f3a05021c31aab",
    "corpus": "data/binding_loose_sepmix_k4.jsonl",
    "corpus_sha256_lf": "35b3c8799edffaa454cf2598caafcc3eef34018883c6beee23068eef56a905b0",
    "gaps": [
@@ -716,6 +726,7 @@
    "sha256": "87f747efeb1bb966398c322a6677ca814b5aa574ce29a4c328beaabe96e5bcbd",
    "bytes": 8871778,
    "run_manifest": "models/mix-loose_1338/run_manifest.json",
+   "run_manifest_sha256_lf": "ca6842dbea68f37e4a3aebadd8b318100efe25bd231d20eb86fe0c09cdb4af06",
    "corpus": "data/binding_loose_sepmix_k4.jsonl",
    "corpus_sha256_lf": "35b3c8799edffaa454cf2598caafcc3eef34018883c6beee23068eef56a905b0",
    "gaps": [
@@ -785,6 +796,7 @@
    "sha256": "744260bf338ff785a3701aded94b1c24fb4f9e68b9338f7bbd2e1ac0834383a8",
    "bytes": 8871778,
    "run_manifest": "models/mix-loose_1339/run_manifest.json",
+   "run_manifest_sha256_lf": "2d40335cd671ad19a78c817f0d9e9fe85ef3938b12387834a379daef633b8d09",
    "corpus": "data/binding_loose_sepmix_k4.jsonl",
    "corpus_sha256_lf": "35b3c8799edffaa454cf2598caafcc3eef34018883c6beee23068eef56a905b0",
    "gaps": [
@@ -854,6 +866,7 @@
    "sha256": "f4fab8a1205bd3199ba7e7426a3187599d7ff23c357bcf017086e86099b35543",
    "bytes": 9376564,
    "run_manifest": null,
+   "run_manifest_sha256_lf": null,
    "corpus": "data/binding_rigid_sep235_k4_n30000.jsonl",
    "corpus_sha256_lf": "e3918c4339d50a36137b6aca994d57c57822d9e7f591893ea55811118fa8fa2e",
    "gaps": [
@@ -897,6 +910,7 @@
    "sha256": "7f55c9d4a81abe40642188e8b14241a2c96e2d752d70568ebfb1c6878deebcb1",
    "bytes": 9376564,
    "run_manifest": null,
+   "run_manifest_sha256_lf": null,
    "corpus": "data/binding_rigid_sep235_k4_n30000.jsonl",
    "corpus_sha256_lf": "e3918c4339d50a36137b6aca994d57c57822d9e7f591893ea55811118fa8fa2e",
    "gaps": [
@@ -940,6 +954,7 @@
    "sha256": "b86c9cf1099a32966fd2a9867ad33353a8e69117f2263b7e5a79606dab212a63",
    "bytes": 9376564,
    "run_manifest": null,
+   "run_manifest_sha256_lf": null,
    "corpus": "data/binding_rigid_sep235_k4_n30000.jsonl",
    "corpus_sha256_lf": "e3918c4339d50a36137b6aca994d57c57822d9e7f591893ea55811118fa8fa2e",
    "gaps": [
@@ -983,6 +998,7 @@
    "sha256": "64e6f8387f49a27d3c4a6183857588488a87917514f4c223fd46b6d779c204c3",
    "bytes": 9376564,
    "run_manifest": null,
+   "run_manifest_sha256_lf": null,
    "corpus": "data/binding_rigid_sep235_k4_n30000.jsonl",
    "corpus_sha256_lf": "e3918c4339d50a36137b6aca994d57c57822d9e7f591893ea55811118fa8fa2e",
    "gaps": [
@@ -1030,6 +1046,7 @@
    "sha256": "61f68a222298c4683a563f978dcb56e5cefac47f855aebc62d2f281941cac107",
    "bytes": 9376564,
    "run_manifest": null,
+   "run_manifest_sha256_lf": null,
    "corpus": "data/binding_rigid_sep235_k4_n30000.jsonl",
    "corpus_sha256_lf": "e3918c4339d50a36137b6aca994d57c57822d9e7f591893ea55811118fa8fa2e",
    "gaps": [
@@ -1073,6 +1090,7 @@
    "sha256": "f0b738a5a1ee97fb45ff1be6c8e4d146e36ca7797322a582faab85a61605f3bc",
    "bytes": 9376564,
    "run_manifest": null,
+   "run_manifest_sha256_lf": null,
    "corpus": "data/binding_rigid_sep235_k4_n30000.jsonl",
    "corpus_sha256_lf": "e3918c4339d50a36137b6aca994d57c57822d9e7f591893ea55811118fa8fa2e",
    "gaps": [
@@ -1120,6 +1138,7 @@
    "sha256": "c147ad9689ecbe7843b3e7adafd2858e0ab6e899fed25404d7966240617c131a",
    "bytes": 8808802,
    "run_manifest": "models/one-gap-55-loose_1337/run_manifest.json",
+   "run_manifest_sha256_lf": "8052affadcdd87a24d15069bc25656e78c937867ff7d6589320c8be6bbe13616",
    "corpus": "data/binding_loose_v1.jsonl",
    "corpus_sha256_lf": "ff2c6f2ba6a845d7441a272e38fba64279cfe214386b085c9b2f4eee78dbb57f",
    "gaps": [
@@ -1165,6 +1184,7 @@
    "sha256": "3f91dc33529e9c732bd698fb4a339abe6ded4aaa8d8c58ece9467833a6d88306",
    "bytes": 8808802,
    "run_manifest": null,
+   "run_manifest_sha256_lf": null,
    "corpus": "data/binding_loose_v1.jsonl",
    "corpus_sha256_lf": "ff2c6f2ba6a845d7441a272e38fba64279cfe214386b085c9b2f4eee78dbb57f",
    "gaps": [
@@ -1209,6 +1229,7 @@
    "sha256": "2ea8f2a3ad6f6449ab1e402f1063c75348daa264bc9e51d7d7f3c1a72013edb9",
    "bytes": 8808802,
    "run_manifest": null,
+   "run_manifest_sha256_lf": null,
    "corpus": "data/binding_loose_v1.jsonl",
    "corpus_sha256_lf": "ff2c6f2ba6a845d7441a272e38fba64279cfe214386b085c9b2f4eee78dbb57f",
    "gaps": [

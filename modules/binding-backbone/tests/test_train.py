@@ -111,7 +111,7 @@ def test_the_recipe_is_the_one_a_shipped_models_manifest_records(row):
     assert checkpoint["train_session_ids"] == [d["id"] for d in trained_on]
 
 
-def test_a_run_is_read_back_with_its_own_held_out_documents(tmp_path):
+def test_a_run_is_read_back_with_its_own_held_out_documents(tmp_path, monkeypatch):
     """`load_run` on the folder a training run wrote: the model, and the documents the run held out, grouped as
     `load` groups them, ready for a knock-out."""
     from binding_backbone import KnockOuts, load_run
@@ -132,11 +132,38 @@ def test_a_run_is_read_back_with_its_own_held_out_documents(tmp_path):
     with pytest.raises(FileNotFoundError, match="no run_manifest.json"):
         load_run(tmp_path / "nothing")
     manifest = json.loads((tmp_path / "run_manifest.json").read_text(encoding="utf-8"))
-    for change, match in ((dict(recipe="a test"), "can make the corpus again only"),
-                          (dict(data=dict(manifest["data"], sha256_lf="0" * 64)), "is not the one the run")):
-        (tmp_path / "run_manifest.json").write_text(json.dumps(dict(manifest, **change)), encoding="utf-8")
-        with pytest.raises(ValueError, match=match):
-            load_run(tmp_path)
+    monkeypatch.setattr(generate, "sha256", lambda docs: "0" * 64)
+    with pytest.raises(ValueError, match="is not the one the run"):
+        load_run(tmp_path)
+    changed = dict(manifest, recipe="mix-keyg")
+    (tmp_path / "run_manifest.json").write_text(json.dumps(changed), encoding="utf-8")
+    with pytest.raises(ValueError, match="run metadata differs"):
+        load_run(tmp_path)
+
+
+def test_swapped_runs_and_unbound_legacy_pairs_are_refused(tmp_path):
+    from binding_backbone import load_run
+    first, second = tmp_path / "first", tmp_path / "second"
+    docs = small_docs()
+    renamed = [dict(d, tokens=d["tokens"].replace("f", "g")) for d in docs]
+    assert generate.sha256(renamed) != generate.sha256(docs)
+    for out, corpus, recipe in ((first, docs, "mix"), (second, renamed, "mix-keyg")):
+        train(corpus, seed=3, steps=1, out=out, device="cpu", batch_size=4, val_every=1, val_batches=1,
+              model_settings=SMALL, log=quiet, recipe=recipe)
+    (first / "run_manifest.json").write_bytes((second / "run_manifest.json").read_bytes())
+    with pytest.raises(ValueError, match="checkpoint sha256 differs"):
+        load_run(first)
+    # Even copying the checkpoint digest into the swapped manifest does not bind its training metadata.
+    manifest_path = first / "run_manifest.json"
+    manifest = json.loads(manifest_path.read_bytes())
+    manifest["checkpoint_sha256"] = registry.sha256_of(first / "checkpoint.pt")
+    manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+    with pytest.raises(ValueError, match="run metadata differs"):
+        load_run(first)
+    del manifest["checkpoint_sha256"]
+    manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+    with pytest.raises(ValueError, match="unbound.*original trainer version"):
+        load_run(first)
 
 
 def test_a_negative_step_count_is_refused_and_nothing_is_written(tmp_path, capsys):

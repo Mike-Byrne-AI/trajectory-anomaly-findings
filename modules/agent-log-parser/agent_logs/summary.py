@@ -54,7 +54,7 @@ FAILURE_KINDS = (
     ("permission_rule", "blocked by a permission rule"),
     ("user_rejected", "rejected by the user"),
     ("denied_other", "denied for another reason"),
-    ("no_match", "a search that matched nothing (grep, ls, find, ... exit code 1)"),
+    ("no_match", "a possible search with no match (grep, ls, find, ... exit code 1)"),
     ("exit_code", "the command exited non-zero (Exit code N)"),
     ("tool_use_error", "Claude Code refused or could not run the call (<tool_use_error>)"),
     ("empty", "an empty result marked as an error"),

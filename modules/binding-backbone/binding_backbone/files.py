@@ -20,6 +20,7 @@ installed, as long as the copy kept its data files. Every function here that tak
 `models()`; None is the default model.
 """
 import hashlib
+import io
 import json
 import random
 from dataclasses import dataclass, replace
@@ -101,7 +102,8 @@ def read_record(separation, name=None):
 
 def read_run_manifest(name=None, folder=None):
     """A model's run manifest as a dict (see `run_manifest_path`)."""
-    return json.loads(_need(run_manifest_path(name, folder)).read_text(encoding="utf-8"))
+    path = _need(run_manifest_path(name, folder))
+    return json.loads(registry.checked_manifest_bytes(path, registry.model_row(name)))
 
 
 def corpus_matches_training_run(path=None, name=None, folder=None):
@@ -282,7 +284,9 @@ def load_run(folder, split="held_out", device="cpu"):
     the model, the tokenizer and the documents of `split`, grouped by separation. `folder` is the run's `--out`.
 
     The corpus is made again from the recipe the run's manifest names, and has to have the sha256 the manifest
-    records; the split is the one the run stored in its checkpoint."""
+    records; the split is the one the run stored in its checkpoint. The manifest and checkpoint must carry
+    matching digests. Earlier package trainers wrote unbound pairs; use those trainers' matching loaders to
+    inspect archived runs whose provenance you can establish independently."""
     from binding_backbone import generate           # here, so that reading a shipped model imports no generator
     if split not in SPLITS:
         raise ValueError(f"split must be one of {SPLITS}; got {split!r}")
@@ -292,6 +296,16 @@ def load_run(folder, split="held_out", device="cpu"):
             raise FileNotFoundError(f"no {needed} in {folder}: load_run reads the folder a training run wrote "
                                     f"(`python -m binding_backbone.train RECIPE --seed N --out FOLDER`)")
     manifest = json.loads((folder / "run_manifest.json").read_text(encoding="utf-8"))
+    expected_checkpoint = manifest.pop("checkpoint_sha256", None)
+    if not expected_checkpoint:
+        raise ValueError(f"unbound run manifest in {folder}: restore the original bound pair, or use the original "
+                         "trainer version to inspect a legacy run with independently verified provenance")
+    checkpoint_bytes = (folder / "checkpoint.pt").read_bytes()
+    if hashlib.sha256(checkpoint_bytes).hexdigest() != expected_checkpoint:
+        raise ValueError(f"checkpoint sha256 differs from the run manifest in {folder}: restore the matching pair")
+    checkpoint = torch.load(io.BytesIO(checkpoint_bytes), map_location=device, weights_only=True)
+    if checkpoint.get("run_metadata_sha256") != registry.run_metadata_sha256(manifest):
+        raise ValueError(f"run metadata differs from the checkpoint in {folder}: restore the matching bound pair")
     recipe = manifest.get("recipe")
     if recipe not in generate.recipe_names():
         raise ValueError(f"the run in {folder} names the recipe {recipe!r}; load_run can make the corpus again only "
@@ -299,7 +313,6 @@ def load_run(folder, split="held_out", device="cpu"):
     rows = generate.documents(recipe)
     if generate.sha256(rows) != manifest.get("data", {}).get("sha256_lf"):
         raise ValueError(f"the corpus of the recipe {recipe!r} made here is not the one the run in {folder} records")
-    checkpoint = torch.load(folder / "checkpoint.pt", map_location=device, weights_only=True)
     model = TinyTransformer(**checkpoint["config"])
     model.load_state_dict(checkpoint["model_state"])
     model.to(device).eval()

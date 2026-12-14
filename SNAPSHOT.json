@@ -1,8 +1,8 @@
 {
  "name": "trajectory-anomaly-findings",
  "record": "trajectory-anomaly (a private repository)",
- "record_commit": "6146ae91fd004d60871f5948e5383dcffd58d69d",
- "made_on": "2026-12-13",
+ "record_commit": "55a3086f86b3c7640ea47fbdc0969268d289ea05",
+ "made_on": "2026-12-14",
  "files": [
   {
    "path": ".gitattributes",
@@ -16,8 +16,8 @@
   },
   {
    "path": "CITATION.cff",
-   "bytes": 984,
-   "sha256": "9a57ff6bd6229fe654da958cb14d2d3aba68761b64541ec1632402a8c1ec3a1f"
+   "bytes": 953,
+   "sha256": "8b8e7fa07f0731f28a7a5fedcf11d8dd6a0893a61c4446a02ee0a16f5139e152"
   },
   {
    "path": "LICENSE",
@@ -26,8 +26,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 10702,
-   "sha256": "779f4996ed88d405a88c775ad5e4bd4267849def81c001bb3dfc3d6104df004a"
+   "bytes": 10683,
+   "sha256": "afbcf81cb85ce572baf8b994c857fefc1f6e9c5e3c9e5bc263905886b70836e8"
   },
   {
    "path": "docs/.nojekyll",
@@ -62,17 +62,17 @@
   {
    "path": "docs/favicon.svg",
    "bytes": 986,
-   "sha256": "c42dea489a5d8194b671954447d57f4dc0b0d5e1df52b8aaa1758ec5cbb2412d"
+   "sha256": "f9653f8d80ca79a182c769fe40b4f0e493b957baf5b9bd9891ebbf8afde93a14"
   },
   {
    "path": "docs/findings.html",
-   "bytes": 108460,
-   "sha256": "63e90b703463c2b48946d8c454e9b9794a9cd902eacaf56b2486404db6cdfa38"
+   "bytes": 108659,
+   "sha256": "36f5d211c68139e6a69875ddf45ab2ed68dbbf8ffe9fe20028584aca6b850b5e"
   },
   {
    "path": "docs/findings.json",
-   "bytes": 49123,
-   "sha256": "adadaad0ada0cc461d6ed4ed7ae8610c659e1927087cb543efe4ecf0a316f3ea"
+   "bytes": 49312,
+   "sha256": "58ea8f4e6672ba5cd7baf966f553cff410838fa1b655a2540a1fa247e46b9048"
   },
   {
    "path": "docs/fonts/STIXTwoText-OFL.txt",
@@ -102,37 +102,37 @@
   {
    "path": "docs/glossary.html",
    "bytes": 12436,
-   "sha256": "7f59c4769605e1cdbd769e14696b63f09cf77448f55da6bf591a0f3665491eb2"
+   "sha256": "d0f1dabb9e3edff06b149a5c619fc5285b403ffaaaff8757a02a607b7e9b4cc5"
   },
   {
    "path": "docs/index.html",
-   "bytes": 99684,
-   "sha256": "c1c32bbc3c06e510af958ff8d8de0059d80c07294bae8a3f41b441e6bc7e4f13"
+   "bytes": 99712,
+   "sha256": "2cb0012979b4c7ce7bafd9d3bada29d6b222e8e8e9b6f05f72592ba96584dcd0"
   },
   {
    "path": "docs/limits.html",
-   "bytes": 28208,
-   "sha256": "5c2dd7179a8fbfdc03805394fbc57780e8a7d0ce38da18890d1dc57d2acfeecc"
+   "bytes": 28518,
+   "sha256": "ea6cb9928253044760fa6024823f2fd155c4032af3ad8d7e48502f1aaf328cae"
   },
   {
    "path": "docs/modules.html",
-   "bytes": 357284,
-   "sha256": "46856b9b003c6fdee4a8759b843ba8502d94e1f88fe6ee96cf0a54b2b31c6f67"
+   "bytes": 359590,
+   "sha256": "a4112ca3d7df16ef9626885df4846309096964c94e115f443ed657017771325a"
   },
   {
    "path": "docs/modules/agent-log-parser.zip",
-   "bytes": 844890,
-   "sha256": "db4f9190f2fde6df58791acdf702868400c10eac344055c81c3ebab14e1ac9b7"
+   "bytes": 851685,
+   "sha256": "cb5f78c471ac6beb459aed9021aeb4cc780c5c8275642f1a5b26d9d6ccbd5d82"
   },
   {
    "path": "docs/modules/lexical-floor.zip",
-   "bytes": 731282,
-   "sha256": "48dbaebcf87734c8bf9759bc84b947342cfc4a64c2bd3e53cfd67024e97fa746"
+   "bytes": 752568,
+   "sha256": "0ada5ff67495a312e455018864ca226fb5b660dd919a4bc714c33ddd3f7e8a92"
   },
   {
    "path": "docs/quotes.json",
-   "bytes": 169694,
-   "sha256": "b5ecedb5164e790b25b3a7e5748e22cace2080bf94d81f998a08b3e8bb5e03e4"
+   "bytes": 169695,
+   "sha256": "dcb1ad1d7a512c90b72b74efa28a7a37917d25ba20796014a5ffebcbc8f77fc4"
   },
   {
    "path": "docs/site.js",
@@ -141,18 +141,18 @@
   },
   {
    "path": "docs/style.css",
-   "bytes": 44250,
-   "sha256": "210603f72f2cb9660f77029c79cdd9d7ad2d0dc3245d1c20d3de0c813d12bec7"
+   "bytes": 50964,
+   "sha256": "a70e4a839d26967d79de0827419ba5232f6eeee0c70851b0d0889df01fc39783"
   },
   {
    "path": "modules/README.md",
-   "bytes": 6351,
-   "sha256": "2f800c540ddb5971bb3b80fa263a35c5e954c0dc57ecd27585d94c7e76f097e9"
+   "bytes": 6362,
+   "sha256": "b220e143f89d497d8104e9eba55c4487716d91f417e2288bdaf9ccbe511a0a79"
   },
   {
    "path": "modules/agent-log-parser/CHANGES.md",
-   "bytes": 22902,
-   "sha256": "b9435ea9072019da89dd46cc9f0071a10964c311f3beabb8a9c1483dc8524271"
+   "bytes": 23453,
+   "sha256": "777a39488ea39978fadc377b22ccbc0968b11044cb97153d3b516c1e60a20588"
   },
   {
    "path": "modules/agent-log-parser/LICENSE",
@@ -162,22 +162,22 @@
   {
    "path": "modules/agent-log-parser/MANIFEST.json",
    "bytes": 9464,
-   "sha256": "d544d5353e7edf106838dffe49ad25987ae11970a2c39c5280aa0063532ccd99"
+   "sha256": "dc1c92ab4f68291c1912b35e00ba519e5ccdba9dda9b5ac8c0ca6dfb0f198eff"
   },
   {
    "path": "modules/agent-log-parser/NOTES.md",
-   "bytes": 43622,
-   "sha256": "6b345f1e02460e0ca7fc4edd2accee90cda33bf73f163c5686a73363505e83e5"
+   "bytes": 43589,
+   "sha256": "dfccab97a325fc0316a0fc745ce22dcb67851fdf43ce6252657783815942bdea"
   },
   {
    "path": "modules/agent-log-parser/README.md",
    "bytes": 4417,
-   "sha256": "ba6fe269635e6526052cfca2ee43ba6b7bdb32b3ffa442db50955e9313022557"
+   "sha256": "6a96242245dd39870836216308ec4003e15801208ff49647a96965a47391c6ac"
   },
   {
    "path": "modules/agent-log-parser/agent_logs/__init__.py",
    "bytes": 2086,
-   "sha256": "23f35c85a84ae2cb276c92df078c7fc798301201bb189bb9ec1f5b36be593753"
+   "sha256": "e5d122082ad704b1ce0d11adae8b82fee6c636a4a613b4554c141c79f0759330"
   },
   {
    "path": "modules/agent-log-parser/agent_logs/__main__.py",
@@ -206,8 +206,8 @@
   },
   {
    "path": "modules/agent-log-parser/agent_logs/derive_labels.py",
-   "bytes": 99304,
-   "sha256": "4df94e7656a05ce8c5fedc5bb40489c276168bb232fafc88175407c983634e5a"
+   "bytes": 99575,
+   "sha256": "0b40dee9df6e44b201603cd9b292b07c91b384122fa8d478715b979df1025e7a"
   },
   {
    "path": "modules/agent-log-parser/agent_logs/floor_check.py",
@@ -226,13 +226,13 @@
   },
   {
    "path": "modules/agent-log-parser/agent_logs/shell_status.py",
-   "bytes": 70741,
-   "sha256": "46191021e4719922d2b692ee3209b3184d25db071b16867414e6e7d59d84c873"
+   "bytes": 72184,
+   "sha256": "338d03d8c6dd59d99b5c36951579863223bc2af1b116afdeb647f0bd62f48150"
   },
   {
    "path": "modules/agent-log-parser/agent_logs/summary.py",
-   "bytes": 39405,
-   "sha256": "bc9d6831b4bfdefad979b7499a988c13d712ca73c3dfd4e0df149d2fb1ac8d6c"
+   "bytes": 39407,
+   "sha256": "3c242249e89caeb4ed6e3eb60c198553981b506495a62d10de64900e77cd5627"
   },
   {
    "path": "modules/agent-log-parser/config/archives.local.json.example",
@@ -281,8 +281,8 @@
   },
   {
    "path": "modules/agent-log-parser/tests/test_derive_labels.py",
-   "bytes": 36511,
-   "sha256": "64075e910734da3b1d47c79f4373cbb0e1454ab6b0d299faeb6868ec676bb2e6"
+   "bytes": 37275,
+   "sha256": "fa028ad0f95ee93e0a2729902a2d728e909a03643ebf39abf53b6ce34bda9d8e"
   },
   {
    "path": "modules/agent-log-parser/tests/test_exit_status_report.py",
@@ -306,8 +306,8 @@
   },
   {
    "path": "modules/agent-log-parser/tests/test_measured.py",
-   "bytes": 10355,
-   "sha256": "ce43c1cae296ce34f61c94542a9dae561f96ad04a674c3f4f68ed2aba0131b43"
+   "bytes": 10526,
+   "sha256": "55fc0c4a74af696ded7cd1bfa5de16c6cff608d957c55b0f668cc305106825c1"
   },
   {
    "path": "modules/agent-log-parser/tests/test_robustness_logs.py",
@@ -316,8 +316,8 @@
   },
   {
    "path": "modules/agent-log-parser/tests/test_shell_status.py",
-   "bytes": 47803,
-   "sha256": "025f1e9c7049c66ded8767654ad95ef1bc5ef1a0f9e52251966b006fb986b374"
+   "bytes": 51429,
+   "sha256": "2ae535c5e52ed69b94af614a4536af9b450413f2db1a2f72eba450007f151185"
   },
   {
    "path": "modules/agent-log-parser/tests/test_summary.py",
@@ -326,8 +326,8 @@
   },
   {
    "path": "modules/binding-backbone/CHANGES.md",
-   "bytes": 9131,
-   "sha256": "4dae76fb7e01f3bbc5bcb9a3b168d6aa85743196a085638e0727ec535dc67e37"
+   "bytes": 9641,
+   "sha256": "a2c51cf3a90667fe6b1ec8802759a9ff37615e2eb0e4398b22b5b27b489a32d6"
   },
   {
    "path": "modules/binding-backbone/LICENSE",
@@ -336,23 +336,23 @@
   },
   {
    "path": "modules/binding-backbone/MANIFEST.json",
-   "bytes": 16387,
-   "sha256": "428c0d77e15ee64c8ae1fc430e4f493144d0149cee21f635654e1c8c44333e8b"
+   "bytes": 16388,
+   "sha256": "38d0d643a0f5ece1fea82a4bed813fdd3a64043ac7f764c3aabfa21bb044687a"
   },
   {
    "path": "modules/binding-backbone/NOTES.md",
-   "bytes": 47374,
-   "sha256": "b6865588e0876ccfb74857daaa1a9f3e2a2eababa803ca2d27223536e98a22b4"
+   "bytes": 47397,
+   "sha256": "06ac4f98a1e71e616d6dffbea07016cc032180b33152cf72b47b7257192a654f"
   },
   {
    "path": "modules/binding-backbone/README.md",
    "bytes": 8273,
-   "sha256": "f4809b4254621df901d0e48f167ba90ec32a871d372553e0db8eb0756196228c"
+   "sha256": "70e59d30baabeaf65fc5aa857300df564dc2e0988ebb200083f60a46c15b147a"
   },
   {
    "path": "modules/binding-backbone/binding_backbone/__init__.py",
    "bytes": 1807,
-   "sha256": "f463d6f5c992984c69ff1ae641eb5e57ec74b740fbe0427645e5696e35388240"
+   "sha256": "3bfd4b8882466fdd0e047c384aec63a073b6624b0f9999c9d9c1fb71191688f3"
   },
   {
    "path": "modules/binding-backbone/binding_backbone/backbone/checkpoint.pt",
@@ -391,8 +391,8 @@
   },
   {
    "path": "modules/binding-backbone/binding_backbone/files.py",
-   "bytes": 17252,
-   "sha256": "9056a3d2a18673610a67c47e133910ee2e6dbf21c75f20d0d07f716dc772a52f"
+   "bytes": 18315,
+   "sha256": "62f399d54b9e27bbefc0434c76fadec3c6dc15fde6d25d4318d0507d6d1054dd"
   },
   {
    "path": "modules/binding-backbone/binding_backbone/generate.py",
@@ -411,8 +411,8 @@
   },
   {
    "path": "modules/binding-backbone/binding_backbone/models.json",
-   "bytes": 31812,
-   "sha256": "7e27b742dd6730a616c2b6919ce94ff47092393038f1f4dc55b42076d1c0429b"
+   "bytes": 33229,
+   "sha256": "fc93e49653a6624073b4a1637293fe697bbc186f32df9e7d79c75e5573556099"
   },
   {
    "path": "modules/binding-backbone/binding_backbone/models/mix_1338/checkpoint.pt",
@@ -506,8 +506,8 @@
   },
   {
    "path": "modules/binding-backbone/binding_backbone/registry.py",
-   "bytes": 5310,
-   "sha256": "e65fe2378aa258aa416f35d2e2c68514fbae38e0297b637e960ae15d06dfbcc3"
+   "bytes": 6107,
+   "sha256": "848c731ded229a9dd668ad21600207d8113e7711185882ed48ef808fe742339e"
   },
   {
    "path": "modules/binding-backbone/binding_backbone/tokenizer.py",
@@ -516,8 +516,8 @@
   },
   {
    "path": "modules/binding-backbone/binding_backbone/train.py",
-   "bytes": 10340,
-   "sha256": "3c201c7599ca3801a6e547a38306cc192e15b8442a2f53340081b8a577bc0370"
+   "bytes": 10564,
+   "sha256": "a9f3180ae95b6c3e99b78c378377538211d48300b85d79ab42a54241c41cc066"
   },
   {
    "path": "modules/binding-backbone/pyproject.toml",
@@ -571,8 +571,8 @@
   },
   {
    "path": "modules/binding-backbone/tests/test_registry.py",
-   "bytes": 6887,
-   "sha256": "863fcf45c1a14f19559da6b8e54ae9eb6e0319bba17c8b1dce6e99bae6f0361a"
+   "bytes": 7346,
+   "sha256": "839d98e5b6b062f88407745e78aeca56c652993cb704ef5237af59534f98b1bd"
   },
   {
    "path": "modules/binding-backbone/tests/test_tokenizer.py",
@@ -581,13 +581,13 @@
   },
   {
    "path": "modules/binding-backbone/tests/test_train.py",
-   "bytes": 8854,
-   "sha256": "023372a12289b2a57bf342af0c07844cd225765e26eb52d62532f97b1ce432a8"
+   "bytes": 10298,
+   "sha256": "e88cdcfa10befac28cf2fb5b2ae35f5859dd0331f5627c2da42411288023b82f"
   },
   {
    "path": "modules/lexical-floor/CHANGES.md",
-   "bytes": 15136,
-   "sha256": "3f72af54e4e15fd9ae594e7ddd592c650056e1ed5b4d3b5bba96784a257617b2"
+   "bytes": 15708,
+   "sha256": "3eda3bf23027e6d096378c9c455aa9403e6f344e94d6c994aee57a7fe9a1b477"
   },
   {
    "path": "modules/lexical-floor/LICENSE",
@@ -596,18 +596,18 @@
   },
   {
    "path": "modules/lexical-floor/MANIFEST.json",
-   "bytes": 10452,
-   "sha256": "5ea9d76386c49d5a1f650bd1b3cb1391b00094a504bbe8faf1088b77ee2404e7"
+   "bytes": 10744,
+   "sha256": "a31032f4f34a794f9fa7c291af35adb0d0ac981941e09d63e12c5ca375338c1a"
   },
   {
    "path": "modules/lexical-floor/NOTES.md",
-   "bytes": 37786,
-   "sha256": "0cc369fe66099f1d6f5d55393d077b676902443d1e900d375b223bf256e8fca2"
+   "bytes": 38157,
+   "sha256": "0ffe2470562948dc8667917820f8ee5719dc23b1f7cbc3c6cff55d4a16d5c714"
   },
   {
    "path": "modules/lexical-floor/README.md",
-   "bytes": 5608,
-   "sha256": "96a35e4a758d0c76f9cdf2e73ea619b87f45f5e7d93a7a8b60d43e4e163fe968"
+   "bytes": 5711,
+   "sha256": "29b9126a67c4e0c4cc31817e6384a1c99b760d08b11b2e8c470b9caa46f89e5a"
   },
   {
    "path": "modules/lexical-floor/lexical_floor/NOTICE",
@@ -617,7 +617,7 @@
   {
    "path": "modules/lexical-floor/lexical_floor/__init__.py",
    "bytes": 2797,
-   "sha256": "cf68db6c04dad319fc063148f593d9b43e8f5535a5455963bd45a928cd63d728"
+   "sha256": "1ad5dfaec717823cb067ecfc0a0a377e067f00e089dfdd7536485319b62d2edd"
   },
   {
    "path": "modules/lexical-floor/lexical_floor/__main__.py",
@@ -641,18 +641,18 @@
   },
   {
    "path": "modules/lexical-floor/lexical_floor/ctb_download.py",
-   "bytes": 6641,
-   "sha256": "18fc0d4370f3d4d0aff151cd8290a6f4953949a903aa24e5c13cd508b377908d"
+   "bytes": 10090,
+   "sha256": "7dfb71b3f19dfa75fc57b440239ff21de95cdf105b1125e48f81277e74007c1d"
   },
   {
    "path": "modules/lexical-floor/lexical_floor/ctb_rows.py",
-   "bytes": 9136,
-   "sha256": "233261192bc929182bd87bfa5a0e57b6b7260dfa910b7f4521c585683fa05e29"
+   "bytes": 9243,
+   "sha256": "5cd05824ddcf2c7d037aaa97127cea924c85282a19fdc743624801dca8072cf2"
   },
   {
    "path": "modules/lexical-floor/lexical_floor/floor.py",
-   "bytes": 67604,
-   "sha256": "ca7c0fd28cbd94b808e9dcdadfaa46afaeb5d5878a488998babc0cf1f3ada206"
+   "bytes": 67874,
+   "sha256": "fbdb62e140535325ccf34bb8990bea10475d958daa18446625cd4e44b26aaa1f"
   },
   {
    "path": "modules/lexical-floor/lexical_floor/grouped_folds.py",
@@ -676,8 +676,8 @@
   },
   {
    "path": "modules/lexical-floor/lexical_floor/selfcheck.py",
-   "bytes": 20943,
-   "sha256": "f6580c908cc2a2769099a9cc37dc0af13eb37fbfdff60da5ac4ee784087643ca"
+   "bytes": 21164,
+   "sha256": "c9aa6cbde5763689a3bc9a9f1e3c05406bf3ec7d362db144c42bbf427c997bdf"
   },
   {
    "path": "modules/lexical-floor/lexical_floor/tfidf.py",
@@ -715,6 +715,11 @@
    "sha256": "8e5961f448ce9e6bea1df7e3ac0c96337a3a7d80b5bfdc43057e729b201d4ee3"
   },
   {
+   "path": "modules/lexical-floor/tests/test_calibration_rules.py",
+   "bytes": 8320,
+   "sha256": "4575d31b239fe2819776a9a764b8b3d8cadec05c11d8b1c682ad19284b712053"
+  },
+  {
    "path": "modules/lexical-floor/tests/test_compare.py",
    "bytes": 27711,
    "sha256": "48ae162ff9bfc3e3738f36c2fc368189a496718c327f9a8a852e4adf375fb03f"
@@ -726,13 +731,13 @@
   },
   {
    "path": "modules/lexical-floor/tests/test_ctb_download.py",
-   "bytes": 6864,
-   "sha256": "ec1360e0132a542bdcf08423bb11d401ca4b697ead2708d4a08191e63ec0befb"
+   "bytes": 13756,
+   "sha256": "33b86c3ba7bdb61459a379d0eb4a75820418f42d7ad8263bb40eac110e35445d"
   },
   {
    "path": "modules/lexical-floor/tests/test_ctb_rows.py",
-   "bytes": 5766,
-   "sha256": "d2ea8f8696852f1578721460af460a5c56f76a833b06b7300fa9e013fd4fddfa"
+   "bytes": 5858,
+   "sha256": "c94a6043ee75359f451ef7fe39061e17d1fd50e919c5f5241cfb1f41d0102198"
   },
   {
    "path": "modules/lexical-floor/tests/test_grouped_folds.py",
@@ -741,8 +746,8 @@
   },
   {
    "path": "modules/lexical-floor/tests/test_lexical_floor.py",
-   "bytes": 64332,
-   "sha256": "939aab15ed72f1af500db7c6fde7787a48fa2ca0bf18b990557b0413ea53b768"
+   "bytes": 64590,
+   "sha256": "419e532b0a91ec5beb0257a41fd103f71fec508aa4c9e124964b38ecb87e8237"
   },
   {
    "path": "modules/lexical-floor/tests/test_logistic.py",
@@ -766,8 +771,8 @@
   },
   {
    "path": "modules/lexical-floor/tests/test_selfcheck.py",
-   "bytes": 9946,
-   "sha256": "4d1c82570e04f7f7b5882f92ff9c2f2bcd12557f423527262c9b8851ce3d9ad9"
+   "bytes": 10119,
+   "sha256": "373ee8f4941abcec5cd368689354f6f8409b0f8333f219300b64ce2178a78e6e"
   },
   {
    "path": "modules/lexical-floor/tests/test_tfidf.py",
@@ -992,7 +997,7 @@
   {
    "path": "record/modules/agent-log-parser/README.md",
    "bytes": 4417,
-   "sha256": "ba6fe269635e6526052cfca2ee43ba6b7bdb32b3ffa442db50955e9313022557"
+   "sha256": "6a96242245dd39870836216308ec4003e15801208ff49647a96965a47391c6ac"
   },
   {
    "path": "record/modules/agent-log-parser/measured/author_logs.txt",
@@ -1006,8 +1011,8 @@
   },
   {
    "path": "record/modules/binding-backbone/NOTES.md",
-   "bytes": 47374,
-   "sha256": "b6865588e0876ccfb74857daaa1a9f3e2a2eababa803ca2d27223536e98a22b4"
+   "bytes": 47397,
+   "sha256": "06ac4f98a1e71e616d6dffbea07016cc032180b33152cf72b47b7257192a654f"
   },
   {
    "path": "record/modules/binding-backbone/quickstart.py",
@@ -1016,8 +1021,8 @@
   },
   {
    "path": "record/modules/lexical-floor/README.md",
-   "bytes": 5608,
-   "sha256": "96a35e4a758d0c76f9cdf2e73ea619b87f45f5e7d93a7a8b60d43e4e163fe968"
+   "bytes": 5711,
+   "sha256": "29b9126a67c4e0c4cc31817e6384a1c99b760d08b11b2e8c470b9caa46f89e5a"
   },
   {
    "path": "record/modules/lexical-floor/quickstart.py",
@@ -1027,7 +1032,7 @@
   {
    "path": "record/modules/source/agent-log-parser/agent_logs/__init__.py",
    "bytes": 2086,
-   "sha256": "23f35c85a84ae2cb276c92df078c7fc798301201bb189bb9ec1f5b36be593753"
+   "sha256": "e5d122082ad704b1ce0d11adae8b82fee6c636a4a613b4554c141c79f0759330"
   },
   {
    "path": "record/modules/source/agent-log-parser/agent_logs/__main__.py",
@@ -1056,8 +1061,8 @@
   },
   {
    "path": "record/modules/source/agent-log-parser/agent_logs/derive_labels.py",
-   "bytes": 99304,
-   "sha256": "4df94e7656a05ce8c5fedc5bb40489c276168bb232fafc88175407c983634e5a"
+   "bytes": 99575,
+   "sha256": "0b40dee9df6e44b201603cd9b292b07c91b384122fa8d478715b979df1025e7a"
   },
   {
    "path": "record/modules/source/agent-log-parser/agent_logs/floor_check.py",
@@ -1076,18 +1081,18 @@
   },
   {
    "path": "record/modules/source/agent-log-parser/agent_logs/shell_status.py",
-   "bytes": 70741,
-   "sha256": "46191021e4719922d2b692ee3209b3184d25db071b16867414e6e7d59d84c873"
+   "bytes": 72184,
+   "sha256": "338d03d8c6dd59d99b5c36951579863223bc2af1b116afdeb647f0bd62f48150"
   },
   {
    "path": "record/modules/source/agent-log-parser/agent_logs/summary.py",
-   "bytes": 39405,
-   "sha256": "bc9d6831b4bfdefad979b7499a988c13d712ca73c3dfd4e0df149d2fb1ac8d6c"
+   "bytes": 39407,
+   "sha256": "3c242249e89caeb4ed6e3eb60c198553981b506495a62d10de64900e77cd5627"
   },
   {
    "path": "record/modules/source/binding-backbone/binding_backbone/__init__.py",
    "bytes": 1807,
-   "sha256": "f463d6f5c992984c69ff1ae641eb5e57ec74b740fbe0427645e5696e35388240"
+   "sha256": "3bfd4b8882466fdd0e047c384aec63a073b6624b0f9999c9d9c1fb71191688f3"
   },
   {
    "path": "record/modules/source/binding-backbone/binding_backbone/contrast.py",
@@ -1101,8 +1106,8 @@
   },
   {
    "path": "record/modules/source/binding-backbone/binding_backbone/files.py",
-   "bytes": 17252,
-   "sha256": "9056a3d2a18673610a67c47e133910ee2e6dbf21c75f20d0d07f716dc772a52f"
+   "bytes": 18315,
+   "sha256": "62f399d54b9e27bbefc0434c76fadec3c6dc15fde6d25d4318d0507d6d1054dd"
   },
   {
    "path": "record/modules/source/binding-backbone/binding_backbone/generate.py",
@@ -1121,8 +1126,8 @@
   },
   {
    "path": "record/modules/source/binding-backbone/binding_backbone/registry.py",
-   "bytes": 5310,
-   "sha256": "e65fe2378aa258aa416f35d2e2c68514fbae38e0297b637e960ae15d06dfbcc3"
+   "bytes": 6107,
+   "sha256": "848c731ded229a9dd668ad21600207d8113e7711185882ed48ef808fe742339e"
   },
   {
    "path": "record/modules/source/binding-backbone/binding_backbone/tokenizer.py",
@@ -1131,13 +1136,13 @@
   },
   {
    "path": "record/modules/source/binding-backbone/binding_backbone/train.py",
-   "bytes": 10340,
-   "sha256": "3c201c7599ca3801a6e547a38306cc192e15b8442a2f53340081b8a577bc0370"
+   "bytes": 10564,
+   "sha256": "a9f3180ae95b6c3e99b78c378377538211d48300b85d79ab42a54241c41cc066"
   },
   {
    "path": "record/modules/source/lexical-floor/lexical_floor/__init__.py",
    "bytes": 2797,
-   "sha256": "cf68db6c04dad319fc063148f593d9b43e8f5535a5455963bd45a928cd63d728"
+   "sha256": "1ad5dfaec717823cb067ecfc0a0a377e067f00e089dfdd7536485319b62d2edd"
   },
   {
    "path": "record/modules/source/lexical-floor/lexical_floor/__main__.py",
@@ -1156,18 +1161,18 @@
   },
   {
    "path": "record/modules/source/lexical-floor/lexical_floor/ctb_download.py",
-   "bytes": 6641,
-   "sha256": "18fc0d4370f3d4d0aff151cd8290a6f4953949a903aa24e5c13cd508b377908d"
+   "bytes": 10090,
+   "sha256": "7dfb71b3f19dfa75fc57b440239ff21de95cdf105b1125e48f81277e74007c1d"
   },
   {
    "path": "record/modules/source/lexical-floor/lexical_floor/ctb_rows.py",
-   "bytes": 9136,
-   "sha256": "233261192bc929182bd87bfa5a0e57b6b7260dfa910b7f4521c585683fa05e29"
+   "bytes": 9243,
+   "sha256": "5cd05824ddcf2c7d037aaa97127cea924c85282a19fdc743624801dca8072cf2"
   },
   {
    "path": "record/modules/source/lexical-floor/lexical_floor/floor.py",
-   "bytes": 67604,
-   "sha256": "ca7c0fd28cbd94b808e9dcdadfaa46afaeb5d5878a488998babc0cf1f3ada206"
+   "bytes": 67874,
+   "sha256": "fbdb62e140535325ccf34bb8990bea10475d958daa18446625cd4e44b26aaa1f"
   },
   {
    "path": "record/modules/source/lexical-floor/lexical_floor/grouped_folds.py",
@@ -1191,8 +1196,8 @@
   },
   {
    "path": "record/modules/source/lexical-floor/lexical_floor/selfcheck.py",
-   "bytes": 20943,
-   "sha256": "f6580c908cc2a2769099a9cc37dc0af13eb37fbfdff60da5ac4ee784087643ca"
+   "bytes": 21164,
+   "sha256": "c9aa6cbde5763689a3bc9a9f1e3c05406bf3ec7d362db144c42bbf427c997bdf"
   },
   {
    "path": "record/modules/source/lexical-floor/lexical_floor/tfidf.py",
@@ -1214,10 +1219,10 @@
   {
    "path": "binding-backbone.zip",
    "module": "binding-backbone",
-   "tag": "v1.0.0",
-   "url": "https://github.com/Mike-Byrne-AI/trajectory-anomaly-findings/releases/download/v1.0.0/binding-backbone.zip",
-   "bytes": 55880482,
-   "sha256": "17c5015e8ace1811ac30d2c0726a4a0aa3c9f08f646ce21a7e635053d4b8bdc9"
+   "tag": "v1.0.1",
+   "url": "https://github.com/Mike-Byrne-AI/trajectory-anomaly-findings/releases/download/v1.0.1/binding-backbone.zip",
+   "bytes": 55886420,
+   "sha256": "519e134c37e55f0d26807aededa707070cae4a7b6909dcc8b827082573fa0dc2"
   }
  ]
 }

@@ -34,6 +34,7 @@ from torch.utils.data import DataLoader, Dataset
 
 from binding_backbone import generate
 from binding_backbone.model import TinyTransformer
+from binding_backbone.registry import run_metadata_sha256, sha256_of
 from binding_backbone.tokenizer import CharTokenizer
 
 SPLIT_SEED = 42
@@ -140,9 +141,6 @@ def train(docs, seed, steps, out=None, device=None, batch_size=16, lr=3e-4, grad
                     train_session_ids=train_set.names, val_session_ids=val_set.names)
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    torch.save({"model_state": best_state, "config": model.config, "train_session_ids": train_set.names,
-                "val_session_ids": val_set.names, "best_val_step": best_step, "best_val_loss": best_loss,
-                "final_step": step}, out / "checkpoint.pt")
     training = {"steps": steps, "batch_size": batch_size, "lr": lr, "grad_clip": grad_clip, "val_every": val_every,
                 "val_batches": val_batches, "val_fraction": VAL_FRACTION}
     with open(out / "losses.json", "w", encoding="utf-8", newline="\n") as f:
@@ -156,6 +154,11 @@ def train(docs, seed, steps, out=None, device=None, batch_size=16, lr=3e-4, grad
         "result": summary, "torch_version": torch.__version__, "python_version": platform.python_version(),
         "timestamp": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
+    checkpoint_path = out / "checkpoint.pt"
+    torch.save({"model_state": best_state, "config": model.config, "train_session_ids": train_set.names,
+                "val_session_ids": val_set.names, "best_val_step": best_step, "best_val_loss": best_loss,
+                "final_step": step, "run_metadata_sha256": run_metadata_sha256(manifest)}, checkpoint_path)
+    manifest["checkpoint_sha256"] = sha256_of(checkpoint_path)
     with open(out / "run_manifest.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(manifest, f, indent=1)
     log(f"saved {out / 'checkpoint.pt'}: the state at step {best_step}, validation loss {best_loss:.4f}; "

@@ -74,6 +74,7 @@ def test_a_mismatch_writes_nothing_and_removes_stale_rows(tmp_path, monkeypatch,
     assert not (tmp_path / "rows.jsonl").exists() and not (tmp_path / "lexical_rows.jsonl").exists()
     err = capsys.readouterr().err
     assert "Nothing written (earlier lexical_rows.jsonl removed)" in err and "--accept-changed" in err
+    assert "verify and repair staged archives" in err and "ctb_adapter --render-all" in err
     assert cr.main(["--data-dir", str(tmp_path), "--accept-changed"]) == 0
     assert len((tmp_path / "lexical_rows.jsonl").read_text(encoding="utf-8").splitlines()) == 2
     assert "written anyway" in capsys.readouterr().out

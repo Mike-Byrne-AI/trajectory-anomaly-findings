@@ -61,6 +61,21 @@ def sha256_of(path, lf=False):
     return hashlib.sha256(data).hexdigest()
 
 
+def run_metadata_sha256(manifest):
+    """Hash the training metadata before the digest of the finished checkpoint is added."""
+    data = json.dumps(manifest, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    return hashlib.sha256(data).hexdigest()
+
+
+def checked_manifest_bytes(path, row):
+    """Read the registered manifest and verify the same LF-normalized bytes the caller can parse."""
+    data = Path(path).read_bytes().replace(b"\r\n", b"\n")
+    if hashlib.sha256(data).hexdigest() != row["run_manifest_sha256_lf"]:
+        raise ValueError(f"{path} is not the run manifest of {row['name']!r}: its LF-normalized sha256 is not "
+                         f"{row['run_manifest_sha256_lf']}")
+    return data
+
+
 def _outside(row, part, folder):
     folder = folder or os.environ.get(ENV)
     rel = row[part]
@@ -75,6 +90,8 @@ def _outside(row, part, folder):
         raise FileNotFoundError(f"no file at {path} for the model {row['name']!r}")
     if part == "checkpoint" and sha256_of(path) != row["sha256"]:
         raise ValueError(f"{path} is not the checkpoint of {row['name']!r}: its sha256 is not {row['sha256']}")
+    if part == "run_manifest":
+        checked_manifest_bytes(path, row)
     if part == "corpus" and sha256_of(path, lf=True) != row["corpus_sha256_lf"]:
         raise ValueError(f"{path} is not the corpus of {row['name']!r}: with LF line endings its sha256 is not "
                          f"{row['corpus_sha256_lf']}")

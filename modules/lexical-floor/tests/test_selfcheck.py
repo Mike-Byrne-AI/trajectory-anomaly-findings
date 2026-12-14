@@ -22,7 +22,9 @@ def test_the_calibration_file_names_its_build_and_holds_the_sets_the_check_reads
     assert set(cal) >= {"what", "measured_on", "kinds_of_set", "models", "bars", "counts", "self_check"}
     mo = cal["measured_on"]
     assert re.fullmatch(r"[0-9a-f]{64}", mo["zip_sha256"]) and re.fullmatch(r"[0-9a-f]{64}", mo["frozen_design_sha256"])
-    assert mo["command"]["lexical-floor"] == lexical_floor.__version__       # measured on this version's rules
+    assert mo["command"]["lexical-floor"] == selfcheck.CALIBRATION_RULES_VERSION
+    # Package patches can change staging or wording while retaining the measured rules. Their executable
+    # continuity, including defaults and imports, is held separately by test_calibration_rules.py.
     sc = cal["self_check"]
     assert set(sc["cells"]) == set(selfcheck.CELLS) == set(sc["all_200"]) and sc["tolerance"] == selfcheck.TOL
     for cell, recs in sc["cells"].items():

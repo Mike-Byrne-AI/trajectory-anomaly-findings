@@ -21,7 +21,7 @@ from binding_backbone.model import TinyTransformer
 from binding_backbone.registry import default_model, model_file, model_row, models
 from binding_backbone.tokenizer import CharTokenizer
 
-__version__ = "0.4.0"
+__version__ = "0.4.1"
 __all__ = [
     "attention_weights", "Backbone", "CharTokenizer", "checkpoint_path", "corpus_matches_training_run", "corpus_path",
     "default_model", "Documents", "head_outputs", "head_outputs_at", "KnockOut", "KnockOuts", "load", "load_run",

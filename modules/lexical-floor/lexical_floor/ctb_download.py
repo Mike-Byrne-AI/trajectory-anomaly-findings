@@ -1,6 +1,7 @@
 """Download CodeTraceBench's verified split: its manifest and the 992 trajectory archives the manifest lists (about
 0.15 GB), from the Hugging Face dataset `NJU-LINK/CodeTraceBench` (MIT licence), into the data folder. Files
-already there are skipped, so a second run only fills gaps.
+already there are reused only when their size and content hash match the requested revision's Hub metadata.
+A corrupt or stale local file is downloaded again; a second run verifies the cache and fills gaps.
 
     python -m lexical_floor.ctb_download            # needs huggingface_hub, pandas and pyarrow; network access
 
@@ -17,10 +18,14 @@ rows and texts still match the record's.
 
 Only a network error is tried again (a connection that failed or timed out, a server error, a rate limit), four
 times in all. Anything else, such as a file the data set does not hold, fails at once with its message. Exit
-status 1 means the manifest or some archives could not be fetched; run it again.
+status 1 means the manifest or some archives could not be fetched or verified; run it again. A file whose
+downloaded bytes do not match gets at most one forced replacement, then fails. Metadata must be reachable;
+an offline cache alone cannot establish the requested revision. A branch or tag is resolved to the manifest's
+commit once, and every archive is checked and fetched at that same commit.
 """
 import argparse
 import hashlib
+import re
 import sys
 import time
 from pathlib import Path
@@ -58,18 +63,71 @@ def network_error(e) -> bool:
     return bool(names & _NETWORK_NAMES)
 
 
-def fetch(download, name, root, revision, tries=TRIES):
-    """(path, None) of one file of the data set under `root`, or (None, the error): a network error is tried
-    again, up to `tries` times with a growing pause; any other error ends the tries at once."""
+def retry(operation, name, tries=TRIES):
+    """(value, None) or (None, error), with the same bounded retries for metadata and file requests."""
     for attempt in range(1, tries + 1):
         try:
-            return download(DATASET, name, repo_type="dataset", local_dir=str(root), revision=revision), None
+            return operation(), None
         except Exception as e:               # the hub raises many kinds; network_error sorts them
             if not network_error(e) or attempt == tries:
                 return None, e
             print(f"  try {attempt} of {tries} failed for {name} ({type(e).__name__}: {str(e)[:120]}); trying again")
             time.sleep(5 * attempt)
     return None, None
+
+
+def fetch(download, name, root, revision, tries=TRIES, *, force_download=False):
+    """Fetch a file; force a replacement only when cached or downloaded bytes fail verification."""
+    return retry(lambda: download(DATASET, name, repo_type="dataset", local_dir=str(root), revision=revision,
+                                  force_download=force_download), name, tries)
+
+
+def metadata_for(lookup, url_for, name, revision):
+    """Read the requested revision's identity and hash before trusting any local file."""
+    metadata, error = retry(lambda: lookup(url_for(DATASET, name, repo_type="dataset", revision=revision)), name)
+    if metadata is None:
+        return None, error
+    commit, etag, size = (getattr(metadata, field, None) for field in ("commit_hash", "etag", "size"))
+    if (not isinstance(commit, str) or not re.fullmatch(r"[0-9a-f]{40}", commit)
+            or not isinstance(etag, str) or not re.fullmatch(r"[0-9a-f]{40}|[0-9a-f]{64}", etag)
+            or not isinstance(size, int) or isinstance(size, bool) or size < 0):
+        return None, ValueError(f"incomplete or unsupported Hub integrity metadata for {name}")
+    if re.fullmatch(r"[0-9a-f]{40}", revision) and commit != revision:
+        return None, ValueError(f"Hub metadata for {name} names commit {commit}, not requested commit {revision}")
+    return metadata, None
+
+
+def matches_metadata(path, metadata):
+    """Hub ETags name Git blobs (SHA1, with the blob header) or LFS content (SHA256)."""
+    if not path.is_file() or path.stat().st_size != metadata.size:
+        return False
+    h = hashlib.sha1() if len(metadata.etag) == 40 else hashlib.sha256()
+    if len(metadata.etag) == 40:
+        h.update(f"blob {metadata.size}\0".encode("ascii"))
+    with path.open("rb") as fh:
+        for block in iter(lambda: fh.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest() == metadata.etag
+
+
+def verified_fetch(download, name, root, metadata):
+    """Reuse matching bytes, otherwise fetch and verify; allow at most one forced replacement."""
+    dest = root / name
+    try:
+        if not dest.resolve().is_relative_to(root.resolve()) or dest.resolve() == root.resolve():
+            return None, ValueError(f"archive path leaves the data folder: {name}")
+        if matches_metadata(dest, metadata):
+            return str(dest), None
+        force = dest.exists()
+        for forced in ([True] if force else [False, True]):
+            got, error = fetch(download, name, root, metadata.commit_hash, force_download=forced)
+            if got is None:
+                return None, error
+            if Path(got).resolve() == dest.resolve() and matches_metadata(dest, metadata):
+                return str(dest), None
+        return None, ValueError(f"content does not match Hub size and hash for {name} at {metadata.commit_hash}")
+    except OSError as error:
+        return None, error
 
 
 def main(argv=None):
@@ -85,14 +143,17 @@ def main(argv=None):
     try:
         import pandas as pd
         import pyarrow  # noqa: F401  (pandas reads the parquet manifest through it)
-        from huggingface_hub import hf_hub_download
+        from huggingface_hub import get_hf_file_metadata, hf_hub_download, hf_hub_url
     except ImportError as e:
         print(f"{PROG}: error: {e}; python -m pip install huggingface_hub pandas pyarrow", file=sys.stderr)
         return 2
 
     root = Path(a.data_dir)
     root.mkdir(parents=True, exist_ok=True)
-    got, err = fetch(hf_hub_download, MANIFEST_NAME, root, a.revision)
+    metadata, err = metadata_for(get_hf_file_metadata, hf_hub_url, MANIFEST_NAME, a.revision)
+    got = None
+    if metadata is not None:
+        got, err = verified_fetch(hf_hub_download, MANIFEST_NAME, root, metadata)
     if got is None:
         print(f"{PROG}: error: could not fetch the manifest at revision {a.revision} ({type(err).__name__}: "
               f"{str(err)[:300]})", file=sys.stderr)
@@ -104,15 +165,15 @@ def main(argv=None):
         if not a.accept_changed:
             print("stopped before downloading any archive; pass --accept-changed to go on anyway")
             return 3
+    revision = metadata.commit_hash
     paths = [p for p in pd.read_parquet(manifest).artifact_path.dropna().tolist()]
     print(f"manifest {manifest.name}: {len(paths)} archives listed")
     ok = failed = 0
     for i, p in enumerate(paths, 1):
-        dest = root / p
-        if dest.exists() and dest.stat().st_size > 0:
-            ok += 1
-            continue
-        got, err = fetch(hf_hub_download, p, root, a.revision)
+        metadata, err = metadata_for(get_hf_file_metadata, hf_hub_url, p, revision)
+        got = None
+        if metadata is not None:
+            got, err = verified_fetch(hf_hub_download, p, root, metadata)
         if got is not None:
             ok += 1
         else:
@@ -122,7 +183,7 @@ def main(argv=None):
             print(f"  {i}/{len(paths)}: {ok} staged, {failed} failed", flush=True)
     print(f"done: {ok} staged, {failed} failed, under {root.resolve()}")
     if failed:
-        print("run it again to fetch the failed archives (staged files are skipped)")
+        print("run it again to verify staged files and retry failed archives (mismatched files are refreshed)")
     return 0 if failed == 0 else 1
 
 

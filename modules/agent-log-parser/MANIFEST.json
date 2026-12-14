@@ -1,7 +1,7 @@
 {
   "id": "agent-log-parser",
   "record": "trajectory-anomaly (a private repository)",
-  "record_commit": "d830e7b881f65f61e55f2aab5ebeda60253d2d91",
+  "record_commit": "860dca7c25fcac3c2e7a16021e8d68c40351ae8c",
   "copied": "code from modules/source, a fork of the record's files maintained as tools (each code row says whether it still matches the record); artifacts copied from the record; text with LF line endings, binary byte for byte",
   "forked_from_commit": "d7b0eb0be0d09e70be974f4456e3bc1a70f439fa",
   "files": [
@@ -10,7 +10,7 @@
       "from": "modules/source/agent-log-parser/agent_logs/__init__.py",
       "role": "ship",
       "bytes": 2086,
-      "sha256": "23f35c85a84ae2cb276c92df078c7fc798301201bb189bb9ec1f5b36be593753",
+      "sha256": "e5d122082ad704b1ce0d11adae8b82fee6c636a4a613b4554c141c79f0759330",
       "record": "new"
     },
     {
@@ -52,8 +52,8 @@
       "path": "agent_logs/derive_labels.py",
       "from": "modules/source/agent-log-parser/agent_logs/derive_labels.py",
       "role": "ship",
-      "bytes": 99304,
-      "sha256": "4df94e7656a05ce8c5fedc5bb40489c276168bb232fafc88175407c983634e5a",
+      "bytes": 99575,
+      "sha256": "0b40dee9df6e44b201603cd9b292b07c91b384122fa8d478715b979df1025e7a",
       "record": "changed",
       "renamed_from": "tools/derive_labels.py"
     },
@@ -77,16 +77,16 @@
       "path": "agent_logs/shell_status.py",
       "from": "modules/source/agent-log-parser/agent_logs/shell_status.py",
       "role": "ship",
-      "bytes": 70741,
-      "sha256": "46191021e4719922d2b692ee3209b3184d25db071b16867414e6e7d59d84c873",
+      "bytes": 72184,
+      "sha256": "338d03d8c6dd59d99b5c36951579863223bc2af1b116afdeb647f0bd62f48150",
       "record": "new"
     },
     {
       "path": "agent_logs/summary.py",
       "from": "modules/source/agent-log-parser/agent_logs/summary.py",
       "role": "ship",
-      "bytes": 39405,
-      "sha256": "bc9d6831b4bfdefad979b7499a988c13d712ca73c3dfd4e0df149d2fb1ac8d6c",
+      "bytes": 39407,
+      "sha256": "3c242249e89caeb4ed6e3eb60c198553981b506495a62d10de64900e77cd5627",
       "record": "new"
     },
     {
@@ -169,8 +169,8 @@
       "path": "tests/test_derive_labels.py",
       "from": "modules/source/agent-log-parser/tests/test_derive_labels.py",
       "role": "test",
-      "bytes": 36511,
-      "sha256": "64075e910734da3b1d47c79f4373cbb0e1454ab6b0d299faeb6868ec676bb2e6",
+      "bytes": 37275,
+      "sha256": "fa028ad0f95ee93e0a2729902a2d728e909a03643ebf39abf53b6ce34bda9d8e",
       "record": "changed"
     },
     {
@@ -209,8 +209,8 @@
       "path": "tests/test_measured.py",
       "from": "modules/source/agent-log-parser/tests/test_measured.py",
       "role": "test",
-      "bytes": 10355,
-      "sha256": "ce43c1cae296ce34f61c94542a9dae561f96ad04a674c3f4f68ed2aba0131b43",
+      "bytes": 10526,
+      "sha256": "55fc0c4a74af696ded7cd1bfa5de16c6cff608d957c55b0f668cc305106825c1",
       "record": "new"
     },
     {
@@ -225,8 +225,8 @@
       "path": "tests/test_shell_status.py",
       "from": "modules/source/agent-log-parser/tests/test_shell_status.py",
       "role": "test",
-      "bytes": 47803,
-      "sha256": "025f1e9c7049c66ded8767654ad95ef1bc5ef1a0f9e52251966b006fb986b374",
+      "bytes": 51429,
+      "sha256": "2ae535c5e52ed69b94af614a4536af9b450413f2db1a2f72eba450007f151185",
       "record": "new"
     },
     {

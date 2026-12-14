@@ -24,7 +24,7 @@ from agent_logs.label import label_my_logs, read_my_logs
 from agent_logs.shell_status import NotRead, read_command, read_commands, shell_field
 from agent_logs.summary import details_out, summarize_out, summarize_rows, write_summary
 
-__version__ = "0.5.0"
+__version__ = "0.5.1"
 __all__ = [
     "build_snapshot", "derive", "details_out", "Event", "judge_planted_control", "label_my_logs", "load_snapshot",
     "NotRead", "parse_file", "parse_pinned", "parse_rollout", "parse_session", "planted_control", "planted_control_verdict",

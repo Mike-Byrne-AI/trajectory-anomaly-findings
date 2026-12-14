@@ -184,6 +184,9 @@ def test_the_permuted_control_exposes_group_memorisation():
     vals = r["permuted_control_values"]
     assert len(vals) == 3 and r["permuted_control_auroc"] == pytest.approx(np.mean(vals))
     assert r["control_gap"] == pytest.approx(r["permuted_control_auroc"] - r["fold_mean_auroc"])
+    interpretation = next(x for x in lf.report_lines(r) if x.startswith("A control far above"))
+    assert "same groups" in interpretation and "does not establish memorisation" in interpretation
+    assert "The grouped score is the floor." in interpretation
     assert r["control_folds"] == [lf.permuted_grouping(groups, 5, seed) for seed in (1, 2, 3)]
     assert len(r["penalty"]["control"]) == 3 and all(len(c["m"]) == 5 for c in r["penalty"]["control"])
     line = next(x for x in lf.report_lines(r) if x.startswith("permuted control AUROC"))

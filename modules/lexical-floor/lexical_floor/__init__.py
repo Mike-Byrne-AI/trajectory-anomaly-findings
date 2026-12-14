@@ -31,7 +31,7 @@ from lexical_floor.ngrams import top_ngram_lines
 from lexical_floor.grouped_folds import grouped_kfold, permuted_grouping
 from lexical_floor.metrics import auroc_rank, cluster_bootstrap_auroc_ci, corrected_t, within_group_auroc
 
-__version__ = "0.4.0"
+__version__ = "0.4.1"
 __all__ = [
     "lexical_floor", "compare", "report_lines", "compare_lines", "top_ngram_lines", "gap_line",
     "read_rows", "read_scores", "write_folds", "floor_folds", "resolve_settings",

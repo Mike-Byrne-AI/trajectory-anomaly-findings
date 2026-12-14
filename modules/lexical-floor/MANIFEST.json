@@ -1,7 +1,7 @@
 {
   "id": "lexical-floor",
   "record": "trajectory-anomaly (a private repository)",
-  "record_commit": "d830e7b881f65f61e55f2aab5ebeda60253d2d91",
+  "record_commit": "c798929827fdecd92c6d15b711e0cd3c3f421bd1",
   "copied": "code from modules/source, a fork of the record's files maintained as tools (each code row says whether it still matches the record); artifacts copied from the record; text with LF line endings, binary byte for byte",
   "forked_from_commit": "d7b0eb0be0d09e70be974f4456e3bc1a70f439fa",
   "files": [
@@ -10,7 +10,7 @@
       "from": "modules/source/lexical-floor/lexical_floor/__init__.py",
       "role": "ship",
       "bytes": 2797,
-      "sha256": "cf68db6c04dad319fc063148f593d9b43e8f5535a5455963bd45a928cd63d728",
+      "sha256": "1ad5dfaec717823cb067ecfc0a0a377e067f00e089dfdd7536485319b62d2edd",
       "record": "new"
     },
     {
@@ -42,8 +42,8 @@
       "path": "lexical_floor/ctb_download.py",
       "from": "modules/source/lexical-floor/lexical_floor/ctb_download.py",
       "role": "ship",
-      "bytes": 6641,
-      "sha256": "18fc0d4370f3d4d0aff151cd8290a6f4953949a903aa24e5c13cd508b377908d",
+      "bytes": 10090,
+      "sha256": "7dfb71b3f19dfa75fc57b440239ff21de95cdf105b1125e48f81277e74007c1d",
       "record": "changed",
       "renamed_from": "tools/ctb_download.py"
     },
@@ -51,8 +51,8 @@
       "path": "lexical_floor/ctb_rows.py",
       "from": "modules/source/lexical-floor/lexical_floor/ctb_rows.py",
       "role": "ship",
-      "bytes": 9136,
-      "sha256": "233261192bc929182bd87bfa5a0e57b6b7260dfa910b7f4521c585683fa05e29",
+      "bytes": 9243,
+      "sha256": "5cd05824ddcf2c7d037aaa97127cea924c85282a19fdc743624801dca8072cf2",
       "record": "changed",
       "renamed_from": "tools/ctb_rows.py"
     },
@@ -60,8 +60,8 @@
       "path": "lexical_floor/floor.py",
       "from": "modules/source/lexical-floor/lexical_floor/floor.py",
       "role": "ship",
-      "bytes": 67604,
-      "sha256": "ca7c0fd28cbd94b808e9dcdadfaa46afaeb5d5878a488998babc0cf1f3ada206",
+      "bytes": 67874,
+      "sha256": "fbdb62e140535325ccf34bb8990bea10475d958daa18446625cd4e44b26aaa1f",
       "record": "changed",
       "renamed_from": "tools/lexical_floor.py"
     },
@@ -104,8 +104,8 @@
       "path": "lexical_floor/selfcheck.py",
       "from": "modules/source/lexical-floor/lexical_floor/selfcheck.py",
       "role": "ship",
-      "bytes": 20943,
-      "sha256": "f6580c908cc2a2769099a9cc37dc0af13eb37fbfdff60da5ac4ee784087643ca",
+      "bytes": 21164,
+      "sha256": "c9aa6cbde5763689a3bc9a9f1e3c05406bf3ec7d362db144c42bbf427c997bdf",
       "record": "new"
     },
     {
@@ -167,6 +167,14 @@
       "why": "PyTorch's, for the L-BFGS that `lexical_floor/logistic.py` ports"
     },
     {
+      "path": "tests/test_calibration_rules.py",
+      "from": "modules/source/lexical-floor/tests/test_calibration_rules.py",
+      "role": "test",
+      "bytes": 8320,
+      "sha256": "4575d31b239fe2819776a9a764b8b3d8cadec05c11d8b1c682ad19284b712053",
+      "record": "new"
+    },
+    {
       "path": "tests/test_compare.py",
       "from": "modules/source/lexical-floor/tests/test_compare.py",
       "role": "test",
@@ -186,16 +194,16 @@
       "path": "tests/test_ctb_download.py",
       "from": "modules/source/lexical-floor/tests/test_ctb_download.py",
       "role": "test",
-      "bytes": 6864,
-      "sha256": "ec1360e0132a542bdcf08423bb11d401ca4b697ead2708d4a08191e63ec0befb",
+      "bytes": 13756,
+      "sha256": "33b86c3ba7bdb61459a379d0eb4a75820418f42d7ad8263bb40eac110e35445d",
       "record": "changed"
     },
     {
       "path": "tests/test_ctb_rows.py",
       "from": "modules/source/lexical-floor/tests/test_ctb_rows.py",
       "role": "test",
-      "bytes": 5766,
-      "sha256": "d2ea8f8696852f1578721460af460a5c56f76a833b06b7300fa9e013fd4fddfa",
+      "bytes": 5858,
+      "sha256": "c94a6043ee75359f451ef7fe39061e17d1fd50e919c5f5241cfb1f41d0102198",
       "record": "changed"
     },
     {
@@ -210,8 +218,8 @@
       "path": "tests/test_lexical_floor.py",
       "from": "modules/source/lexical-floor/tests/test_lexical_floor.py",
       "role": "test",
-      "bytes": 64332,
-      "sha256": "939aab15ed72f1af500db7c6fde7787a48fa2ca0bf18b990557b0413ea53b768",
+      "bytes": 64590,
+      "sha256": "419e532b0a91ec5beb0257a41fd103f71fec508aa4c9e124964b38ecb87e8237",
       "record": "changed"
     },
     {
@@ -251,8 +259,8 @@
       "path": "tests/test_selfcheck.py",
       "from": "modules/source/lexical-floor/tests/test_selfcheck.py",
       "role": "test",
-      "bytes": 9946,
-      "sha256": "4d1c82570e04f7f7b5882f92ff9c2f2bcd12557f423527262c9b8851ce3d9ad9",
+      "bytes": 10119,
+      "sha256": "373ee8f4941abcec5cd368689354f6f8409b0f8333f219300b64ce2178a78e6e",
       "record": "new"
     },
     {

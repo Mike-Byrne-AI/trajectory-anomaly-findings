@@ -54,6 +54,8 @@ def test_it_names_only_built_in_tools_and_the_commands_own_kinds_of_failure():
                          for n in named), named
     start = next(i for i, l in enumerate(lines) if l.strip().startswith("kind of failure"))
     kinds = {text for _key, text in FAILURE_KINDS}
+    # The frozen author run used this label before new summaries qualified the inference.
+    kinds.add("a search that matched nothing (grep, ls, find, ... exit code 1)")
     for line in lines[start + 1:]:
         if not line.strip():
             break

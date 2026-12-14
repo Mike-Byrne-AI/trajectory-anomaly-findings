@@ -768,10 +768,13 @@ def parse(command) -> list:
     return _parse(command)[0]
 
 
-def _parse(command) -> tuple:
+def _parse(command, *, allow_redirects=True) -> tuple:
     """(the tree, whether a saved exit status is read inside ``[[ ]]``, ``(( ))`` or a ``case`` word)."""
     lexer = _Lexer(command)
-    parser = _Parser(lexer.tokens(), lexer.redirects)
+    tokens = lexer.tokens()
+    if not allow_redirects and lexer.redirects:
+        raise NotRead("unsupported")
+    parser = _Parser(tokens, lexer.redirects)
     lists = parser.parse_list()
     if parser.peek() is not None:
         raise NotRead("syntax")
@@ -850,10 +853,15 @@ def _role(prog) -> str:
 _PASSES_STATUS_ON = ([], ["$?"], ["${?}"])       # the arguments of an `exit` that keeps the status it finds
 _READONLY = frozenset({"SHELLOPTS", "BASHOPTS", "BASH_VERSINFO", "EUID", "UID", "PPID"})
 # what each pure filter may be given and still not fail on its own: options that take no file and no pattern
-_FILTER_OPTIONS = {"tail": r"-\d{1,9}|-[nc]\+?\d{1,9}", "head": r"-\d{1,9}|-[nc]\d{1,9}", "wc": r"-[lwcmL]+",
+_FOLD_WIDTH = r"(?=[0-9]{1,6}$)0*[1-9][0-9]*"            # GNU fold refuses zero, including all-zero spellings
+_LEGACY_COUNT = r"-[0-9]{1,9}"                            # head and tail accept this form as a standalone option
+_FILTER_OPTIONS = {"tail": r"-[nc]\+?[0-9]{1,9}", "head": r"-[nc][0-9]{1,9}",
+                   "wc": r"-[lwcmL]+",
                    "sort": r"-[bdfghMnRrVu]+", "uniq": r"-[cdiu]+", "cat": r"-[nbs]+", "nl": None,
-                   "fold": r"-s|-w\d{1,6}", "fmt": None}
+                   "fold": rf"-s|-w{_FOLD_WIDTH}", "fmt": None}
 _FILTER_VALUES = {"tail": ("-n", "-c"), "head": ("-n", "-c"), "fold": ("-w",)}     # options followed by a number
+_SORT_ORDERS = frozenset("ghMnRV")                        # GNU sort refuses two distinct ordering modes
+_SORT_DICTIONARY_CONFLICTS = frozenset("ghMn")            # GNU sort also refuses -d with any of these modes
 _STATUS_WORD = re.compile(r"\$\?|\$\{\?\}|PIPESTATUS|pipestatus")
 _HIDDEN = {name: (False, name) for name in WHY}
 _REACHES = (True, None)
@@ -888,6 +896,16 @@ def _only_simple(pipe, name=None):
         return None
     words = pipe["stages"][0]["words"]
     return words if name is None or program_of(words)[0] == name else None
+
+
+def is_standalone_command(command) -> bool:
+    """Whether one simple command supplies the line's status, with no redirection that can fail first."""
+    try:
+        lists, _ = _parse(command, allow_redirects=False)
+    except (NotRead, RecursionError, IndexError):
+        return False
+    return (len(lists) == 1 and not lists[0]["background"] and len(lists[0]["pipes"]) == 1
+            and _only_simple(lists[0]["pipes"][0]) is not None)
 
 
 def _describe(words) -> tuple:
@@ -1289,12 +1307,22 @@ def filter_status(lists, command="") -> bool:
 def _pure_filter(words) -> bool:
     """One of ``PURE_FILTERS`` as a bare word, given only options that cannot make it fail: no file to read, no
     pattern, no variable (``tail -5``, ``head -n 20``, ``sort -u``, ``wc -l``; not ``head 20``, ``sort -k2``)."""
-    name = _bare(words[0])
+    name = words[0]
     if name not in PURE_FILTERS:
         return False
-    args, k = [_plain(w) for w in words[1:]], 0
+    args, k = words[1:], 0
+    if name in ("head", "tail") and len(args) == 1 and re.fullmatch(_LEGACY_COUNT, args[0]):
+        return True
+    if name == "sort":
+        flags = set("".join(args))
+        if len(_SORT_ORDERS & flags) > 1 or ("d" in flags and _SORT_DICTIONARY_CONFLICTS & flags):
+            return False
     while k < len(args):
-        if args[k] in _FILTER_VALUES.get(name, ()) and k + 1 < len(args) and re.fullmatch(r"\+?\d{1,9}", args[k + 1]):
+        if args[k] in _FILTER_VALUES.get(name, ()) and k + 1 < len(args):
+            value = args[k + 1]
+            pattern = rf"\+?{_FOLD_WIDTH}" if name == "fold" else r"\+?[0-9]{1,9}"
+            if not re.fullmatch(pattern, value):
+                return False
             k += 2
             continue
         if not _FILTER_OPTIONS[name] or not re.fullmatch(_FILTER_OPTIONS[name], args[k]):

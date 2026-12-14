@@ -29,13 +29,13 @@ The first reads the Claude Code logs under `~/.claude` (`--claude-root` names an
         every counted command's status reaches the call's   2,411   72.1 %   failed    186   7.71 %
         no counted command's does                             932   27.9 %   failed      0   0.00 %
 
-Part of what `python quickstart.py` printed on the build box on 2026-12-06; `NOTES.md` has all of it. The last digits may differ on another machine.
+Part of what `python quickstart.py` printed on the build box on 2026-12-14; `NOTES.md` has all of it. The last digits may differ on another machine.
 
 The logs are made up by the quick start, so these numbers mean nothing about real use. `measured/author_logs.txt` holds the same lines for its author's logs.
 
 ## More
 
-`NOTES.md` has the rest, under these headings: The counts on its author's logs; With `--floor`, on its author's logs; From Python; What it does; Install and test; What the quick start prints; Good to know; What is in the folder; Where this comes from; Tests, as run on 2026-12-06. `CHANGES.md` lists what changed since the code was forked from the research record.
+`NOTES.md` has the rest, under these headings: The counts on its author's logs; With `--floor`, on its author's logs; From Python; What it does; Install and test; What the quick start prints; Good to know; What is in the folder; Where this comes from; Tests, as run on 2026-12-14. `CHANGES.md` lists what changed since the code was forked from the research record.
 
 ## Licence
 

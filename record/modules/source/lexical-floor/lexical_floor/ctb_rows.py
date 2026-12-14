@@ -149,7 +149,8 @@ def main(argv=None):
             (data_dir / name).unlink()
         print("Nothing written" + (f" (earlier {' and '.join(removed)} removed)" if removed else "") +
               ": the data differs from the record's, so the floor would not reproduce its number. Re-run "
-              "python -m lexical_floor.ctb_download to fill a partial download, or pass --accept-changed to write these "
+              "python -m lexical_floor.ctb_download to verify and repair staged archives, then rerun "
+              "python -m lexical_floor.ctb_adapter --render-all and this rows step, or pass --accept-changed to write these "
               "rows anyway.",
               file=sys.stderr)
         return 3

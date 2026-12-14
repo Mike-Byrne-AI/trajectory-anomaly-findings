@@ -1,7 +1,7 @@
 {
   "id": "binding-backbone",
   "record": "trajectory-anomaly (a private repository)",
-  "record_commit": "d830e7b881f65f61e55f2aab5ebeda60253d2d91",
+  "record_commit": "860dca7c25fcac3c2e7a16021e8d68c40351ae8c",
   "copied": "code from modules/source, a fork of the record's files maintained as tools (each code row says whether it still matches the record); artifacts copied from the record; text with LF line endings, binary byte for byte",
   "forked_from_commit": "d7b0eb0be0d09e70be974f4456e3bc1a70f439fa",
   "files": [
@@ -10,7 +10,7 @@
       "from": "modules/source/binding-backbone/binding_backbone/__init__.py",
       "role": "ship",
       "bytes": 1807,
-      "sha256": "f463d6f5c992984c69ff1ae641eb5e57ec74b740fbe0427645e5696e35388240",
+      "sha256": "3bfd4b8882466fdd0e047c384aec63a073b6624b0f9999c9d9c1fb71191688f3",
       "record": "new"
     },
     {
@@ -33,8 +33,8 @@
       "path": "binding_backbone/files.py",
       "from": "modules/source/binding-backbone/binding_backbone/files.py",
       "role": "ship",
-      "bytes": 17252,
-      "sha256": "9056a3d2a18673610a67c47e133910ee2e6dbf21c75f20d0d07f716dc772a52f",
+      "bytes": 18315,
+      "sha256": "62f399d54b9e27bbefc0434c76fadec3c6dc15fde6d25d4318d0507d6d1054dd",
       "record": "new"
     },
     {
@@ -66,8 +66,8 @@
       "path": "binding_backbone/registry.py",
       "from": "modules/source/binding-backbone/binding_backbone/registry.py",
       "role": "ship",
-      "bytes": 5310,
-      "sha256": "e65fe2378aa258aa416f35d2e2c68514fbae38e0297b637e960ae15d06dfbcc3",
+      "bytes": 6107,
+      "sha256": "848c731ded229a9dd668ad21600207d8113e7711185882ed48ef808fe742339e",
       "record": "new"
     },
     {
@@ -83,8 +83,8 @@
       "path": "binding_backbone/train.py",
       "from": "modules/source/binding-backbone/binding_backbone/train.py",
       "role": "ship",
-      "bytes": 10340,
-      "sha256": "3c201c7599ca3801a6e547a38306cc192e15b8442a2f53340081b8a577bc0370",
+      "bytes": 10564,
+      "sha256": "a9f3180ae95b6c3e99b78c378377538211d48300b85d79ab42a54241c41cc066",
       "record": "new"
     },
     {
@@ -100,8 +100,8 @@
       "path": "binding_backbone/models.json",
       "from": "modules/source/binding-backbone/binding_backbone/models.json",
       "role": "support",
-      "bytes": 31812,
-      "sha256": "7e27b742dd6730a616c2b6919ce94ff47092393038f1f4dc55b42076d1c0429b",
+      "bytes": 33229,
+      "sha256": "fc93e49653a6624073b4a1637293fe697bbc186f32df9e7d79c75e5573556099",
       "why": "the list of models: each one's files, sha256, training settings, result files and the heads its answer needs",
       "record": "new"
     },
@@ -368,8 +368,8 @@
       "path": "tests/test_registry.py",
       "from": "modules/source/binding-backbone/tests/test_registry.py",
       "role": "test",
-      "bytes": 6887,
-      "sha256": "863fcf45c1a14f19559da6b8e54ae9eb6e0319bba17c8b1dce6e99bae6f0361a",
+      "bytes": 7346,
+      "sha256": "839d98e5b6b062f88407745e78aeca56c652993cb704ef5237af59534f98b1bd",
       "record": "new"
     },
     {
@@ -384,8 +384,8 @@
       "path": "tests/test_train.py",
       "from": "modules/source/binding-backbone/tests/test_train.py",
       "role": "test",
-      "bytes": 8854,
-      "sha256": "023372a12289b2a57bf342af0c07844cd225765e26eb52d62532f97b1ce432a8",
+      "bytes": 10298,
+      "sha256": "e88cdcfa10befac28cf2fb5b2ae35f5859dd0331f5627c2da42411288023b82f",
       "record": "new"
     },
     {

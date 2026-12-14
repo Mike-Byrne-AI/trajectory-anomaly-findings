@@ -32,9 +32,9 @@ The first is the floor. It chooses each fold's penalty on inner folds of that fo
     per fold                    0.516, 0.561, 0.670, 0.547, 0.667
     permuted control AUROC      0.782   lowest 0.777, highest 0.790 of 3 shuffles (the same fit on folds with the group ids shuffled across rows, so a group's rows sit on both sides of a split)
     gap                         +0.191   a split that ignores groups would report 0.191 higher
-    A control far above the grouped score means the bag can memorise groups. The grouped score is the floor.
+    A control far above the grouped score shows higher scores when rows from the same groups can enter both training and evaluation. The gap alone does not establish memorisation. The grouped score is the floor.
 
-Part of what `python quickstart.py` printed on the build box on 2026-12-06; `NOTES.md` has all of it. The last digits may differ on another machine.
+Part of what `python quickstart.py` printed on the build box on 2026-12-14; `NOTES.md` has all of it. The last digits may differ on another machine.
 
 The rows are made up. A call fails more often when it reads a missing path, which its own text shows, and ten of the forty projects fail far more often, which only memory of the session can use: hence `0.592` with sessions held out whole and `0.782` with them ignored.
 
@@ -47,7 +47,7 @@ The rows are made up. A call fails more often when it reads a missing path, whic
 
 ## More
 
-`NOTES.md` has the rest, under these headings: What was measured; From Python; A scikit-learn model against the floor; What it does; Install and test; What the quick start prints; Good to know; What is in the folder; Where this comes from; Tests, as run on 2026-12-06. `CHANGES.md` lists what changed since the code was forked from the research record.
+`NOTES.md` has the rest, under these headings: What was measured; From Python; A scikit-learn model against the floor; What it does; Install and test; What the quick start prints; Good to know; What is in the folder; Where this comes from; Tests, as run on 2026-12-14. `CHANGES.md` lists what changed since the code was forked from the research record.
 
 ## Licence
 

@@ -23,9 +23,10 @@ per-fold AUROCs, with a 95% interval (a t interval over the folds, widened for t
 share); the AUROC inside each fold; a permuted control, the same fit on folds with the group ids shuffled
 across rows, so that a group's rows sit on both sides of a split (what a careless split that ignores groups
 would report), as the mean of three shuffles with the lowest and the highest; and the gap between the two. A
-control far above the grouped score means the bag is memorising something shared within groups (a name, a
-task description): report the grouped score. When the permuted folds leave a training fold without one of the
-labels, or memory runs out during its fits, the control is reported as not computed, with the reason;
+control far above the grouped score is a higher score when rows from the same groups can enter both training and
+evaluation. The gap alone does not establish memorisation; report the grouped score. When the permuted folds
+leave a training fold without one of the labels, or memory runs out during its fits, the control is reported
+as not computed, with the reason;
 --no-control skips it and says so. Warnings: a fit that uses every iteration or evaluation it is allowed, folds
 of very unequal size, a label with few rows in all or in a fold. Every AUROC is ranked on the logistic's logits
 (the out-of-fold scores --json-out writes), not on probabilities; the folds' fits can differ in penalty and so
@@ -797,8 +798,9 @@ def report_lines(r):
                                                              f" (its control, the first shuffle: {ctl:.4f})"))
     lines += r["warnings"]
     if gap:
-        lines.append("A control far above the grouped score means the bag can memorise groups. The grouped score is "
-                     "the floor.")
+        lines.append("A control far above the grouped score shows higher scores when rows from the same groups can enter "
+                     "both training and evaluation. The gap alone does not establish memorisation. "
+                     "The grouped score is the floor.")
     else:
         lines.append("The grouped score is the floor.")
     return lines
@@ -859,7 +861,8 @@ Output: the rows, positives and groups; the penalty of each fold; the grouped AU
 AUROCs inside each fold, with a 95% interval (a t interval over the folds, widened for the training rows the
 fits share); the AUROC of each fold; a permuted control, the same fit with the group ids shuffled across rows,
 which is what a split that ignores groups would report (the mean of three shuffles); and the gap between the
-two. A control far above the grouped score means the bag can memorise groups: report the grouped score. With
+two. A control far above the grouped score is a higher score when rows from the same groups can enter training
+and evaluation. The gap alone does not establish memorisation; report the grouped score. With
 --compare FIELD your own model's held-out scores are set beside the floor on the same rows and folds: the
 difference of the fold means, its interval, and a verdict by a t test on the per-fold differences (p < 0.05).
 

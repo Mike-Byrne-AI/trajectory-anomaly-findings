@@ -51,7 +51,7 @@ Each line it prints is a model's name, the surprisal at the answer with nothing 
        (2,400 documents, 2,000 steps) against 23, 55, 119, 167 and 235 bytes
        (4,800 documents, 6,000 steps). Nothing here says which of those differences decides the route.
 
-Part of what `python quickstart.py` printed on the build box on 2026-12-06; `NOTES.md` has all of it. The last digits may differ on another machine.
+Part of what `python quickstart.py` printed on the build box on 2026-12-14; `NOTES.md` has all of it. The last digits may differ on another machine.
 
 That is from part `7` of the quick start. Parts `0` to `6` trace the relay of `mix/1337`, and part `8` holds every knock-out the record's result files have for the two models against what was just measured. `python -m binding_backbone.contrast` reads all `6` models and checks all nine result files.
 
@@ -65,7 +65,7 @@ That is from part `7` of the quick start. Parts `0` to `6` trace the relay of `m
 
 ## More
 
-`NOTES.md` has the rest, under these headings: What else the two recipes differ in; The models; More calls; Train one yourself; What it does; Install and test; What the quick start prints; Good to know; What is in the folder; Where this comes from; Tests, as run on 2026-12-06. `CHANGES.md` lists what changed since the code was forked from the research record.
+`NOTES.md` has the rest, under these headings: What else the two recipes differ in; The models; More calls; Train one yourself; What it does; Install and test; What the quick start prints; Good to know; What is in the folder; Where this comes from; Tests, as run on 2026-12-14. `CHANGES.md` lists what changed since the code was forked from the research record.
 
 ## Licence
 

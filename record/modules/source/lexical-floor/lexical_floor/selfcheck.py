@@ -36,6 +36,8 @@ from lexical_floor.comparison import compare  # noqa: E402
 from lexical_floor.floor import lexical_floor  # noqa: E402
 
 CALIBRATION = Path(__file__).with_name("calibration.json")
+CALIBRATION_RULES_VERSION = "0.4.0"       # measured rules, distinct from the installed package's version;
+                                        # test_calibration_rules pins their executable source and frozen evidence
 TOL = 1e-6                               # a reading equals the measured build's when it is within this
 NOTE_PREFIX = "note: inside groups "     # the note on the lead inside groups, as `compare` words it
 WORDS = "alpha beta gamma delta eps zeta eta theta iota kappa lambda mu nu xi pi rho sigma tau phi chi psi".split()
